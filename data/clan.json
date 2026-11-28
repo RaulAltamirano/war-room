@@ -98,7 +98,7 @@
       "builderBaseTrophies": 2424,
       "clanRank": 2,
       "previousClanRank": 2,
-      "donations": 73,
+      "donations": 139,
       "donationsReceived": 0,
       "playerHouse": {
         "elements": [
@@ -344,11 +344,11 @@
         "id": 105000014,
         "name": "Valkyrie League 14"
       },
-      "trophies": 50,
+      "trophies": 61,
       "builderBaseTrophies": 1860,
       "clanRank": 8,
       "previousClanRank": 8,
-      "donations": 1,
+      "donations": 133,
       "donationsReceived": 0,
       "playerHouse": {
         "elements": [
@@ -495,7 +495,7 @@
       "name": "KOLET",
       "role": "member",
       "townHallLevel": 11,
-      "expLevel": 77,
+      "expLevel": 78,
       "league": {
         "id": 29000000,
         "name": "Unranked"
@@ -630,7 +630,7 @@
       "name": "Brandon2.0 07",
       "role": "admin",
       "townHallLevel": 12,
-      "expLevel": 126,
+      "expLevel": 127,
       "league": {
         "id": 29000000,
         "name": "Unranked"
@@ -651,6 +651,51 @@
       }
     },
     {
+      "tag": "#GYR2UVLVP",
+      "name": "trueno⚡️",
+      "role": "member",
+      "townHallLevel": 10,
+      "expLevel": 71,
+      "league": {
+        "id": 29000000,
+        "name": "Unranked"
+      },
+      "leagueTier": {
+        "id": 105000008,
+        "name": "Archer League 8"
+      },
+      "trophies": 127,
+      "builderBaseTrophies": 1392,
+      "clanRank": 16,
+      "previousClanRank": 17,
+      "donations": 0,
+      "donationsReceived": 198,
+      "playerHouse": {
+        "elements": [
+          {
+            "type": "ground",
+            "id": 82000001
+          },
+          {
+            "type": "walls",
+            "id": 82000048
+          },
+          {
+            "type": "roof",
+            "id": 82000165
+          },
+          {
+            "type": "decoration",
+            "id": 82000162
+          }
+        ]
+      },
+      "builderBaseLeague": {
+        "id": 44000013,
+        "name": "Stone League II"
+      }
+    },
+    {
       "tag": "#G92R92J98",
       "name": "VORTEX",
       "role": "member",
@@ -666,7 +711,7 @@
       },
       "trophies": 71,
       "builderBaseTrophies": 842,
-      "clanRank": 16,
+      "clanRank": 17,
       "previousClanRank": 16,
       "donations": 83,
       "donationsReceived": 0,
@@ -693,51 +738,6 @@
       "builderBaseLeague": {
         "id": 44000008,
         "name": "Clay League II"
-      }
-    },
-    {
-      "tag": "#GYR2UVLVP",
-      "name": "trueno⚡️",
-      "role": "member",
-      "townHallLevel": 10,
-      "expLevel": 71,
-      "league": {
-        "id": 29000000,
-        "name": "Unranked"
-      },
-      "leagueTier": {
-        "id": 105000008,
-        "name": "Archer League 8"
-      },
-      "trophies": 56,
-      "builderBaseTrophies": 1392,
-      "clanRank": 17,
-      "previousClanRank": 17,
-      "donations": 0,
-      "donationsReceived": 0,
-      "playerHouse": {
-        "elements": [
-          {
-            "type": "ground",
-            "id": 82000001
-          },
-          {
-            "type": "walls",
-            "id": 82000048
-          },
-          {
-            "type": "roof",
-            "id": 82000165
-          },
-          {
-            "type": "decoration",
-            "id": 82000162
-          }
-        ]
-      },
-      "builderBaseLeague": {
-        "id": 44000013,
-        "name": "Stone League II"
       }
     },
     {

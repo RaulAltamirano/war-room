@@ -17,7 +17,7 @@
       "name": "trueno⚡️",
       "th": 10,
       "pos": 22,
-      "attacks": 0
+      "attacks": 2
     },
     {
       "tag": "#2VL98GPGU",
@@ -31,7 +31,7 @@
       "name": "Meliodas",
       "th": 16,
       "pos": 3,
-      "attacks": 0
+      "attacks": 1
     },
     {
       "tag": "#R820CCYQ0",
@@ -52,7 +52,7 @@
       "name": "KOLET",
       "th": 11,
       "pos": 18,
-      "attacks": 0
+      "attacks": 2
     },
     {
       "tag": "#R08LUU9CV",
@@ -80,7 +80,7 @@
       "name": "cozo 2000",
       "th": 11,
       "pos": 13,
-      "attacks": 0
+      "attacks": 1
     },
     {
       "tag": "#8VJYRRGQ",
@@ -101,7 +101,7 @@
       "name": "Lightwood",
       "th": 14,
       "pos": 7,
-      "attacks": 0
+      "attacks": 2
     },
     {
       "tag": "#R2ULCJ0J8",
@@ -115,14 +115,14 @@
       "name": "Casdo",
       "th": 11,
       "pos": 17,
-      "attacks": 1
+      "attacks": 2
     },
     {
       "tag": "#YJ8VRVPY",
       "name": "Brandon2.0 07",
       "th": 12,
       "pos": 10,
-      "attacks": 0
+      "attacks": 1
     },
     {
       "tag": "#R9GR9QC9C",
@@ -143,7 +143,7 @@
       "name": "Abrasive7X",
       "th": 13,
       "pos": 9,
-      "attacks": 0
+      "attacks": 2
     },
     {
       "tag": "#2PJGU2YGJ",
@@ -264,14 +264,14 @@
       "name": "▪️The Equalizer",
       "th": 11,
       "pos": 19,
-      "attacks": 1
+      "attacks": 2
     },
     {
       "tag": "#8J28V9JJR",
       "name": "*enitsuj*",
       "th": 16,
       "pos": 2,
-      "attacks": 0
+      "attacks": 1
     },
     {
       "tag": "#QPGLGVCV",
@@ -334,7 +334,7 @@
       "name": "ben 10",
       "th": 17,
       "pos": 1,
-      "attacks": 0
+      "attacks": 1
     },
     {
       "tag": "#GCJPUV9QC",
@@ -358,6 +358,6 @@
       "attacks": 1
     }
   ],
-  "at": "2026-11-28T11:07:33.497Z",
+  "at": "2026-11-28T19:01:15.899Z",
   "source": "currentwar"
 }
