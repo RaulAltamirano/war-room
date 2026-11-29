@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T19:01:15Z",
+  "generatedAt": "2026-11-29T00:43:24Z",
   "clan": {
     "name": "clandestinos",
     "level": 7,
@@ -12,7 +12,7 @@
     "league": "Plata I",
     "capLeague": "Plata II",
     "trophies": 29900,
-    "builder": 18039,
+    "builder": 18066,
     "capital": 1007,
     "members": 31,
     "freq": "Siempre",
@@ -201,7 +201,7 @@
       71,
       0,
       198,
-      1392
+      1410
     ],
     [
       "VORTEX",
@@ -255,7 +255,7 @@
       76,
       0,
       0,
-      2025
+      2124
     ],
     [
       "Shiba",
@@ -12828,7 +12828,7 @@
         "name": "Meliodas",
         "th": 16,
         "pos": 3,
-        "attacks": 1
+        "attacks": 2
       },
       {
         "tag": "#R820CCYQ0",
@@ -12891,7 +12891,7 @@
         "name": "Nicolás",
         "th": 14,
         "pos": 5,
-        "attacks": 0
+        "attacks": 2
       },
       {
         "tag": "#Y8RYV2000",
@@ -12905,7 +12905,7 @@
         "name": "demiur",
         "th": 12,
         "pos": 11,
-        "attacks": 0
+        "attacks": 2
       },
       {
         "tag": "#QV20QPJGR",
@@ -12984,7 +12984,7 @@
         "name": "nomar",
         "th": 11,
         "pos": 16,
-        "attacks": 1
+        "attacks": 2
       },
       {
         "tag": "#GPR0G2GQV",
@@ -13005,21 +13005,21 @@
         "name": "RY",
         "th": 10,
         "pos": 24,
-        "attacks": 1
+        "attacks": 2
       },
       {
         "tag": "#LRURJRVU0",
         "name": "Y^199x",
         "th": 11,
         "pos": 14,
-        "attacks": 1
+        "attacks": 2
       },
       {
         "tag": "#R0RY0JP9J",
         "name": "drock80",
         "th": 12,
         "pos": 11,
-        "attacks": 1
+        "attacks": 2
       },
       {
         "tag": "#G0U0QR09Y",
@@ -13033,7 +13033,7 @@
         "name": "RonMacky",
         "th": 12,
         "pos": 13,
-        "attacks": 1
+        "attacks": 2
       },
       {
         "tag": "#PCJLYJ2JC",
@@ -13075,7 +13075,7 @@
         "name": "YJ•199X",
         "th": 14,
         "pos": 5,
-        "attacks": 1
+        "attacks": 2
       },
       {
         "tag": "#YV2UVPU88",
@@ -13096,7 +13096,7 @@
         "name": "kingsol",
         "th": 11,
         "pos": 17,
-        "attacks": 1
+        "attacks": 2
       },
       {
         "tag": "#RPQQPPP9C",
@@ -13117,7 +13117,7 @@
         "name": "call me tony",
         "th": 12,
         "pos": 10,
-        "attacks": 0
+        "attacks": 2
       },
       {
         "tag": "#G88JPJGR0",
@@ -13131,21 +13131,21 @@
         "name": "ben 10",
         "th": 17,
         "pos": 1,
-        "attacks": 1
+        "attacks": 2
       },
       {
         "tag": "#GCJPUV9QC",
         "name": "solking",
         "th": 16,
         "pos": 3,
-        "attacks": 1
+        "attacks": 2
       },
       {
         "tag": "#R0L0P2LPU",
         "name": "savidug",
         "th": 11,
         "pos": 20,
-        "attacks": 0
+        "attacks": 2
       },
       {
         "tag": "#G8RRQ08PU",
@@ -13155,7 +13155,7 @@
         "attacks": 1
       }
     ],
-    "at": "2026-11-28T19:01:15.899Z",
+    "at": "2026-11-29T00:43:24.288Z",
     "source": "currentwar"
   }
 }

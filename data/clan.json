@@ -16,7 +16,7 @@
   },
   "clanLevel": 7,
   "clanPoints": 29900,
-  "clanBuilderBasePoints": 18039,
+  "clanBuilderBasePoints": 18066,
   "clanCapitalPoints": 1007,
   "capitalLeague": {
     "id": 85000005,
@@ -665,7 +665,7 @@
         "name": "Archer League 8"
       },
       "trophies": 127,
-      "builderBaseTrophies": 1392,
+      "builderBaseTrophies": 1410,
       "clanRank": 16,
       "previousClanRank": 17,
       "donations": 0,
@@ -691,8 +691,8 @@
         ]
       },
       "builderBaseLeague": {
-        "id": 44000013,
-        "name": "Stone League II"
+        "id": 44000014,
+        "name": "Stone League I"
       }
     },
     {
@@ -935,7 +935,7 @@
         "name": "Barbarian League 6"
       },
       "trophies": 0,
-      "builderBaseTrophies": 2025,
+      "builderBaseTrophies": 2124,
       "clanRank": 22,
       "previousClanRank": 22,
       "donations": 0,
