@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T08:08:10Z",
+  "generatedAt": "2026-11-29T17:01:42Z",
   "clan": {
     "name": "clandestinos",
     "level": 7,
@@ -12,7 +12,7 @@
     "league": "Plata I",
     "capLeague": "Plata II",
     "trophies": 29900,
-    "builder": 18066,
+    "builder": 18078,
     "capital": 1007,
     "members": 31,
     "freq": "Siempre",
@@ -180,7 +180,7 @@
       "cozo 2000",
       "E",
       11,
-      93,
+      94,
       42,
       601,
       2158
@@ -198,7 +198,7 @@
       "trueno⚡️",
       "M",
       10,
-      71,
+      72,
       0,
       198,
       1410
@@ -252,10 +252,10 @@
       "jhon cna",
       "M",
       10,
-      76,
+      77,
       0,
       0,
-      2124
+      2157
     ],
     [
       "Shiba",
@@ -13155,7 +13155,7 @@
         "attacks": 0
       }
     ],
-    "at": "2026-11-29T08:08:10.627Z",
+    "at": "2026-11-29T17:01:42.279Z",
     "source": "currentwar"
   }
 }
