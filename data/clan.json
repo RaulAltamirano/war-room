@@ -24,8 +24,8 @@
   },
   "requiredTrophies": 200,
   "warFrequency": "always",
-  "warWinStreak": 0,
-  "warWins": 20,
+  "warWinStreak": 1,
+  "warWins": 21,
   "warTies": 0,
   "warLosses": 26,
   "isWarLogPublic": true,
@@ -49,11 +49,11 @@
         "id": 105000021,
         "name": "Golem League 21"
       },
-      "trophies": 584,
+      "trophies": 610,
       "builderBaseTrophies": 2926,
       "clanRank": 1,
       "previousClanRank": 1,
-      "donations": 3516,
+      "donations": 3517,
       "donationsReceived": 0,
       "playerHouse": {
         "elements": [
@@ -265,7 +265,7 @@
       "name": "Abrasive7X",
       "role": "coLeader",
       "townHallLevel": 13,
-      "expLevel": 105,
+      "expLevel": 106,
       "league": {
         "id": 29000000,
         "name": "Unranked"
@@ -278,7 +278,7 @@
       "builderBaseTrophies": 1831,
       "clanRank": 6,
       "previousClanRank": 6,
-      "donations": 649,
+      "donations": 689,
       "donationsReceived": 1595,
       "builderBaseLeague": {
         "id": 44000018,
@@ -644,7 +644,7 @@
       "clanRank": 15,
       "previousClanRank": 15,
       "donations": 366,
-      "donationsReceived": 793,
+      "donationsReceived": 834,
       "builderBaseLeague": {
         "id": 44000014,
         "name": "Stone League I"
@@ -664,7 +664,7 @@
         "id": 105000008,
         "name": "Archer League 8"
       },
-      "trophies": 127,
+      "trophies": 230,
       "builderBaseTrophies": 1410,
       "clanRank": 16,
       "previousClanRank": 17,
@@ -1085,7 +1085,7 @@
       "name": "murdoc",
       "role": "member",
       "townHallLevel": 11,
-      "expLevel": 64,
+      "expLevel": 65,
       "league": {
         "id": 29000000,
         "name": "Unranked"
