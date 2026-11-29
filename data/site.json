@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T17:01:42Z",
+  "generatedAt": "2026-11-29T23:14:36Z",
   "clan": {
     "name": "clandestinos",
     "level": 7,
@@ -12,7 +12,7 @@
     "league": "Plata I",
     "capLeague": "Plata II",
     "trophies": 29900,
-    "builder": 18078,
+    "builder": 18074,
     "capital": 1007,
     "members": 31,
     "freq": "Siempre",
@@ -126,7 +126,7 @@
       "Lightwood",
       "M",
       14,
-      162,
+      163,
       133,
       0,
       1860
@@ -255,7 +255,7 @@
       77,
       0,
       0,
-      2157
+      2149
     ],
     [
       "Shiba",
@@ -13155,7 +13155,7 @@
         "attacks": 0
       }
     ],
-    "at": "2026-11-29T17:01:42.279Z",
+    "at": "2026-11-29T23:14:36.455Z",
     "source": "currentwar"
   }
 }

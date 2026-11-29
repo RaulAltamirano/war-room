@@ -16,7 +16,7 @@
   },
   "clanLevel": 7,
   "clanPoints": 29900,
-  "clanBuilderBasePoints": 18078,
+  "clanBuilderBasePoints": 18074,
   "clanCapitalPoints": 1007,
   "capitalLeague": {
     "id": 85000005,
@@ -335,7 +335,7 @@
       "name": "Lightwood",
       "role": "member",
       "townHallLevel": 14,
-      "expLevel": 162,
+      "expLevel": 163,
       "league": {
         "id": 29000000,
         "name": "Unranked"
@@ -935,7 +935,7 @@
         "name": "Barbarian League 6"
       },
       "trophies": 0,
-      "builderBaseTrophies": 2157,
+      "builderBaseTrophies": 2149,
       "clanRank": 22,
       "previousClanRank": 22,
       "donations": 0,
