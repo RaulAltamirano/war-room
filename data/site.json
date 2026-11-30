@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T23:14:36Z",
+  "generatedAt": "2026-11-30T04:21:35Z",
   "clan": {
     "name": "clandestinos",
     "level": 7,
@@ -12796,7 +12796,7 @@
     }
   ],
   "activeWar": {
-    "state": "preparation",
+    "state": "inWar",
     "teamSize": 25,
     "attacksPerMember": 2,
     "rival": "KING-CoC",
@@ -13040,7 +13040,7 @@
         "name": "PROROK",
         "th": 12,
         "pos": 10,
-        "attacks": 0
+        "attacks": 1
       },
       {
         "tag": "#R89G9Q2QV",
@@ -13136,7 +13136,7 @@
       {
         "tag": "#PYCR9L0UR",
         "name": "иван",
-        "th": 11,
+        "th": 12,
         "pos": 14,
         "attacks": 0
       },
@@ -13155,7 +13155,7 @@
         "attacks": 0
       }
     ],
-    "at": "2026-11-29T23:14:36.455Z",
+    "at": "2026-11-30T04:21:35.594Z",
     "source": "currentwar"
   }
 }
