@@ -16,7 +16,7 @@
   },
   "clanLevel": 7,
   "clanPoints": 30100,
-  "clanBuilderBasePoints": 18102,
+  "clanBuilderBasePoints": 18142,
   "clanCapitalPoints": 1002,
   "capitalLeague": {
     "id": 85000005,
@@ -24,16 +24,16 @@
   },
   "requiredTrophies": 200,
   "warFrequency": "always",
-  "warWinStreak": 1,
+  "warWinStreak": 0,
   "warWins": 21,
   "warTies": 0,
-  "warLosses": 26,
+  "warLosses": 27,
   "isWarLogPublic": true,
   "warLeague": {
     "id": 48000006,
     "name": "Silver League I"
   },
-  "members": 31,
+  "members": 32,
   "memberList": [
     {
       "tag": "#8VJYRRGQ",
@@ -49,11 +49,11 @@
         "id": 105000022,
         "name": "P.E.K.K.A League 22"
       },
-      "trophies": 0,
+      "trophies": 525,
       "builderBaseTrophies": 2926,
       "clanRank": 1,
       "previousClanRank": 1,
-      "donations": 0,
+      "donations": 199,
       "donationsReceived": 0,
       "playerHouse": {
         "elements": [
@@ -98,7 +98,7 @@
       "builderBaseTrophies": 2424,
       "clanRank": 2,
       "previousClanRank": 2,
-      "donations": 0,
+      "donations": 119,
       "donationsReceived": 0,
       "playerHouse": {
         "elements": [
@@ -143,7 +143,7 @@
       "builderBaseTrophies": 3204,
       "clanRank": 3,
       "previousClanRank": 3,
-      "donations": 0,
+      "donations": 85,
       "donationsReceived": 0,
       "playerHouse": {
         "elements": [
@@ -184,10 +184,10 @@
         "id": 105000017,
         "name": "Witch League 17"
       },
-      "trophies": 0,
+      "trophies": 11,
       "builderBaseTrophies": 2410,
       "clanRank": 4,
-      "previousClanRank": 5,
+      "previousClanRank": 4,
       "donations": 0,
       "donationsReceived": 0,
       "playerHouse": {
@@ -232,9 +232,9 @@
       "trophies": 0,
       "builderBaseTrophies": 2520,
       "clanRank": 5,
-      "previousClanRank": 4,
+      "previousClanRank": 5,
       "donations": 0,
-      "donationsReceived": 0,
+      "donationsReceived": 78,
       "playerHouse": {
         "elements": [
           {
@@ -274,7 +274,7 @@
         "id": 105000015,
         "name": "Valkyrie League 15"
       },
-      "trophies": 0,
+      "trophies": 13,
       "builderBaseTrophies": 1831,
       "clanRank": 6,
       "previousClanRank": 6,
@@ -290,7 +290,7 @@
       "name": "xlMURDOClx",
       "role": "coLeader",
       "townHallLevel": 14,
-      "expLevel": 151,
+      "expLevel": 152,
       "league": {
         "id": 29000000,
         "name": "Unranked"
@@ -303,7 +303,7 @@
       "builderBaseTrophies": 2343,
       "clanRank": 7,
       "previousClanRank": 7,
-      "donations": 0,
+      "donations": 121,
       "donationsReceived": 0,
       "playerHouse": {
         "elements": [
@@ -347,7 +347,7 @@
       "trophies": 0,
       "builderBaseTrophies": 2138,
       "clanRank": 8,
-      "previousClanRank": 9,
+      "previousClanRank": 8,
       "donations": 0,
       "donationsReceived": 0,
       "playerHouse": {
@@ -392,8 +392,8 @@
       "trophies": 0,
       "builderBaseTrophies": 1860,
       "clanRank": 9,
-      "previousClanRank": 8,
-      "donations": 0,
+      "previousClanRank": 9,
+      "donations": 66,
       "donationsReceived": 0,
       "playerHouse": {
         "elements": [
@@ -421,6 +421,31 @@
       }
     },
     {
+      "tag": "#2VL98GPGU",
+      "name": "ⓟⓐⓒⓜⓐⓝ",
+      "role": "coLeader",
+      "townHallLevel": 13,
+      "expLevel": 146,
+      "league": {
+        "id": 29000000,
+        "name": "Unranked"
+      },
+      "leagueTier": {
+        "id": 105000011,
+        "name": "Wizard League 11"
+      },
+      "trophies": 40,
+      "builderBaseTrophies": 2390,
+      "clanRank": 10,
+      "previousClanRank": 11,
+      "donations": 267,
+      "donationsReceived": 132,
+      "builderBaseLeague": {
+        "id": 44000021,
+        "name": "Brass League II"
+      }
+    },
+    {
       "tag": "#L8Q82PUQ0",
       "name": "يسوري❤️❤️",
       "role": "member",
@@ -436,7 +461,7 @@
       },
       "trophies": 0,
       "builderBaseTrophies": 1593,
-      "clanRank": 10,
+      "clanRank": 11,
       "previousClanRank": 10,
       "donations": 0,
       "donationsReceived": 0,
@@ -466,28 +491,48 @@
       }
     },
     {
-      "tag": "#2VL98GPGU",
-      "name": "ⓟⓐⓒⓜⓐⓝ",
-      "role": "coLeader",
-      "townHallLevel": 13,
-      "expLevel": 145,
+      "tag": "#QV20QPJGR",
+      "name": "Casdo",
+      "role": "member",
+      "townHallLevel": 11,
+      "expLevel": 79,
       "league": {
         "id": 29000000,
         "name": "Unranked"
       },
       "leagueTier": {
-        "id": 105000011,
-        "name": "Wizard League 11"
+        "id": 105000010,
+        "name": "Wizard League 10"
       },
-      "trophies": 0,
-      "builderBaseTrophies": 2390,
-      "clanRank": 11,
-      "previousClanRank": 11,
+      "trophies": 11,
+      "builderBaseTrophies": 1630,
+      "clanRank": 12,
+      "previousClanRank": 14,
       "donations": 0,
       "donationsReceived": 0,
+      "playerHouse": {
+        "elements": [
+          {
+            "type": "ground",
+            "id": 82000000
+          },
+          {
+            "type": "walls",
+            "id": 82000053
+          },
+          {
+            "type": "roof",
+            "id": 82000029
+          },
+          {
+            "type": "decoration",
+            "id": 82000060
+          }
+        ]
+      },
       "builderBaseLeague": {
-        "id": 44000021,
-        "name": "Brass League II"
+        "id": 44000016,
+        "name": "Copper League IV"
       }
     },
     {
@@ -506,7 +551,7 @@
       },
       "trophies": 0,
       "builderBaseTrophies": 1146,
-      "clanRank": 12,
+      "clanRank": 13,
       "previousClanRank": 12,
       "donations": 0,
       "donationsReceived": 0,
@@ -550,11 +595,11 @@
         "name": "Wizard League 10"
       },
       "trophies": 0,
-      "builderBaseTrophies": 2158,
-      "clanRank": 13,
-      "previousClanRank": 14,
+      "builderBaseTrophies": 2208,
+      "clanRank": 14,
+      "previousClanRank": 13,
       "donations": 0,
-      "donationsReceived": 0,
+      "donationsReceived": 67,
       "playerHouse": {
         "elements": [
           {
@@ -576,53 +621,8 @@
         ]
       },
       "builderBaseLeague": {
-        "id": 44000020,
-        "name": "Brass League III"
-      }
-    },
-    {
-      "tag": "#QV20QPJGR",
-      "name": "Casdo",
-      "role": "member",
-      "townHallLevel": 11,
-      "expLevel": 79,
-      "league": {
-        "id": 29000000,
-        "name": "Unranked"
-      },
-      "leagueTier": {
-        "id": 105000010,
-        "name": "Wizard League 10"
-      },
-      "trophies": 0,
-      "builderBaseTrophies": 1630,
-      "clanRank": 14,
-      "previousClanRank": 13,
-      "donations": 0,
-      "donationsReceived": 0,
-      "playerHouse": {
-        "elements": [
-          {
-            "type": "ground",
-            "id": 82000000
-          },
-          {
-            "type": "walls",
-            "id": 82000053
-          },
-          {
-            "type": "roof",
-            "id": 82000029
-          },
-          {
-            "type": "decoration",
-            "id": 82000060
-          }
-        ]
-      },
-      "builderBaseLeague": {
-        "id": 44000016,
-        "name": "Copper League IV"
+        "id": 44000021,
+        "name": "Brass League II"
       }
     },
     {
@@ -665,11 +665,11 @@
         "name": "Archer League 8"
       },
       "trophies": 0,
-      "builderBaseTrophies": 1410,
+      "builderBaseTrophies": 1539,
       "clanRank": 16,
       "previousClanRank": 16,
       "donations": 0,
-      "donationsReceived": 0,
+      "donationsReceived": 132,
       "playerHouse": {
         "elements": [
           {
@@ -691,8 +691,8 @@
         ]
       },
       "builderBaseLeague": {
-        "id": 44000014,
-        "name": "Stone League I"
+        "id": 44000015,
+        "name": "Copper League V"
       }
     },
     {
@@ -712,7 +712,7 @@
       "trophies": 0,
       "builderBaseTrophies": 1686,
       "clanRank": 17,
-      "previousClanRank": 18,
+      "previousClanRank": 17,
       "donations": 0,
       "donationsReceived": 0,
       "playerHouse": {
@@ -757,7 +757,7 @@
       "trophies": 0,
       "builderBaseTrophies": 1166,
       "clanRank": 18,
-      "previousClanRank": 19,
+      "previousClanRank": 18,
       "donations": 0,
       "donationsReceived": 0,
       "playerHouse": {
@@ -802,7 +802,7 @@
       "trophies": 0,
       "builderBaseTrophies": 2394,
       "clanRank": 19,
-      "previousClanRank": 20,
+      "previousClanRank": 19,
       "donations": 0,
       "donationsReceived": 0,
       "playerHouse": {
@@ -847,7 +847,7 @@
       "trophies": 0,
       "builderBaseTrophies": 1687,
       "clanRank": 20,
-      "previousClanRank": 21,
+      "previousClanRank": 20,
       "donations": 0,
       "donationsReceived": 0,
       "playerHouse": {
@@ -892,7 +892,7 @@
       "trophies": 0,
       "builderBaseTrophies": 842,
       "clanRank": 21,
-      "previousClanRank": 17,
+      "previousClanRank": 21,
       "donations": 0,
       "donationsReceived": 0,
       "playerHouse": {
@@ -1073,8 +1073,8 @@
       "builderBaseTrophies": 1791,
       "clanRank": 25,
       "previousClanRank": 25,
-      "donations": 0,
-      "donationsReceived": 0,
+      "donations": 11,
+      "donationsReceived": 399,
       "builderBaseLeague": {
         "id": 44000017,
         "name": "Copper League III"
@@ -1221,11 +1221,36 @@
       }
     },
     {
+      "tag": "#R9RPQGVV9",
+      "name": "Lăn̈cəløt",
+      "role": "member",
+      "townHallLevel": 5,
+      "expLevel": 17,
+      "league": {
+        "id": 29000000,
+        "name": "Unranked"
+      },
+      "leagueTier": {
+        "id": 105000000,
+        "name": "Unranked"
+      },
+      "trophies": 0,
+      "builderBaseTrophies": 0,
+      "clanRank": 30,
+      "previousClanRank": 0,
+      "donations": 0,
+      "donationsReceived": 30,
+      "builderBaseLeague": {
+        "id": 44000000,
+        "name": "Wood League V"
+      }
+    },
+    {
       "tag": "#8VCYYPVLU",
       "name": "Nicolás",
       "role": "admin",
       "townHallLevel": 14,
-      "expLevel": 154,
+      "expLevel": 155,
       "league": {
         "id": 29000000,
         "name": "Unranked"
@@ -1236,7 +1261,7 @@
       },
       "trophies": 0,
       "builderBaseTrophies": 2131,
-      "clanRank": 30,
+      "clanRank": 31,
       "previousClanRank": 30,
       "donations": 0,
       "donationsReceived": 0,
@@ -1281,7 +1306,7 @@
       },
       "trophies": 0,
       "builderBaseTrophies": 1102,
-      "clanRank": 31,
+      "clanRank": 32,
       "previousClanRank": 31,
       "donations": 0,
       "donationsReceived": 0,
