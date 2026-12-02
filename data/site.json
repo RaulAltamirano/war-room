@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T06:17:35Z",
+  "generatedAt": "2026-12-02T03:13:43Z",
   "clan": {
     "name": "clandestinos",
     "level": 7,
@@ -12,7 +12,7 @@
     "league": "Plata I",
     "capLeague": "Plata II",
     "trophies": 30100,
-    "builder": 18142,
+    "builder": 18146,
     "capital": 1002,
     "members": 32,
     "freq": "Siempre",
@@ -73,8 +73,8 @@
       "M",
       16,
       217,
-      119,
-      0,
+      134,
+      186,
       2424
     ],
     [
@@ -136,8 +136,8 @@
       "M",
       14,
       163,
-      66,
-      0,
+      99,
+      49,
       1860
     ],
     [
@@ -153,19 +153,10 @@
       "يسوري❤️❤️",
       "M",
       13,
-      106,
+      107,
       0,
       0,
       1593
-    ],
-    [
-      "Casdo",
-      "M",
-      11,
-      79,
-      0,
-      0,
-      1630
     ],
     [
       "KOLET",
@@ -175,6 +166,15 @@
       0,
       0,
       1146
+    ],
+    [
+      "Casdo",
+      "M",
+      11,
+      79,
+      0,
+      0,
+      1630
     ],
     [
       "cozo 2000",
@@ -207,8 +207,8 @@
       "demiur",
       "M",
       12,
-      86,
-      0,
+      87,
+      1,
       0,
       1686
     ],
@@ -288,7 +288,7 @@
       "murdoc",
       "M",
       11,
-      65,
+      66,
       0,
       0,
       111
@@ -323,11 +323,11 @@
     [
       "Lăn̈cəløt",
       "M",
-      5,
-      17,
-      0,
-      30,
-      0
+      6,
+      25,
+      201,
+      45,
+      40
     ],
     [
       "Nicolás",
@@ -13562,8 +13562,226 @@
     }
   ],
   "activeWar": {
-    "state": "warEnded",
-    "at": "2026-12-01T06:17:35.882Z",
-    "source": "none"
+    "state": "preparation",
+    "teamSize": 15,
+    "attacksPerMember": 1,
+    "rival": "Rain_citi”",
+    "rivalTag": "#2UL0P02RL",
+    "us": [
+      {
+        "tag": "#Y0PPGVQL2",
+        "name": "xlMURDOClx",
+        "th": 14,
+        "pos": 5,
+        "attacks": 0
+      },
+      {
+        "tag": "#2VL98GPGU",
+        "name": "ⓟⓐⓒⓜⓐⓝ",
+        "th": 13,
+        "pos": 7,
+        "attacks": 0
+      },
+      {
+        "tag": "#8ULYVJ09P",
+        "name": "Meliodas",
+        "th": 16,
+        "pos": 2,
+        "attacks": 0
+      },
+      {
+        "tag": "#GP2PGPUVJ",
+        "name": "Pete Zahut",
+        "th": 15,
+        "pos": 4,
+        "attacks": 0
+      },
+      {
+        "tag": "#LY9J99L9G",
+        "name": "cozo 2000",
+        "th": 11,
+        "pos": 12,
+        "attacks": 0
+      },
+      {
+        "tag": "#8VJYRRGQ",
+        "name": "..::MURDOC::..",
+        "th": 16,
+        "pos": 1,
+        "attacks": 0
+      },
+      {
+        "tag": "#Y8RYV2000",
+        "name": "Lightwood",
+        "th": 14,
+        "pos": 6,
+        "attacks": 0
+      },
+      {
+        "tag": "#R2ULCJ0J8",
+        "name": "demiur",
+        "th": 12,
+        "pos": 10,
+        "attacks": 0
+      },
+      {
+        "tag": "#QV20QPJGR",
+        "name": "Casdo",
+        "th": 11,
+        "pos": 14,
+        "attacks": 0
+      },
+      {
+        "tag": "#GGUV8U2LQ",
+        "name": "joshua",
+        "th": 11,
+        "pos": 13,
+        "attacks": 0
+      },
+      {
+        "tag": "#Q02JR2JYV",
+        "name": "Abrasive7X",
+        "th": 13,
+        "pos": 8,
+        "attacks": 0
+      },
+      {
+        "tag": "#2PJGU2YGJ",
+        "name": "..::RAMIRO::..",
+        "th": 11,
+        "pos": 16,
+        "attacks": 0
+      },
+      {
+        "tag": "#Y9GU8QYYG",
+        "name": "kssto",
+        "th": 16,
+        "pos": 3,
+        "attacks": 0
+      },
+      {
+        "tag": "#G0CQCCQR9",
+        "name": "murdoc",
+        "th": 11,
+        "pos": 17,
+        "attacks": 0
+      },
+      {
+        "tag": "#G92R92J98",
+        "name": "VORTEX",
+        "th": 12,
+        "pos": 11,
+        "attacks": 0
+      }
+    ],
+    "them": [
+      {
+        "tag": "#GC2QGU2PG",
+        "name": "erfan",
+        "th": 9,
+        "pos": 15,
+        "attacks": 0
+      },
+      {
+        "tag": "#GYPL8Y9Y8",
+        "name": "«.shadow boy.»",
+        "th": 11,
+        "pos": 10,
+        "attacks": 0
+      },
+      {
+        "tag": "#LJ0PYJCCV",
+        "name": "Amir",
+        "th": 14,
+        "pos": 3,
+        "attacks": 0
+      },
+      {
+        "tag": "#QY88Q09CP",
+        "name": "yasin.83♣️",
+        "th": 14,
+        "pos": 2,
+        "attacks": 0
+      },
+      {
+        "tag": "#GPRP9YUQG",
+        "name": "2★M.A.N.Y★2",
+        "th": 13,
+        "pos": 4,
+        "attacks": 0
+      },
+      {
+        "tag": "#GPR9GRRQU",
+        "name": "THE STRANGER",
+        "th": 9,
+        "pos": 14,
+        "attacks": 0
+      },
+      {
+        "tag": "#P8C0Q0002",
+        "name": "mahdi",
+        "th": 9,
+        "pos": 13,
+        "attacks": 0
+      },
+      {
+        "tag": "#LYG8PRVY2",
+        "name": "M.A.N.Y",
+        "th": 16,
+        "pos": 1,
+        "attacks": 0
+      },
+      {
+        "tag": "#G28LJVY9Y",
+        "name": "hacker⚔︎",
+        "th": 12,
+        "pos": 5,
+        "attacks": 0
+      },
+      {
+        "tag": "#RPPGGLYCY",
+        "name": "mohammad",
+        "th": 10,
+        "pos": 11,
+        "attacks": 0
+      },
+      {
+        "tag": "#LVPY9QG0V",
+        "name": "محمد رضا",
+        "th": 12,
+        "pos": 7,
+        "attacks": 0
+      },
+      {
+        "tag": "#GPUQL99L8",
+        "name": "abolfazl<2004>",
+        "th": 12,
+        "pos": 6,
+        "attacks": 0
+      },
+      {
+        "tag": "#G8J9CQPQ8",
+        "name": ".prince boy.",
+        "th": 10,
+        "pos": 12,
+        "attacks": 0
+      },
+      {
+        "tag": "#GVRVVQRG8",
+        "name": "پویا",
+        "th": 12,
+        "pos": 8,
+        "attacks": 0
+      },
+      {
+        "tag": "#QCRYGJ99U",
+        "name": "lll.mahdi.lll",
+        "th": 11,
+        "pos": 9,
+        "attacks": 0
+      }
+    ],
+    "at": "2026-12-02T03:13:43.004Z",
+    "source": "cwl"
   }
 }
