@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T03:13:43Z",
+  "generatedAt": "2026-12-03T02:48:02Z",
   "clan": {
     "name": "clandestinos",
     "level": 7,
@@ -12,7 +12,7 @@
     "league": "Plata I",
     "capLeague": "Plata II",
     "trophies": 30100,
-    "builder": 18146,
+    "builder": 18145,
     "capital": 1002,
     "members": 32,
     "freq": "Siempre",
@@ -64,7 +64,7 @@
       "C",
       16,
       214,
-      199,
+      200,
       0,
       2926
     ],
@@ -73,7 +73,7 @@
       "M",
       16,
       217,
-      134,
+      376,
       186,
       2424
     ],
@@ -99,7 +99,7 @@
       "Pete Zahut",
       "E",
       15,
-      136,
+      137,
       0,
       78,
       2520
@@ -137,7 +137,7 @@
       14,
       163,
       99,
-      49,
+      126,
       1860
     ],
     [
@@ -159,6 +159,15 @@
       1593
     ],
     [
+      "Casdo",
+      "M",
+      11,
+      79,
+      0,
+      0,
+      1637
+    ],
+    [
       "KOLET",
       "M",
       11,
@@ -168,21 +177,12 @@
       1146
     ],
     [
-      "Casdo",
-      "M",
-      11,
-      79,
-      0,
-      0,
-      1630
-    ],
-    [
       "cozo 2000",
       "E",
       11,
       95,
       0,
-      67,
+      133,
       2208
     ],
     [
@@ -201,7 +201,7 @@
       72,
       0,
       132,
-      1539
+      1561
     ],
     [
       "demiur",
@@ -252,10 +252,10 @@
       "jhon cna",
       "M",
       10,
-      77,
+      78,
       0,
       0,
-      2205
+      2193
     ],
     [
       "Shiba",
@@ -324,9 +324,9 @@
       "Lăn̈cəløt",
       "M",
       6,
-      25,
+      27,
       201,
-      45,
+      145,
       40
     ],
     [
@@ -13562,7 +13562,7 @@
     }
   ],
   "activeWar": {
-    "state": "preparation",
+    "state": "inWar",
     "teamSize": 15,
     "attacksPerMember": 1,
     "rival": "Rain_citi”",
@@ -13573,7 +13573,7 @@
         "name": "xlMURDOClx",
         "th": 14,
         "pos": 5,
-        "attacks": 0
+        "attacks": 1
       },
       {
         "tag": "#2VL98GPGU",
@@ -13594,42 +13594,42 @@
         "name": "Pete Zahut",
         "th": 15,
         "pos": 4,
-        "attacks": 0
+        "attacks": 1
       },
       {
         "tag": "#LY9J99L9G",
         "name": "cozo 2000",
         "th": 11,
         "pos": 12,
-        "attacks": 0
+        "attacks": 1
       },
       {
         "tag": "#8VJYRRGQ",
         "name": "..::MURDOC::..",
         "th": 16,
         "pos": 1,
-        "attacks": 0
+        "attacks": 1
       },
       {
         "tag": "#Y8RYV2000",
         "name": "Lightwood",
         "th": 14,
         "pos": 6,
-        "attacks": 0
+        "attacks": 1
       },
       {
         "tag": "#R2ULCJ0J8",
         "name": "demiur",
         "th": 12,
         "pos": 10,
-        "attacks": 0
+        "attacks": 1
       },
       {
         "tag": "#QV20QPJGR",
         "name": "Casdo",
         "th": 11,
         "pos": 14,
-        "attacks": 0
+        "attacks": 1
       },
       {
         "tag": "#GGUV8U2LQ",
@@ -13657,14 +13657,14 @@
         "name": "kssto",
         "th": 16,
         "pos": 3,
-        "attacks": 0
+        "attacks": 1
       },
       {
         "tag": "#G0CQCCQR9",
         "name": "murdoc",
         "th": 11,
         "pos": 17,
-        "attacks": 0
+        "attacks": 1
       },
       {
         "tag": "#G92R92J98",
@@ -13781,7 +13781,7 @@
         "attacks": 0
       }
     ],
-    "at": "2026-12-02T03:13:43.004Z",
+    "at": "2026-12-03T02:48:02.736Z",
     "source": "cwl"
   }
 }
