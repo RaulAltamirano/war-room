@@ -1,65 +1,65 @@
 {
-  "state": "inWar",
+  "state": "preparation",
   "teamSize": 15,
   "attacksPerMember": 1,
-  "rival": "عقاب وار",
-  "rivalTag": "#2LYLVVL29",
+  "rival": "Daola King",
+  "rivalTag": "#2JQL8Y9PJ",
   "us": [
     {
       "tag": "#Y0PPGVQL2",
       "name": "xlMURDOClx",
       "th": 14,
       "pos": 5,
-      "attacks": 1
+      "attacks": 0
     },
     {
       "tag": "#2VL98GPGU",
       "name": "ⓟⓐⓒⓜⓐⓝ",
       "th": 13,
       "pos": 7,
-      "attacks": 1
+      "attacks": 0
     },
     {
       "tag": "#8ULYVJ09P",
       "name": "Meliodas",
       "th": 16,
       "pos": 3,
-      "attacks": 1
+      "attacks": 0
     },
     {
       "tag": "#GP2PGPUVJ",
       "name": "Pete Zahut",
       "th": 15,
       "pos": 4,
-      "attacks": 1
+      "attacks": 0
     },
     {
       "tag": "#LY9J99L9G",
       "name": "cozo 2000",
       "th": 11,
       "pos": 12,
-      "attacks": 1
+      "attacks": 0
     },
     {
       "tag": "#8VJYRRGQ",
       "name": "..::MURDOC::..",
       "th": 16,
       "pos": 1,
-      "attacks": 1
+      "attacks": 0
     },
     {
       "tag": "#Y8RYV2000",
       "name": "Lightwood",
       "th": 14,
       "pos": 6,
-      "attacks": 1
+      "attacks": 0
     },
     {
       "tag": "#R2ULCJ0J8",
       "name": "demiur",
       "th": 12,
       "pos": 10,
-      "attacks": 1
+      "attacks": 0
     },
     {
       "tag": "#QV20QPJGR",
@@ -80,28 +80,28 @@
       "name": "Abrasive7X",
       "th": 13,
       "pos": 8,
-      "attacks": 1
+      "attacks": 0
     },
     {
       "tag": "#2PJGU2YGJ",
       "name": "..::RAMIRO::..",
       "th": 11,
       "pos": 16,
-      "attacks": 1
+      "attacks": 0
     },
     {
       "tag": "#Y9GU8QYYG",
       "name": "kssto",
       "th": 16,
       "pos": 2,
-      "attacks": 1
+      "attacks": 0
     },
     {
       "tag": "#G0CQCCQR9",
       "name": "murdoc",
       "th": 11,
       "pos": 17,
-      "attacks": 1
+      "attacks": 0
     },
     {
       "tag": "#G92R92J98",
@@ -113,111 +113,111 @@
   ],
   "them": [
     {
-      "tag": "#QGC08JY8P",
-      "name": "bird of prey",
-      "th": 13,
-      "pos": 7,
-      "attacks": 1
-    },
-    {
-      "tag": "#9LVGJP2RJ",
-      "name": "da^_^sh!amir~",
-      "th": 14,
-      "pos": 4,
-      "attacks": 1
-    },
-    {
-      "tag": "#G0YYRGLJP",
-      "name": "مهاجر",
+      "tag": "#GJ99RCVPY",
+      "name": "ukinam@",
       "th": 12,
-      "pos": 8,
-      "attacks": 1
+      "pos": 13,
+      "attacks": 0
     },
     {
-      "tag": "#89L000RPP",
-      "name": "محمد11228",
-      "th": 18,
-      "pos": 1,
-      "attacks": 1
-    },
-    {
-      "tag": "#YQV88RCCV",
-      "name": "..محمد11228..",
-      "th": 14,
+      "tag": "#GJ2P2C0L8",
+      "name": "kevinske",
+      "th": 13,
       "pos": 5,
-      "attacks": 1
+      "attacks": 0
     },
     {
-      "tag": "#G89YQ9UYQ",
-      "name": "ABLRZL",
-      "th": 11,
-      "pos": 12,
-      "attacks": 1
-    },
-    {
-      "tag": "#9L9U82G02",
-      "name": "nima",
-      "th": 15,
+      "tag": "#Q2G020C2V",
+      "name": "ÀÑÍMÀL",
+      "th": 16,
       "pos": 3,
       "attacks": 0
     },
     {
-      "tag": "#YU282U0JJ",
-      "name": "حجت",
-      "th": 15,
+      "tag": "#GGR0J88PG",
+      "name": "Aarush",
+      "th": 13,
       "pos": 6,
-      "attacks": 1
+      "attacks": 0
     },
     {
-      "tag": "#GQYV9PCU8",
-      "name": "خشم شب",
-      "th": 11,
+      "tag": "#GYP2GPRGL",
+      "name": "SONA",
+      "th": 12,
+      "pos": 10,
+      "attacks": 0
+    },
+    {
+      "tag": "#YJ02YV9Y8",
+      "name": "SUPERMAN",
+      "th": 12,
       "pos": 11,
-      "attacks": 1
+      "attacks": 0
     },
     {
-      "tag": "#RY9JR9RU8",
-      "name": "سلمان بلوچ",
-      "th": 9,
+      "tag": "#G0LCJ00LG",
+      "name": "HairyHarry2015",
+      "th": 12,
       "pos": 15,
       "attacks": 0
     },
     {
-      "tag": "#RPGL9QLP8",
-      "name": "ابوالفضل",
-      "th": 11,
-      "pos": 13,
-      "attacks": 1
+      "tag": "#GPP2V2GCJ",
+      "name": "mrchandanboro",
+      "th": 17,
+      "pos": 2,
+      "attacks": 0
     },
     {
-      "tag": "#GV0YLYUY2",
-      "name": "خانمی",
-      "th": 9,
+      "tag": "#G0UC8U8YJ",
+      "name": "vencezkie",
+      "th": 12,
+      "pos": 9,
+      "attacks": 0
+    },
+    {
+      "tag": "#G9QVCPYPY",
+      "name": "Elias",
+      "th": 12,
       "pos": 14,
       "attacks": 0
     },
     {
-      "tag": "#QV9GPUVPP",
-      "name": "خشم اژدها",
+      "tag": "#R88VJPGVV",
+      "name": "tunminaung",
+      "th": 13,
+      "pos": 4,
+      "attacks": 0
+    },
+    {
+      "tag": "#GJRVG92PG",
+      "name": "Dark Goddess",
       "th": 12,
-      "pos": 9,
-      "attacks": 1
+      "pos": 12,
+      "attacks": 0
     },
     {
-      "tag": "#QVPL8LJGV",
-      "name": "♕♕♕♕♕",
-      "th": 11,
-      "pos": 10,
-      "attacks": 1
+      "tag": "#QRPVJCLYQ",
+      "name": "RaTheKiNG",
+      "th": 12,
+      "pos": 8,
+      "attacks": 0
     },
     {
-      "tag": "#YGGQ0YCP0",
-      "name": "نرگس بانو .01.",
+      "tag": "#QJVLVGU22",
+      "name": "Akabir",
+      "th": 13,
+      "pos": 7,
+      "attacks": 0
+    },
+    {
+      "tag": "#LVC0UPGL0",
+      "name": "Panda",
       "th": 18,
-      "pos": 2,
+      "pos": 1,
       "attacks": 0
     }
   ],
-  "at": "2026-12-04T13:49:37.691Z",
+  "at": "2026-12-04T21:44:37.813Z",
   "source": "cwl"
 }
