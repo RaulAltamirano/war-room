@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T03:43:15Z",
+  "generatedAt": "2026-12-04T13:49:37Z",
   "clan": {
     "name": "clandestinos",
     "level": 7,
@@ -12,7 +12,7 @@
     "league": "Plata I",
     "capLeague": "Plata II",
     "trophies": 29700,
-    "builder": 18202,
+    "builder": 18221,
     "capital": 1002,
     "members": 32,
     "freq": "Siempre",
@@ -73,7 +73,7 @@
       "M",
       16,
       217,
-      651,
+      691,
       239,
       2424
     ],
@@ -145,7 +145,7 @@
       "C",
       13,
       146,
-      334,
+      401,
       132,
       2390
     ],
@@ -157,6 +157,15 @@
       0,
       0,
       1593
+    ],
+    [
+      "KOLET",
+      "M",
+      11,
+      79,
+      0,
+      0,
+      1146
     ],
     [
       "Casdo",
@@ -174,16 +183,7 @@
       95,
       24,
       133,
-      2245
-    ],
-    [
-      "KOLET",
-      "M",
-      11,
-      78,
-      0,
-      0,
-      1146
+      2277
     ],
     [
       "Brandon2.0 07",
@@ -272,7 +272,7 @@
       11,
       121,
       11,
-      466,
+      533,
       1791
     ],
     [
@@ -308,8 +308,8 @@
       7,
       33,
       201,
-      405,
-      40
+      445,
+      79
     ],
     [
       "J-J POPEYE",
@@ -14032,7 +14032,7 @@
         "name": "ⓟⓐⓒⓜⓐⓝ",
         "th": 13,
         "pos": 7,
-        "attacks": 0
+        "attacks": 1
       },
       {
         "tag": "#8ULYVJ09P",
@@ -14102,7 +14102,7 @@
         "name": "..::RAMIRO::..",
         "th": 11,
         "pos": 16,
-        "attacks": 0
+        "attacks": 1
       },
       {
         "tag": "#Y9GU8QYYG",
@@ -14132,42 +14132,42 @@
         "name": "bird of prey",
         "th": 13,
         "pos": 7,
-        "attacks": 0
+        "attacks": 1
       },
       {
         "tag": "#9LVGJP2RJ",
         "name": "da^_^sh!amir~",
         "th": 14,
         "pos": 4,
-        "attacks": 0
+        "attacks": 1
       },
       {
         "tag": "#G0YYRGLJP",
         "name": "مهاجر",
         "th": 12,
         "pos": 8,
-        "attacks": 0
+        "attacks": 1
       },
       {
         "tag": "#89L000RPP",
         "name": "محمد11228",
         "th": 18,
         "pos": 1,
-        "attacks": 0
+        "attacks": 1
       },
       {
         "tag": "#YQV88RCCV",
         "name": "..محمد11228..",
         "th": 14,
         "pos": 5,
-        "attacks": 0
+        "attacks": 1
       },
       {
         "tag": "#G89YQ9UYQ",
         "name": "ABLRZL",
         "th": 11,
         "pos": 12,
-        "attacks": 0
+        "attacks": 1
       },
       {
         "tag": "#9L9U82G02",
@@ -14181,14 +14181,14 @@
         "name": "حجت",
         "th": 15,
         "pos": 6,
-        "attacks": 0
+        "attacks": 1
       },
       {
         "tag": "#GQYV9PCU8",
         "name": "خشم شب",
         "th": 11,
         "pos": 11,
-        "attacks": 0
+        "attacks": 1
       },
       {
         "tag": "#RY9JR9RU8",
@@ -14216,14 +14216,14 @@
         "name": "خشم اژدها",
         "th": 12,
         "pos": 9,
-        "attacks": 0
+        "attacks": 1
       },
       {
         "tag": "#QVPL8LJGV",
         "name": "♕♕♕♕♕",
         "th": 11,
         "pos": 10,
-        "attacks": 0
+        "attacks": 1
       },
       {
         "tag": "#YGGQ0YCP0",
@@ -14233,7 +14233,7 @@
         "attacks": 0
       }
     ],
-    "at": "2026-12-04T03:43:15.048Z",
+    "at": "2026-12-04T13:49:37.691Z",
     "source": "cwl"
   }
 }

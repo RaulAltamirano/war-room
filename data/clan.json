@@ -16,7 +16,7 @@
   },
   "clanLevel": 7,
   "clanPoints": 29700,
-  "clanBuilderBasePoints": 18202,
+  "clanBuilderBasePoints": 18221,
   "clanCapitalPoints": 1002,
   "capitalLeague": {
     "id": 85000005,
@@ -49,7 +49,7 @@
         "id": 105000022,
         "name": "P.E.K.K.A League 22"
       },
-      "trophies": 624,
+      "trophies": 643,
       "builderBaseTrophies": 2926,
       "clanRank": 1,
       "previousClanRank": 1,
@@ -98,7 +98,7 @@
       "builderBaseTrophies": 2424,
       "clanRank": 2,
       "previousClanRank": 2,
-      "donations": 651,
+      "donations": 691,
       "donationsReceived": 239,
       "playerHouse": {
         "elements": [
@@ -184,7 +184,7 @@
         "id": 105000017,
         "name": "Witch League 17"
       },
-      "trophies": 19,
+      "trophies": 46,
       "builderBaseTrophies": 2410,
       "clanRank": 4,
       "previousClanRank": 4,
@@ -438,7 +438,7 @@
       "builderBaseTrophies": 2390,
       "clanRank": 10,
       "previousClanRank": 10,
-      "donations": 334,
+      "donations": 401,
       "donationsReceived": 132,
       "builderBaseLeague": {
         "id": 44000021,
@@ -491,6 +491,51 @@
       }
     },
     {
+      "tag": "#GPYCLGLGG",
+      "name": "KOLET",
+      "role": "member",
+      "townHallLevel": 11,
+      "expLevel": 79,
+      "league": {
+        "id": 29000000,
+        "name": "Unranked"
+      },
+      "leagueTier": {
+        "id": 105000010,
+        "name": "Wizard League 10"
+      },
+      "trophies": 96,
+      "builderBaseTrophies": 1146,
+      "clanRank": 12,
+      "previousClanRank": 14,
+      "donations": 0,
+      "donationsReceived": 0,
+      "playerHouse": {
+        "elements": [
+          {
+            "type": "ground",
+            "id": 82000000
+          },
+          {
+            "type": "walls",
+            "id": 82000048
+          },
+          {
+            "type": "roof",
+            "id": 82000009
+          },
+          {
+            "type": "decoration",
+            "id": 82000058
+          }
+        ]
+      },
+      "builderBaseLeague": {
+        "id": 44000011,
+        "name": "Stone League IV"
+      }
+    },
+    {
       "tag": "#QV20QPJGR",
       "name": "Casdo",
       "role": "member",
@@ -506,7 +551,7 @@
       },
       "trophies": 71,
       "builderBaseTrophies": 1637,
-      "clanRank": 12,
+      "clanRank": 13,
       "previousClanRank": 12,
       "donations": 0,
       "donationsReceived": 0,
@@ -550,9 +595,9 @@
         "name": "Wizard League 10"
       },
       "trophies": 54,
-      "builderBaseTrophies": 2245,
-      "clanRank": 13,
-      "previousClanRank": 14,
+      "builderBaseTrophies": 2277,
+      "clanRank": 14,
+      "previousClanRank": 13,
       "donations": 24,
       "donationsReceived": 133,
       "playerHouse": {
@@ -578,51 +623,6 @@
       "builderBaseLeague": {
         "id": 44000021,
         "name": "Brass League II"
-      }
-    },
-    {
-      "tag": "#GPYCLGLGG",
-      "name": "KOLET",
-      "role": "member",
-      "townHallLevel": 11,
-      "expLevel": 78,
-      "league": {
-        "id": 29000000,
-        "name": "Unranked"
-      },
-      "leagueTier": {
-        "id": 105000010,
-        "name": "Wizard League 10"
-      },
-      "trophies": 25,
-      "builderBaseTrophies": 1146,
-      "clanRank": 14,
-      "previousClanRank": 13,
-      "donations": 0,
-      "donationsReceived": 0,
-      "playerHouse": {
-        "elements": [
-          {
-            "type": "ground",
-            "id": 82000000
-          },
-          {
-            "type": "walls",
-            "id": 82000048
-          },
-          {
-            "type": "roof",
-            "id": 82000009
-          },
-          {
-            "type": "decoration",
-            "id": 82000058
-          }
-        ]
-      },
-      "builderBaseLeague": {
-        "id": 44000011,
-        "name": "Stone League IV"
       }
     },
     {
@@ -1029,7 +1029,7 @@
       "clanRank": 24,
       "previousClanRank": 25,
       "donations": 11,
-      "donationsReceived": 466,
+      "donationsReceived": 533,
       "builderBaseLeague": {
         "id": 44000017,
         "name": "Copper League III"
@@ -1145,11 +1145,11 @@
         "name": "Skeleton League 1"
       },
       "trophies": 120,
-      "builderBaseTrophies": 40,
+      "builderBaseTrophies": 79,
       "clanRank": 28,
       "previousClanRank": 30,
       "donations": 201,
-      "donationsReceived": 405,
+      "donationsReceived": 445,
       "playerHouse": {
         "elements": [
           {
