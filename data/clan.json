@@ -15,8 +15,8 @@
     "medium": "https://api-assets.clashofclans.com/badges/200/3WD9AyeJMStQAh63HOjfWS90nA875oTgg1GWUO5-c8g.png"
   },
   "clanLevel": 7,
-  "clanPoints": 30100,
-  "clanBuilderBasePoints": 18145,
+  "clanPoints": 29700,
+  "clanBuilderBasePoints": 18202,
   "clanCapitalPoints": 1002,
   "capitalLeague": {
     "id": 85000005,
@@ -49,11 +49,11 @@
         "id": 105000022,
         "name": "P.E.K.K.A League 22"
       },
-      "trophies": 597,
+      "trophies": 624,
       "builderBaseTrophies": 2926,
       "clanRank": 1,
       "previousClanRank": 1,
-      "donations": 200,
+      "donations": 326,
       "donationsReceived": 0,
       "playerHouse": {
         "elements": [
@@ -98,8 +98,8 @@
       "builderBaseTrophies": 2424,
       "clanRank": 2,
       "previousClanRank": 2,
-      "donations": 376,
-      "donationsReceived": 186,
+      "donations": 651,
+      "donationsReceived": 239,
       "playerHouse": {
         "elements": [
           {
@@ -274,12 +274,12 @@
         "id": 105000015,
         "name": "Valkyrie League 15"
       },
-      "trophies": 67,
+      "trophies": 377,
       "builderBaseTrophies": 1831,
       "clanRank": 6,
       "previousClanRank": 6,
       "donations": 0,
-      "donationsReceived": 0,
+      "donationsReceived": 432,
       "builderBaseLeague": {
         "id": 44000018,
         "name": "Copper League II"
@@ -303,7 +303,7 @@
       "builderBaseTrophies": 2343,
       "clanRank": 7,
       "previousClanRank": 7,
-      "donations": 121,
+      "donations": 141,
       "donationsReceived": 0,
       "playerHouse": {
         "elements": [
@@ -393,7 +393,7 @@
       "builderBaseTrophies": 1860,
       "clanRank": 9,
       "previousClanRank": 9,
-      "donations": 99,
+      "donations": 119,
       "donationsReceived": 126,
       "playerHouse": {
         "elements": [
@@ -438,7 +438,7 @@
       "builderBaseTrophies": 2390,
       "clanRank": 10,
       "previousClanRank": 10,
-      "donations": 267,
+      "donations": 334,
       "donationsReceived": 132,
       "builderBaseLeague": {
         "id": 44000021,
@@ -504,10 +504,10 @@
         "id": 105000010,
         "name": "Wizard League 10"
       },
-      "trophies": 58,
+      "trophies": 71,
       "builderBaseTrophies": 1637,
       "clanRank": 12,
-      "previousClanRank": 13,
+      "previousClanRank": 12,
       "donations": 0,
       "donationsReceived": 0,
       "playerHouse": {
@@ -536,6 +536,51 @@
       }
     },
     {
+      "tag": "#LY9J99L9G",
+      "name": "cozo 2000",
+      "role": "admin",
+      "townHallLevel": 11,
+      "expLevel": 95,
+      "league": {
+        "id": 29000000,
+        "name": "Unranked"
+      },
+      "leagueTier": {
+        "id": 105000010,
+        "name": "Wizard League 10"
+      },
+      "trophies": 54,
+      "builderBaseTrophies": 2245,
+      "clanRank": 13,
+      "previousClanRank": 14,
+      "donations": 24,
+      "donationsReceived": 133,
+      "playerHouse": {
+        "elements": [
+          {
+            "type": "ground",
+            "id": 82000164
+          },
+          {
+            "type": "walls",
+            "id": 82000163
+          },
+          {
+            "type": "roof",
+            "id": 82000010
+          },
+          {
+            "type": "decoration",
+            "id": 82000062
+          }
+        ]
+      },
+      "builderBaseLeague": {
+        "id": 44000021,
+        "name": "Brass League II"
+      }
+    },
+    {
       "tag": "#GPYCLGLGG",
       "name": "KOLET",
       "role": "member",
@@ -551,8 +596,8 @@
       },
       "trophies": 25,
       "builderBaseTrophies": 1146,
-      "clanRank": 13,
-      "previousClanRank": 12,
+      "clanRank": 14,
+      "previousClanRank": 13,
       "donations": 0,
       "donationsReceived": 0,
       "playerHouse": {
@@ -581,51 +626,6 @@
       }
     },
     {
-      "tag": "#LY9J99L9G",
-      "name": "cozo 2000",
-      "role": "admin",
-      "townHallLevel": 11,
-      "expLevel": 95,
-      "league": {
-        "id": 29000000,
-        "name": "Unranked"
-      },
-      "leagueTier": {
-        "id": 105000010,
-        "name": "Wizard League 10"
-      },
-      "trophies": 0,
-      "builderBaseTrophies": 2208,
-      "clanRank": 14,
-      "previousClanRank": 14,
-      "donations": 0,
-      "donationsReceived": 133,
-      "playerHouse": {
-        "elements": [
-          {
-            "type": "ground",
-            "id": 82000164
-          },
-          {
-            "type": "walls",
-            "id": 82000163
-          },
-          {
-            "type": "roof",
-            "id": 82000010
-          },
-          {
-            "type": "decoration",
-            "id": 82000062
-          }
-        ]
-      },
-      "builderBaseLeague": {
-        "id": 44000021,
-        "name": "Brass League II"
-      }
-    },
-    {
       "tag": "#YJ8VRVPY",
       "name": "Brandon2.0 07",
       "role": "admin",
@@ -643,7 +643,7 @@
       "builderBaseTrophies": 1439,
       "clanRank": 15,
       "previousClanRank": 15,
-      "donations": 0,
+      "donations": 233,
       "donationsReceived": 0,
       "builderBaseLeague": {
         "id": 44000014,
@@ -655,7 +655,7 @@
       "name": "trueno⚡️",
       "role": "member",
       "townHallLevel": 10,
-      "expLevel": 72,
+      "expLevel": 73,
       "league": {
         "id": 29000000,
         "name": "Unranked"
@@ -665,7 +665,7 @@
         "name": "Archer League 8"
       },
       "trophies": 0,
-      "builderBaseTrophies": 1561,
+      "builderBaseTrophies": 1662,
       "clanRank": 16,
       "previousClanRank": 16,
       "donations": 0,
@@ -691,8 +691,8 @@
         ]
       },
       "builderBaseLeague": {
-        "id": 44000015,
-        "name": "Copper League V"
+        "id": 44000016,
+        "name": "Copper League IV"
       }
     },
     {
@@ -935,7 +935,7 @@
         "name": "Barbarian League 6"
       },
       "trophies": 0,
-      "builderBaseTrophies": 2193,
+      "builderBaseTrophies": 2228,
       "clanRank": 22,
       "previousClanRank": 22,
       "donations": 0,
@@ -961,53 +961,8 @@
         ]
       },
       "builderBaseLeague": {
-        "id": 44000020,
-        "name": "Brass League III"
-      }
-    },
-    {
-      "tag": "#G09LQLJV0",
-      "name": "Shiba",
-      "role": "member",
-      "townHallLevel": 11,
-      "expLevel": 71,
-      "league": {
-        "id": 29000000,
-        "name": "Unranked"
-      },
-      "leagueTier": {
-        "id": 105000006,
-        "name": "Barbarian League 6"
-      },
-      "trophies": 0,
-      "builderBaseTrophies": 455,
-      "clanRank": 23,
-      "previousClanRank": 23,
-      "donations": 0,
-      "donationsReceived": 0,
-      "playerHouse": {
-        "elements": [
-          {
-            "type": "ground",
-            "id": 82000001
-          },
-          {
-            "type": "walls",
-            "id": 82000048
-          },
-          {
-            "type": "roof",
-            "id": 82000028
-          },
-          {
-            "type": "decoration",
-            "id": 82000061
-          }
-        ]
-      },
-      "builderBaseLeague": {
-        "id": 44000004,
-        "name": "Wood League I"
+        "id": 44000021,
+        "name": "Brass League II"
       }
     },
     {
@@ -1026,7 +981,7 @@
       },
       "trophies": 0,
       "builderBaseTrophies": 1618,
-      "clanRank": 24,
+      "clanRank": 23,
       "previousClanRank": 24,
       "donations": 0,
       "donationsReceived": 0,
@@ -1071,10 +1026,10 @@
       },
       "trophies": 0,
       "builderBaseTrophies": 1791,
-      "clanRank": 25,
+      "clanRank": 24,
       "previousClanRank": 25,
       "donations": 11,
-      "donationsReceived": 399,
+      "donationsReceived": 466,
       "builderBaseLeague": {
         "id": 44000017,
         "name": "Copper League III"
@@ -1085,7 +1040,7 @@
       "name": "murdoc",
       "role": "member",
       "townHallLevel": 11,
-      "expLevel": 66,
+      "expLevel": 67,
       "league": {
         "id": 29000000,
         "name": "Unranked"
@@ -1096,7 +1051,7 @@
       },
       "trophies": 0,
       "builderBaseTrophies": 111,
-      "clanRank": 26,
+      "clanRank": 25,
       "previousClanRank": 26,
       "donations": 0,
       "donationsReceived": 0,
@@ -1121,7 +1076,7 @@
       },
       "trophies": 0,
       "builderBaseTrophies": 586,
-      "clanRank": 27,
+      "clanRank": 26,
       "previousClanRank": 27,
       "donations": 0,
       "donationsReceived": 0,
@@ -1154,25 +1109,70 @@
       "tag": "#QLJRGP2C9",
       "name": "ZackyB",
       "role": "admin",
-      "townHallLevel": 9,
-      "expLevel": 53,
+      "townHallLevel": 10,
+      "expLevel": 54,
       "league": {
         "id": 29000000,
         "name": "Unranked"
       },
       "leagueTier": {
-        "id": 105000003,
-        "name": "Skeleton League 3"
+        "id": 105000004,
+        "name": "Barbarian League 4"
       },
       "trophies": 0,
       "builderBaseTrophies": 109,
-      "clanRank": 28,
+      "clanRank": 27,
       "previousClanRank": 28,
       "donations": 0,
       "donationsReceived": 0,
       "builderBaseLeague": {
         "id": 44000001,
         "name": "Wood League IV"
+      }
+    },
+    {
+      "tag": "#R9RPQGVV9",
+      "name": "Lăn̈cəløt",
+      "role": "member",
+      "townHallLevel": 7,
+      "expLevel": 33,
+      "league": {
+        "id": 29000000,
+        "name": "Unranked"
+      },
+      "leagueTier": {
+        "id": 105000001,
+        "name": "Skeleton League 1"
+      },
+      "trophies": 120,
+      "builderBaseTrophies": 40,
+      "clanRank": 28,
+      "previousClanRank": 30,
+      "donations": 201,
+      "donationsReceived": 405,
+      "playerHouse": {
+        "elements": [
+          {
+            "type": "ground",
+            "id": 82000000
+          },
+          {
+            "type": "walls",
+            "id": 82000048
+          },
+          {
+            "type": "roof",
+            "id": 82000011
+          },
+          {
+            "type": "decoration",
+            "id": 82000058
+          }
+        ]
+      },
+      "builderBaseLeague": {
+        "id": 44000000,
+        "name": "Wood League V"
       }
     },
     {
@@ -1221,11 +1221,11 @@
       }
     },
     {
-      "tag": "#R9RPQGVV9",
-      "name": "Lăn̈cəløt",
+      "tag": "#G09LQLJV0",
+      "name": "Shiba",
       "role": "member",
-      "townHallLevel": 6,
-      "expLevel": 27,
+      "townHallLevel": 11,
+      "expLevel": 71,
       "league": {
         "id": 29000000,
         "name": "Unranked"
@@ -1235,16 +1235,16 @@
         "name": "Unranked"
       },
       "trophies": 0,
-      "builderBaseTrophies": 40,
+      "builderBaseTrophies": 455,
       "clanRank": 30,
-      "previousClanRank": 30,
-      "donations": 201,
-      "donationsReceived": 145,
+      "previousClanRank": 23,
+      "donations": 0,
+      "donationsReceived": 0,
       "playerHouse": {
         "elements": [
           {
             "type": "ground",
-            "id": 82000000
+            "id": 82000001
           },
           {
             "type": "walls",
@@ -1252,17 +1252,17 @@
           },
           {
             "type": "roof",
-            "id": 82000011
+            "id": 82000028
           },
           {
             "type": "decoration",
-            "id": 82000058
+            "id": 82000061
           }
         ]
       },
       "builderBaseLeague": {
-        "id": 44000000,
-        "name": "Wood League V"
+        "id": 44000004,
+        "name": "Wood League I"
       }
     },
     {
@@ -1283,7 +1283,7 @@
       "builderBaseTrophies": 2131,
       "clanRank": 31,
       "previousClanRank": 31,
-      "donations": 0,
+      "donations": 47,
       "donationsReceived": 0,
       "playerHouse": {
         "elements": [

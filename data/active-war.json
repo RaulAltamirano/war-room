@@ -2,8 +2,8 @@
   "state": "inWar",
   "teamSize": 15,
   "attacksPerMember": 1,
-  "rival": "Rain_citi”",
-  "rivalTag": "#2UL0P02RL",
+  "rival": "عقاب وار",
+  "rivalTag": "#2LYLVVL29",
   "us": [
     {
       "tag": "#Y0PPGVQL2",
@@ -23,8 +23,8 @@
       "tag": "#8ULYVJ09P",
       "name": "Meliodas",
       "th": 16,
-      "pos": 2,
-      "attacks": 0
+      "pos": 3,
+      "attacks": 1
     },
     {
       "tag": "#GP2PGPUVJ",
@@ -66,7 +66,7 @@
       "name": "Casdo",
       "th": 11,
       "pos": 14,
-      "attacks": 1
+      "attacks": 0
     },
     {
       "tag": "#GGUV8U2LQ",
@@ -80,7 +80,7 @@
       "name": "Abrasive7X",
       "th": 13,
       "pos": 8,
-      "attacks": 0
+      "attacks": 1
     },
     {
       "tag": "#2PJGU2YGJ",
@@ -93,7 +93,7 @@
       "tag": "#Y9GU8QYYG",
       "name": "kssto",
       "th": 16,
-      "pos": 3,
+      "pos": 2,
       "attacks": 1
     },
     {
@@ -113,111 +113,111 @@
   ],
   "them": [
     {
-      "tag": "#GC2QGU2PG",
-      "name": "erfan",
-      "th": 9,
-      "pos": 15,
-      "attacks": 0
-    },
-    {
-      "tag": "#GYPL8Y9Y8",
-      "name": "«.shadow boy.»",
-      "th": 11,
-      "pos": 10,
-      "attacks": 0
-    },
-    {
-      "tag": "#LJ0PYJCCV",
-      "name": "Amir",
-      "th": 14,
-      "pos": 3,
-      "attacks": 0
-    },
-    {
-      "tag": "#QY88Q09CP",
-      "name": "yasin.83♣️",
-      "th": 14,
-      "pos": 2,
-      "attacks": 0
-    },
-    {
-      "tag": "#GPRP9YUQG",
-      "name": "2★M.A.N.Y★2",
+      "tag": "#QGC08JY8P",
+      "name": "bird of prey",
       "th": 13,
-      "pos": 4,
-      "attacks": 0
-    },
-    {
-      "tag": "#GPR9GRRQU",
-      "name": "THE STRANGER",
-      "th": 9,
-      "pos": 14,
-      "attacks": 0
-    },
-    {
-      "tag": "#P8C0Q0002",
-      "name": "mahdi",
-      "th": 9,
-      "pos": 13,
-      "attacks": 0
-    },
-    {
-      "tag": "#LYG8PRVY2",
-      "name": "M.A.N.Y",
-      "th": 16,
-      "pos": 1,
-      "attacks": 0
-    },
-    {
-      "tag": "#G28LJVY9Y",
-      "name": "hacker⚔︎",
-      "th": 12,
-      "pos": 5,
-      "attacks": 0
-    },
-    {
-      "tag": "#RPPGGLYCY",
-      "name": "mohammad",
-      "th": 10,
-      "pos": 11,
-      "attacks": 0
-    },
-    {
-      "tag": "#LVPY9QG0V",
-      "name": "محمد رضا",
-      "th": 12,
       "pos": 7,
       "attacks": 0
     },
     {
-      "tag": "#GPUQL99L8",
-      "name": "abolfazl<2004>",
-      "th": 12,
-      "pos": 6,
+      "tag": "#9LVGJP2RJ",
+      "name": "da^_^sh!amir~",
+      "th": 14,
+      "pos": 4,
       "attacks": 0
     },
     {
-      "tag": "#G8J9CQPQ8",
-      "name": ".prince boy.",
-      "th": 10,
-      "pos": 12,
-      "attacks": 0
-    },
-    {
-      "tag": "#GVRVVQRG8",
-      "name": "پویا",
+      "tag": "#G0YYRGLJP",
+      "name": "مهاجر",
       "th": 12,
       "pos": 8,
       "attacks": 0
     },
     {
-      "tag": "#QCRYGJ99U",
-      "name": "lll.mahdi.lll",
+      "tag": "#89L000RPP",
+      "name": "محمد11228",
+      "th": 18,
+      "pos": 1,
+      "attacks": 0
+    },
+    {
+      "tag": "#YQV88RCCV",
+      "name": "..محمد11228..",
+      "th": 14,
+      "pos": 5,
+      "attacks": 0
+    },
+    {
+      "tag": "#G89YQ9UYQ",
+      "name": "ABLRZL",
       "th": 11,
+      "pos": 12,
+      "attacks": 0
+    },
+    {
+      "tag": "#9L9U82G02",
+      "name": "nima",
+      "th": 15,
+      "pos": 3,
+      "attacks": 0
+    },
+    {
+      "tag": "#YU282U0JJ",
+      "name": "حجت",
+      "th": 15,
+      "pos": 6,
+      "attacks": 0
+    },
+    {
+      "tag": "#GQYV9PCU8",
+      "name": "خشم شب",
+      "th": 11,
+      "pos": 11,
+      "attacks": 0
+    },
+    {
+      "tag": "#RY9JR9RU8",
+      "name": "سلمان بلوچ",
+      "th": 9,
+      "pos": 15,
+      "attacks": 0
+    },
+    {
+      "tag": "#RPGL9QLP8",
+      "name": "ابوالفضل",
+      "th": 11,
+      "pos": 13,
+      "attacks": 1
+    },
+    {
+      "tag": "#GV0YLYUY2",
+      "name": "خانمی",
+      "th": 9,
+      "pos": 14,
+      "attacks": 0
+    },
+    {
+      "tag": "#QV9GPUVPP",
+      "name": "خشم اژدها",
+      "th": 12,
       "pos": 9,
+      "attacks": 0
+    },
+    {
+      "tag": "#QVPL8LJGV",
+      "name": "♕♕♕♕♕",
+      "th": 11,
+      "pos": 10,
+      "attacks": 0
+    },
+    {
+      "tag": "#YGGQ0YCP0",
+      "name": "نرگس بانو .01.",
+      "th": 18,
+      "pos": 2,
       "attacks": 0
     }
   ],
-  "at": "2026-12-03T02:48:02.736Z",
+  "at": "2026-12-04T03:43:15.048Z",
   "source": "cwl"
 }
