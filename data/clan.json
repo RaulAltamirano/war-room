@@ -98,7 +98,7 @@
       "builderBaseTrophies": 2424,
       "clanRank": 2,
       "previousClanRank": 2,
-      "donations": 1006,
+      "donations": 1026,
       "donationsReceived": 239,
       "playerHouse": {
         "elements": [
@@ -507,7 +507,7 @@
       "trophies": 111,
       "builderBaseTrophies": 1637,
       "clanRank": 12,
-      "previousClanRank": 12,
+      "previousClanRank": 13,
       "donations": 0,
       "donationsReceived": 0,
       "playerHouse": {
@@ -552,7 +552,7 @@
       "trophies": 96,
       "builderBaseTrophies": 1146,
       "clanRank": 13,
-      "previousClanRank": 14,
+      "previousClanRank": 12,
       "donations": 0,
       "donationsReceived": 0,
       "playerHouse": {
@@ -597,7 +597,7 @@
       "trophies": 94,
       "builderBaseTrophies": 2277,
       "clanRank": 14,
-      "previousClanRank": 13,
+      "previousClanRank": 14,
       "donations": 24,
       "donationsReceived": 133,
       "playerHouse": {
@@ -700,7 +700,7 @@
       "name": "demiur",
       "role": "member",
       "townHallLevel": 12,
-      "expLevel": 87,
+      "expLevel": 88,
       "league": {
         "id": 29000000,
         "name": "Unranked"
@@ -1144,12 +1144,12 @@
         "id": 105000001,
         "name": "Skeleton League 1"
       },
-      "trophies": 120,
+      "trophies": 160,
       "builderBaseTrophies": 94,
       "clanRank": 28,
       "previousClanRank": 28,
       "donations": 201,
-      "donationsReceived": 785,
+      "donationsReceived": 805,
       "playerHouse": {
         "elements": [
           {
