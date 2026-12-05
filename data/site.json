@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T12:21:00Z",
+  "generatedAt": "2026-12-05T20:44:39Z",
   "clan": {
     "name": "clandestinos",
     "level": 7,
@@ -12,7 +12,7 @@
     "league": "Plata I",
     "capLeague": "Plata II",
     "trophies": 29700,
-    "builder": 18214,
+    "builder": 18265,
     "capital": 1002,
     "members": 32,
     "freq": "Siempre",
@@ -63,7 +63,7 @@
       "..::MURDOC::..",
       "C",
       16,
-      214,
+      215,
       346,
       0,
       2926
@@ -73,7 +73,7 @@
       "M",
       16,
       217,
-      1026,
+      1111,
       239,
       2424
     ],
@@ -108,9 +108,9 @@
       "Abrasive7X",
       "C",
       13,
-      106,
+      107,
       0,
-      477,
+      522,
       1831
     ],
     [
@@ -136,7 +136,7 @@
       "M",
       14,
       163,
-      119,
+      139,
       126,
       1860
     ],
@@ -168,15 +168,6 @@
       1637
     ],
     [
-      "KOLET",
-      "M",
-      11,
-      79,
-      0,
-      0,
-      1146
-    ],
-    [
       "cozo 2000",
       "E",
       11,
@@ -184,6 +175,15 @@
       24,
       133,
       2277
+    ],
+    [
+      "KOLET",
+      "M",
+      11,
+      79,
+      0,
+      0,
+      1146
     ],
     [
       "Brandon2.0 07",
@@ -201,7 +201,7 @@
       73,
       0,
       132,
-      1662
+      1680
     ],
     [
       "demiur",
@@ -252,10 +252,10 @@
       "jhon cna",
       "M",
       10,
-      78,
+      79,
       0,
       0,
-      2210
+      2303
     ],
     [
       "kerrykopito",
@@ -306,9 +306,9 @@
       "Lăn̈cəløt",
       "M",
       8,
-      36,
+      38,
       201,
-      805,
+      865,
       94
     ],
     [
@@ -332,7 +332,7 @@
     [
       "Nicolás",
       "E",
-      14,
+      15,
       155,
       47,
       0,
@@ -14491,21 +14491,21 @@
         "name": "Meliodas",
         "th": 16,
         "pos": 3,
-        "attacks": 0
+        "attacks": 1
       },
       {
         "tag": "#GP2PGPUVJ",
         "name": "Pete Zahut",
         "th": 15,
         "pos": 4,
-        "attacks": 0
+        "attacks": 1
       },
       {
         "tag": "#LY9J99L9G",
         "name": "cozo 2000",
         "th": 11,
         "pos": 12,
-        "attacks": 0
+        "attacks": 1
       },
       {
         "tag": "#8VJYRRGQ",
@@ -14519,7 +14519,7 @@
         "name": "Lightwood",
         "th": 14,
         "pos": 6,
-        "attacks": 0
+        "attacks": 1
       },
       {
         "tag": "#R2ULCJ0J8",
@@ -14561,7 +14561,7 @@
         "name": "kssto",
         "th": 16,
         "pos": 2,
-        "attacks": 0
+        "attacks": 1
       },
       {
         "tag": "#G0CQCCQR9",
@@ -14668,7 +14668,7 @@
         "name": "RaTheKiNG",
         "th": 12,
         "pos": 8,
-        "attacks": 0
+        "attacks": 1
       },
       {
         "tag": "#QJVLVGU22",
@@ -14682,10 +14682,10 @@
         "name": "Panda",
         "th": 18,
         "pos": 1,
-        "attacks": 0
+        "attacks": 1
       }
     ],
-    "at": "2026-12-05T12:21:00.459Z",
+    "at": "2026-12-05T20:44:39.816Z",
     "source": "cwl"
   }
 }

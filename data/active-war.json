@@ -24,21 +24,21 @@
       "name": "Meliodas",
       "th": 16,
       "pos": 3,
-      "attacks": 0
+      "attacks": 1
     },
     {
       "tag": "#GP2PGPUVJ",
       "name": "Pete Zahut",
       "th": 15,
       "pos": 4,
-      "attacks": 0
+      "attacks": 1
     },
     {
       "tag": "#LY9J99L9G",
       "name": "cozo 2000",
       "th": 11,
       "pos": 12,
-      "attacks": 0
+      "attacks": 1
     },
     {
       "tag": "#8VJYRRGQ",
@@ -52,7 +52,7 @@
       "name": "Lightwood",
       "th": 14,
       "pos": 6,
-      "attacks": 0
+      "attacks": 1
     },
     {
       "tag": "#R2ULCJ0J8",
@@ -94,7 +94,7 @@
       "name": "kssto",
       "th": 16,
       "pos": 2,
-      "attacks": 0
+      "attacks": 1
     },
     {
       "tag": "#G0CQCCQR9",
@@ -201,7 +201,7 @@
       "name": "RaTheKiNG",
       "th": 12,
       "pos": 8,
-      "attacks": 0
+      "attacks": 1
     },
     {
       "tag": "#QJVLVGU22",
@@ -215,9 +215,9 @@
       "name": "Panda",
       "th": 18,
       "pos": 1,
-      "attacks": 0
+      "attacks": 1
     }
   ],
-  "at": "2026-12-05T12:21:00.459Z",
+  "at": "2026-12-05T20:44:39.816Z",
   "source": "cwl"
 }
