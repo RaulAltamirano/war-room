@@ -16,7 +16,7 @@
   },
   "clanLevel": 7,
   "clanPoints": 29700,
-  "clanBuilderBasePoints": 18212,
+  "clanBuilderBasePoints": 18214,
   "clanCapitalPoints": 1002,
   "capitalLeague": {
     "id": 85000005,
@@ -49,11 +49,11 @@
         "id": 105000022,
         "name": "P.E.K.K.A League 22"
       },
-      "trophies": 643,
+      "trophies": 671,
       "builderBaseTrophies": 2926,
       "clanRank": 1,
       "previousClanRank": 1,
-      "donations": 326,
+      "donations": 346,
       "donationsReceived": 0,
       "playerHouse": {
         "elements": [
@@ -98,7 +98,7 @@
       "builderBaseTrophies": 2424,
       "clanRank": 2,
       "previousClanRank": 2,
-      "donations": 791,
+      "donations": 1006,
       "donationsReceived": 239,
       "playerHouse": {
         "elements": [
@@ -143,7 +143,7 @@
       "builderBaseTrophies": 3204,
       "clanRank": 3,
       "previousClanRank": 3,
-      "donations": 105,
+      "donations": 115,
       "donationsReceived": 0,
       "playerHouse": {
         "elements": [
@@ -279,7 +279,7 @@
       "clanRank": 6,
       "previousClanRank": 6,
       "donations": 0,
-      "donationsReceived": 432,
+      "donationsReceived": 477,
       "builderBaseLeague": {
         "id": 44000018,
         "name": "Copper League II"
@@ -504,7 +504,7 @@
         "id": 105000010,
         "name": "Wizard League 10"
       },
-      "trophies": 97,
+      "trophies": 111,
       "builderBaseTrophies": 1637,
       "clanRank": 12,
       "previousClanRank": 12,
@@ -594,7 +594,7 @@
         "id": 105000010,
         "name": "Wizard League 10"
       },
-      "trophies": 54,
+      "trophies": 94,
       "builderBaseTrophies": 2277,
       "clanRank": 14,
       "previousClanRank": 13,
@@ -1135,7 +1135,7 @@
       "name": "Lăn̈cəløt",
       "role": "member",
       "townHallLevel": 8,
-      "expLevel": 35,
+      "expLevel": 36,
       "league": {
         "id": 29000000,
         "name": "Unranked"
@@ -1145,11 +1145,11 @@
         "name": "Skeleton League 1"
       },
       "trophies": 120,
-      "builderBaseTrophies": 79,
+      "builderBaseTrophies": 94,
       "clanRank": 28,
       "previousClanRank": 28,
       "donations": 201,
-      "donationsReceived": 585,
+      "donationsReceived": 785,
       "playerHouse": {
         "elements": [
           {

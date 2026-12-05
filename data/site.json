@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T21:44:37Z",
+  "generatedAt": "2026-12-05T03:13:13Z",
   "clan": {
     "name": "clandestinos",
     "level": 7,
@@ -12,7 +12,7 @@
     "league": "Plata I",
     "capLeague": "Plata II",
     "trophies": 29700,
-    "builder": 18212,
+    "builder": 18214,
     "capital": 1002,
     "members": 32,
     "freq": "Siempre",
@@ -64,7 +64,7 @@
       "C",
       16,
       214,
-      326,
+      346,
       0,
       2926
     ],
@@ -73,7 +73,7 @@
       "M",
       16,
       217,
-      791,
+      1006,
       239,
       2424
     ],
@@ -82,7 +82,7 @@
       "C",
       16,
       186,
-      105,
+      115,
       0,
       3204
     ],
@@ -110,7 +110,7 @@
       13,
       106,
       0,
-      432,
+      477,
       1831
     ],
     [
@@ -306,10 +306,10 @@
       "Lăn̈cəløt",
       "M",
       8,
-      35,
+      36,
       201,
-      585,
-      79
+      785,
+      94
     ],
     [
       "J-J POPEYE",
@@ -14466,7 +14466,7 @@
     }
   ],
   "activeWar": {
-    "state": "preparation",
+    "state": "inWar",
     "teamSize": 15,
     "attacksPerMember": 1,
     "rival": "Daola King",
@@ -14477,7 +14477,7 @@
         "name": "xlMURDOClx",
         "th": 14,
         "pos": 5,
-        "attacks": 0
+        "attacks": 1
       },
       {
         "tag": "#2VL98GPGU",
@@ -14540,7 +14540,7 @@
         "name": "joshua",
         "th": 11,
         "pos": 13,
-        "attacks": 0
+        "attacks": 1
       },
       {
         "tag": "#Q02JR2JYV",
@@ -14568,7 +14568,7 @@
         "name": "murdoc",
         "th": 11,
         "pos": 17,
-        "attacks": 0
+        "attacks": 1
       },
       {
         "tag": "#G92R92J98",
@@ -14654,7 +14654,7 @@
         "name": "tunminaung",
         "th": 13,
         "pos": 4,
-        "attacks": 0
+        "attacks": 1
       },
       {
         "tag": "#GJRVG92PG",
@@ -14685,7 +14685,7 @@
         "attacks": 0
       }
     ],
-    "at": "2026-12-04T21:44:37.813Z",
+    "at": "2026-12-05T03:13:13.492Z",
     "source": "cwl"
   }
 }
