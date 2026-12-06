@@ -1,16 +1,16 @@
 {
-  "state": "inWar",
+  "state": "preparation",
   "teamSize": 15,
   "attacksPerMember": 1,
-  "rival": "Daola King",
-  "rivalTag": "#2JQL8Y9PJ",
+  "rival": "saas",
+  "rivalTag": "#2QY00JCU9",
   "us": [
     {
       "tag": "#Y0PPGVQL2",
       "name": "xlMURDOClx",
       "th": 14,
       "pos": 5,
-      "attacks": 1
+      "attacks": 0
     },
     {
       "tag": "#2VL98GPGU",
@@ -24,35 +24,35 @@
       "name": "Meliodas",
       "th": 16,
       "pos": 3,
-      "attacks": 1
+      "attacks": 0
     },
     {
       "tag": "#GP2PGPUVJ",
       "name": "Pete Zahut",
       "th": 15,
       "pos": 4,
-      "attacks": 1
+      "attacks": 0
     },
     {
       "tag": "#LY9J99L9G",
       "name": "cozo 2000",
       "th": 11,
       "pos": 12,
-      "attacks": 1
+      "attacks": 0
     },
     {
       "tag": "#8VJYRRGQ",
       "name": "..::MURDOC::..",
       "th": 16,
       "pos": 1,
-      "attacks": 1
+      "attacks": 0
     },
     {
       "tag": "#Y8RYV2000",
       "name": "Lightwood",
       "th": 14,
       "pos": 6,
-      "attacks": 1
+      "attacks": 0
     },
     {
       "tag": "#R2ULCJ0J8",
@@ -73,7 +73,7 @@
       "name": "joshua",
       "th": 11,
       "pos": 13,
-      "attacks": 1
+      "attacks": 0
     },
     {
       "tag": "#Q02JR2JYV",
@@ -94,14 +94,14 @@
       "name": "kssto",
       "th": 16,
       "pos": 2,
-      "attacks": 1
+      "attacks": 0
     },
     {
       "tag": "#G0CQCCQR9",
       "name": "murdoc",
       "th": 11,
       "pos": 17,
-      "attacks": 1
+      "attacks": 0
     },
     {
       "tag": "#G92R92J98",
@@ -113,111 +113,111 @@
   ],
   "them": [
     {
-      "tag": "#GJ99RCVPY",
-      "name": "ukinam@",
-      "th": 12,
-      "pos": 13,
+      "tag": "#QY9R08VR9",
+      "name": "jeferson",
+      "th": 9,
+      "pos": 15,
       "attacks": 0
     },
     {
-      "tag": "#GJ2P2C0L8",
-      "name": "kevinske",
+      "tag": "#LL9CC2P9Q",
+      "name": "JLCF1307",
       "th": 13,
-      "pos": 5,
-      "attacks": 0
-    },
-    {
-      "tag": "#Q2G020C2V",
-      "name": "ÀÑÍMÀL",
-      "th": 16,
       "pos": 3,
       "attacks": 0
     },
     {
-      "tag": "#GGR0J88PG",
-      "name": "Aarush",
+      "tag": "#LJCQU9LU2",
+      "name": "boxgamer FULL",
+      "th": 12,
+      "pos": 5,
+      "attacks": 0
+    },
+    {
+      "tag": "#QR9JGJPLP",
+      "name": "Full JL",
+      "th": 11,
+      "pos": 7,
+      "attacks": 0
+    },
+    {
+      "tag": "#LJPPYLQCR",
+      "name": "Capitao_Ro_Top",
+      "th": 11,
+      "pos": 8,
+      "attacks": 0
+    },
+    {
+      "tag": "#QGJL2L000",
+      "name": "King Pedro",
+      "th": 10,
+      "pos": 14,
+      "attacks": 0
+    },
+    {
+      "tag": "#GGPU2RV8R",
+      "name": "boxgamer 3",
+      "th": 10,
+      "pos": 11,
+      "attacks": 0
+    },
+    {
+      "tag": "#QPJUVUVVG",
+      "name": "robin",
       "th": 13,
       "pos": 6,
       "attacks": 0
     },
     {
-      "tag": "#GYP2GPRGL",
-      "name": "SONA",
-      "th": 12,
-      "pos": 10,
+      "tag": "#28CCGRPVL",
+      "name": "boxgamer",
+      "th": 15,
+      "pos": 1,
       "attacks": 0
     },
     {
-      "tag": "#YJ02YV9Y8",
-      "name": "SUPERMAN",
-      "th": 12,
-      "pos": 11,
-      "attacks": 0
-    },
-    {
-      "tag": "#G0LCJ00LG",
-      "name": "HairyHarry2015",
-      "th": 12,
-      "pos": 15,
-      "attacks": 0
-    },
-    {
-      "tag": "#GPP2V2GCJ",
-      "name": "mrchandanboro",
-      "th": 17,
-      "pos": 2,
-      "attacks": 0
-    },
-    {
-      "tag": "#G0UC8U8YJ",
-      "name": "vencezkie",
-      "th": 12,
-      "pos": 9,
-      "attacks": 0
-    },
-    {
-      "tag": "#G9QVCPYPY",
-      "name": "Elias",
-      "th": 12,
-      "pos": 14,
-      "attacks": 0
-    },
-    {
-      "tag": "#R88VJPGVV",
-      "name": "tunminaung",
-      "th": 13,
-      "pos": 4,
-      "attacks": 1
-    },
-    {
-      "tag": "#GJRVG92PG",
-      "name": "Dark Goddess",
-      "th": 12,
+      "tag": "#L9QQGCVGC",
+      "name": "gamezx64",
+      "th": 10,
       "pos": 12,
       "attacks": 0
     },
     {
-      "tag": "#QRPVJCLYQ",
-      "name": "RaTheKiNG",
-      "th": 12,
-      "pos": 8,
-      "attacks": 1
-    },
-    {
-      "tag": "#QJVLVGU22",
-      "name": "Akabir",
-      "th": 13,
-      "pos": 7,
+      "tag": "#QRV9RUCPG",
+      "name": "Goabao",
+      "th": 10,
+      "pos": 13,
       "attacks": 0
     },
     {
-      "tag": "#LVC0UPGL0",
-      "name": "Panda",
-      "th": 18,
-      "pos": 1,
-      "attacks": 1
+      "tag": "#QC02L28Y0",
+      "name": "isaac",
+      "th": 11,
+      "pos": 10,
+      "attacks": 0
+    },
+    {
+      "tag": "#LUQ82QGJL",
+      "name": "dimitri192",
+      "th": 11,
+      "pos": 9,
+      "attacks": 0
+    },
+    {
+      "tag": "#GR2UQY00P",
+      "name": "Boxgamer RUSH",
+      "th": 14,
+      "pos": 4,
+      "attacks": 0
+    },
+    {
+      "tag": "#QLG8LG0GG",
+      "name": "Rush JL",
+      "th": 16,
+      "pos": 2,
+      "attacks": 0
     }
   ],
-  "at": "2026-12-05T20:44:39.816Z",
+  "at": "2026-12-06T01:58:09.278Z",
   "source": "cwl"
 }

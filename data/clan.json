@@ -16,7 +16,7 @@
   },
   "clanLevel": 7,
   "clanPoints": 29700,
-  "clanBuilderBasePoints": 18265,
+  "clanBuilderBasePoints": 18262,
   "clanCapitalPoints": 1002,
   "capitalLeague": {
     "id": 85000005,
@@ -434,7 +434,7 @@
         "id": 105000011,
         "name": "Wizard League 11"
       },
-      "trophies": 103,
+      "trophies": 127,
       "builderBaseTrophies": 2390,
       "clanRank": 10,
       "previousClanRank": 10,
@@ -505,7 +505,7 @@
         "name": "Wizard League 10"
       },
       "trophies": 111,
-      "builderBaseTrophies": 1637,
+      "builderBaseTrophies": 1626,
       "clanRank": 12,
       "previousClanRank": 12,
       "donations": 0,
@@ -970,7 +970,7 @@
       "name": "kerrykopito",
       "role": "member",
       "townHallLevel": 11,
-      "expLevel": 76,
+      "expLevel": 77,
       "league": {
         "id": 29000000,
         "name": "Unranked"
