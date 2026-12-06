@@ -98,7 +98,7 @@
       "builderBaseTrophies": 2424,
       "clanRank": 2,
       "previousClanRank": 2,
-      "donations": 1111,
+      "donations": 1131,
       "donationsReceived": 239,
       "playerHouse": {
         "elements": [
@@ -143,7 +143,7 @@
       "builderBaseTrophies": 3204,
       "clanRank": 3,
       "previousClanRank": 3,
-      "donations": 115,
+      "donations": 163,
       "donationsReceived": 0,
       "playerHouse": {
         "elements": [
@@ -234,7 +234,7 @@
       "clanRank": 5,
       "previousClanRank": 5,
       "donations": 0,
-      "donationsReceived": 78,
+      "donationsReceived": 126,
       "playerHouse": {
         "elements": [
           {
@@ -279,7 +279,7 @@
       "clanRank": 6,
       "previousClanRank": 6,
       "donations": 0,
-      "donationsReceived": 522,
+      "donationsReceived": 599,
       "builderBaseLeague": {
         "id": 44000018,
         "name": "Copper League II"
@@ -303,7 +303,7 @@
       "builderBaseTrophies": 2343,
       "clanRank": 7,
       "previousClanRank": 7,
-      "donations": 161,
+      "donations": 191,
       "donationsReceived": 0,
       "playerHouse": {
         "elements": [
@@ -434,7 +434,7 @@
         "id": 105000011,
         "name": "Wizard League 11"
       },
-      "trophies": 127,
+      "trophies": 137,
       "builderBaseTrophies": 2390,
       "clanRank": 10,
       "previousClanRank": 10,
@@ -643,7 +643,7 @@
       "builderBaseTrophies": 1439,
       "clanRank": 15,
       "previousClanRank": 15,
-      "donations": 233,
+      "donations": 280,
       "donationsReceived": 0,
       "builderBaseLeague": {
         "id": 44000014,
@@ -1149,7 +1149,7 @@
       "clanRank": 28,
       "previousClanRank": 28,
       "donations": 201,
-      "donationsReceived": 865,
+      "donationsReceived": 885,
       "playerHouse": {
         "elements": [
           {
