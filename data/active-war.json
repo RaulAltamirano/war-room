@@ -38,7 +38,7 @@
       "name": "cozo 2000",
       "th": 11,
       "pos": 12,
-      "attacks": 0
+      "attacks": 1
     },
     {
       "tag": "#8VJYRRGQ",
@@ -131,7 +131,7 @@
       "name": "boxgamer FULL",
       "th": 12,
       "pos": 5,
-      "attacks": 0
+      "attacks": 1
     },
     {
       "tag": "#QR9JGJPLP",
@@ -218,6 +218,6 @@
       "attacks": 0
     }
   ],
-  "at": "2026-12-06T09:54:07.390Z",
+  "at": "2026-12-06T18:23:52.450Z",
   "source": "cwl"
 }

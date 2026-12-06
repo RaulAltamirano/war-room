@@ -491,6 +491,51 @@
       }
     },
     {
+      "tag": "#GPYCLGLGG",
+      "name": "KOLET",
+      "role": "member",
+      "townHallLevel": 11,
+      "expLevel": 79,
+      "league": {
+        "id": 29000000,
+        "name": "Unranked"
+      },
+      "leagueTier": {
+        "id": 105000010,
+        "name": "Wizard League 10"
+      },
+      "trophies": 132,
+      "builderBaseTrophies": 1146,
+      "clanRank": 12,
+      "previousClanRank": 13,
+      "donations": 0,
+      "donationsReceived": 0,
+      "playerHouse": {
+        "elements": [
+          {
+            "type": "ground",
+            "id": 82000000
+          },
+          {
+            "type": "walls",
+            "id": 82000048
+          },
+          {
+            "type": "roof",
+            "id": 82000009
+          },
+          {
+            "type": "decoration",
+            "id": 82000058
+          }
+        ]
+      },
+      "builderBaseLeague": {
+        "id": 44000011,
+        "name": "Stone League IV"
+      }
+    },
+    {
       "tag": "#QV20QPJGR",
       "name": "Casdo",
       "role": "member",
@@ -506,7 +551,7 @@
       },
       "trophies": 111,
       "builderBaseTrophies": 1626,
-      "clanRank": 12,
+      "clanRank": 13,
       "previousClanRank": 12,
       "donations": 0,
       "donationsReceived": 0,
@@ -551,7 +596,7 @@
       },
       "trophies": 105,
       "builderBaseTrophies": 2277,
-      "clanRank": 13,
+      "clanRank": 14,
       "previousClanRank": 14,
       "donations": 24,
       "donationsReceived": 133,
@@ -578,51 +623,6 @@
       "builderBaseLeague": {
         "id": 44000021,
         "name": "Brass League II"
-      }
-    },
-    {
-      "tag": "#GPYCLGLGG",
-      "name": "KOLET",
-      "role": "member",
-      "townHallLevel": 11,
-      "expLevel": 79,
-      "league": {
-        "id": 29000000,
-        "name": "Unranked"
-      },
-      "leagueTier": {
-        "id": 105000010,
-        "name": "Wizard League 10"
-      },
-      "trophies": 96,
-      "builderBaseTrophies": 1146,
-      "clanRank": 14,
-      "previousClanRank": 13,
-      "donations": 0,
-      "donationsReceived": 0,
-      "playerHouse": {
-        "elements": [
-          {
-            "type": "ground",
-            "id": 82000000
-          },
-          {
-            "type": "walls",
-            "id": 82000048
-          },
-          {
-            "type": "roof",
-            "id": 82000009
-          },
-          {
-            "type": "decoration",
-            "id": 82000058
-          }
-        ]
-      },
-      "builderBaseLeague": {
-        "id": 44000011,
-        "name": "Stone League IV"
       }
     },
     {
@@ -1225,7 +1225,7 @@
       "name": "Shiba",
       "role": "member",
       "townHallLevel": 11,
-      "expLevel": 71,
+      "expLevel": 72,
       "league": {
         "id": 29000000,
         "name": "Unranked"
