@@ -24,21 +24,21 @@
       "name": "Meliodas",
       "th": 16,
       "pos": 3,
-      "attacks": 0
+      "attacks": 1
     },
     {
       "tag": "#GP2PGPUVJ",
       "name": "Pete Zahut",
       "th": 15,
       "pos": 4,
-      "attacks": 0
+      "attacks": 1
     },
     {
       "tag": "#LY9J99L9G",
       "name": "cozo 2000",
       "th": 11,
       "pos": 12,
-      "attacks": 0
+      "attacks": 1
     },
     {
       "tag": "#8VJYRRGQ",
@@ -52,7 +52,7 @@
       "name": "Lightwood",
       "th": 14,
       "pos": 6,
-      "attacks": 0
+      "attacks": 1
     },
     {
       "tag": "#R2ULCJ0J8",
@@ -80,7 +80,7 @@
       "name": "Abrasive7X",
       "th": 13,
       "pos": 8,
-      "attacks": 0
+      "attacks": 1
     },
     {
       "tag": "#2PJGU2YGJ",
@@ -94,7 +94,7 @@
       "name": "kssto",
       "th": 16,
       "pos": 2,
-      "attacks": 0
+      "attacks": 1
     },
     {
       "tag": "#G0CQCCQR9",
@@ -138,7 +138,7 @@
       "name": "lykamarie",
       "th": 15,
       "pos": 4,
-      "attacks": 0
+      "attacks": 1
     },
     {
       "tag": "#GUGCRC9VV",
@@ -187,14 +187,14 @@
       "name": "jpp",
       "th": 18,
       "pos": 2,
-      "attacks": 0
+      "attacks": 1
     },
     {
       "tag": "#PPCYUPR",
       "name": "CYANN Gleeford",
       "th": 15,
       "pos": 6,
-      "attacks": 0
+      "attacks": 1
     },
     {
       "tag": "#9PCV8GLU2",
@@ -208,16 +208,16 @@
       "name": "HEGEM SIBLINGS",
       "th": 13,
       "pos": 9,
-      "attacks": 0
+      "attacks": 1
     },
     {
       "tag": "#PLLRQVV9G",
       "name": "turkwets",
       "th": 19,
       "pos": 1,
-      "attacks": 0
+      "attacks": 1
     }
   ],
-  "at": "2026-12-07T08:44:15.779Z",
+  "at": "2026-12-07T22:17:17.052Z",
   "source": "cwl"
 }

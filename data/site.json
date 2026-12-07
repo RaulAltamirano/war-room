@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T08:44:15Z",
+  "generatedAt": "2026-12-07T22:17:17Z",
   "clan": {
     "name": "clandestinos",
     "level": 7,
@@ -64,7 +64,7 @@
       "C",
       16,
       215,
-      486,
+      518,
       0,
       2926
     ],
@@ -82,7 +82,7 @@
       "C",
       16,
       187,
-      163,
+      239,
       0,
       3204
     ],
@@ -101,7 +101,7 @@
       15,
       137,
       0,
-      126,
+      202,
       2520
     ],
     [
@@ -154,7 +154,7 @@
       "C",
       13,
       146,
-      401,
+      467,
       286,
       2390
     ],
@@ -170,8 +170,8 @@
     [
       "cozo 2000",
       "E",
-      11,
-      95,
+      12,
+      96,
       29,
       133,
       2277
@@ -191,7 +191,7 @@
       12,
       128,
       280,
-      31,
+      63,
       1439
     ],
     [
@@ -252,7 +252,7 @@
       "jhon cna",
       "M",
       10,
-      79,
+      80,
       0,
       0,
       2303
@@ -272,14 +272,14 @@
       11,
       121,
       11,
-      600,
+      666,
       1791
     ],
     [
       "murdoc",
       "M",
       11,
-      67,
+      68,
       0,
       0,
       111
@@ -297,7 +297,7 @@
       "ZackyB",
       "E",
       10,
-      54,
+      55,
       0,
       0,
       109
@@ -306,7 +306,7 @@
       "Lăn̈cəløt",
       "M",
       8,
-      39,
+      40,
       201,
       885,
       94
@@ -15365,21 +15365,21 @@
         "name": "Meliodas",
         "th": 16,
         "pos": 3,
-        "attacks": 0
+        "attacks": 1
       },
       {
         "tag": "#GP2PGPUVJ",
         "name": "Pete Zahut",
         "th": 15,
         "pos": 4,
-        "attacks": 0
+        "attacks": 1
       },
       {
         "tag": "#LY9J99L9G",
         "name": "cozo 2000",
         "th": 11,
         "pos": 12,
-        "attacks": 0
+        "attacks": 1
       },
       {
         "tag": "#8VJYRRGQ",
@@ -15393,7 +15393,7 @@
         "name": "Lightwood",
         "th": 14,
         "pos": 6,
-        "attacks": 0
+        "attacks": 1
       },
       {
         "tag": "#R2ULCJ0J8",
@@ -15421,7 +15421,7 @@
         "name": "Abrasive7X",
         "th": 13,
         "pos": 8,
-        "attacks": 0
+        "attacks": 1
       },
       {
         "tag": "#2PJGU2YGJ",
@@ -15435,7 +15435,7 @@
         "name": "kssto",
         "th": 16,
         "pos": 2,
-        "attacks": 0
+        "attacks": 1
       },
       {
         "tag": "#G0CQCCQR9",
@@ -15479,7 +15479,7 @@
         "name": "lykamarie",
         "th": 15,
         "pos": 4,
-        "attacks": 0
+        "attacks": 1
       },
       {
         "tag": "#GUGCRC9VV",
@@ -15528,14 +15528,14 @@
         "name": "jpp",
         "th": 18,
         "pos": 2,
-        "attacks": 0
+        "attacks": 1
       },
       {
         "tag": "#PPCYUPR",
         "name": "CYANN Gleeford",
         "th": 15,
         "pos": 6,
-        "attacks": 0
+        "attacks": 1
       },
       {
         "tag": "#9PCV8GLU2",
@@ -15549,17 +15549,17 @@
         "name": "HEGEM SIBLINGS",
         "th": 13,
         "pos": 9,
-        "attacks": 0
+        "attacks": 1
       },
       {
         "tag": "#PLLRQVV9G",
         "name": "turkwets",
         "th": 19,
         "pos": 1,
-        "attacks": 0
+        "attacks": 1
       }
     ],
-    "at": "2026-12-07T08:44:15.779Z",
+    "at": "2026-12-07T22:17:17.052Z",
     "source": "cwl"
   }
 }
