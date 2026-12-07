@@ -49,11 +49,11 @@
         "id": 105000022,
         "name": "P.E.K.K.A League 22"
       },
-      "trophies": 671,
+      "trophies": 699,
       "builderBaseTrophies": 2926,
       "clanRank": 1,
       "previousClanRank": 1,
-      "donations": 346,
+      "donations": 486,
       "donationsReceived": 0,
       "playerHouse": {
         "elements": [
@@ -98,7 +98,7 @@
       "builderBaseTrophies": 2424,
       "clanRank": 2,
       "previousClanRank": 2,
-      "donations": 1131,
+      "donations": 1161,
       "donationsReceived": 239,
       "playerHouse": {
         "elements": [
@@ -278,7 +278,7 @@
       "builderBaseTrophies": 1831,
       "clanRank": 6,
       "previousClanRank": 6,
-      "donations": 0,
+      "donations": 75,
       "donationsReceived": 599,
       "builderBaseLeague": {
         "id": 44000018,
@@ -439,7 +439,7 @@
       "clanRank": 10,
       "previousClanRank": 10,
       "donations": 401,
-      "donationsReceived": 132,
+      "donationsReceived": 284,
       "builderBaseLeague": {
         "id": 44000021,
         "name": "Brass League II"
@@ -491,6 +491,51 @@
       }
     },
     {
+      "tag": "#LY9J99L9G",
+      "name": "cozo 2000",
+      "role": "admin",
+      "townHallLevel": 11,
+      "expLevel": 95,
+      "league": {
+        "id": 29000000,
+        "name": "Unranked"
+      },
+      "leagueTier": {
+        "id": 105000010,
+        "name": "Wizard League 10"
+      },
+      "trophies": 168,
+      "builderBaseTrophies": 2277,
+      "clanRank": 12,
+      "previousClanRank": 13,
+      "donations": 29,
+      "donationsReceived": 133,
+      "playerHouse": {
+        "elements": [
+          {
+            "type": "ground",
+            "id": 82000164
+          },
+          {
+            "type": "walls",
+            "id": 82000163
+          },
+          {
+            "type": "roof",
+            "id": 82000010
+          },
+          {
+            "type": "decoration",
+            "id": 82000062
+          }
+        ]
+      },
+      "builderBaseLeague": {
+        "id": 44000021,
+        "name": "Brass League II"
+      }
+    },
+    {
       "tag": "#GPYCLGLGG",
       "name": "KOLET",
       "role": "member",
@@ -506,8 +551,8 @@
       },
       "trophies": 132,
       "builderBaseTrophies": 1146,
-      "clanRank": 12,
-      "previousClanRank": 13,
+      "clanRank": 13,
+      "previousClanRank": 14,
       "donations": 0,
       "donationsReceived": 0,
       "playerHouse": {
@@ -551,7 +596,7 @@
       },
       "trophies": 111,
       "builderBaseTrophies": 1626,
-      "clanRank": 13,
+      "clanRank": 14,
       "previousClanRank": 12,
       "donations": 0,
       "donationsReceived": 0,
@@ -581,56 +626,11 @@
       }
     },
     {
-      "tag": "#LY9J99L9G",
-      "name": "cozo 2000",
-      "role": "admin",
-      "townHallLevel": 11,
-      "expLevel": 95,
-      "league": {
-        "id": 29000000,
-        "name": "Unranked"
-      },
-      "leagueTier": {
-        "id": 105000010,
-        "name": "Wizard League 10"
-      },
-      "trophies": 105,
-      "builderBaseTrophies": 2277,
-      "clanRank": 14,
-      "previousClanRank": 14,
-      "donations": 24,
-      "donationsReceived": 133,
-      "playerHouse": {
-        "elements": [
-          {
-            "type": "ground",
-            "id": 82000164
-          },
-          {
-            "type": "walls",
-            "id": 82000163
-          },
-          {
-            "type": "roof",
-            "id": 82000010
-          },
-          {
-            "type": "decoration",
-            "id": 82000062
-          }
-        ]
-      },
-      "builderBaseLeague": {
-        "id": 44000021,
-        "name": "Brass League II"
-      }
-    },
-    {
       "tag": "#YJ8VRVPY",
       "name": "Brandon2.0 07",
       "role": "admin",
       "townHallLevel": 12,
-      "expLevel": 127,
+      "expLevel": 128,
       "league": {
         "id": 29000000,
         "name": "Unranked"
@@ -644,7 +644,7 @@
       "clanRank": 15,
       "previousClanRank": 15,
       "donations": 280,
-      "donationsReceived": 0,
+      "donationsReceived": 31,
       "builderBaseLeague": {
         "id": 44000014,
         "name": "Stone League I"
@@ -1029,7 +1029,7 @@
       "clanRank": 24,
       "previousClanRank": 24,
       "donations": 11,
-      "donationsReceived": 533,
+      "donationsReceived": 600,
       "builderBaseLeague": {
         "id": 44000017,
         "name": "Copper League III"
@@ -1135,7 +1135,7 @@
       "name": "Lăn̈cəløt",
       "role": "member",
       "townHallLevel": 8,
-      "expLevel": 38,
+      "expLevel": 39,
       "league": {
         "id": 29000000,
         "name": "Unranked"

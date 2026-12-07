@@ -17,14 +17,14 @@
       "name": "ⓟⓐⓒⓜⓐⓝ",
       "th": 13,
       "pos": 7,
-      "attacks": 0
+      "attacks": 1
     },
     {
       "tag": "#8ULYVJ09P",
       "name": "Meliodas",
       "th": 16,
       "pos": 3,
-      "attacks": 0
+      "attacks": 1
     },
     {
       "tag": "#GP2PGPUVJ",
@@ -52,7 +52,7 @@
       "name": "Lightwood",
       "th": 14,
       "pos": 6,
-      "attacks": 0
+      "attacks": 1
     },
     {
       "tag": "#R2ULCJ0J8",
@@ -87,7 +87,7 @@
       "name": "..::RAMIRO::..",
       "th": 11,
       "pos": 16,
-      "attacks": 0
+      "attacks": 1
     },
     {
       "tag": "#Y9GU8QYYG",
@@ -173,7 +173,7 @@
       "name": "boxgamer",
       "th": 15,
       "pos": 1,
-      "attacks": 0
+      "attacks": 1
     },
     {
       "tag": "#L9QQGCVGC",
@@ -218,6 +218,6 @@
       "attacks": 0
     }
   ],
-  "at": "2026-12-06T18:23:52.450Z",
+  "at": "2026-12-07T00:27:02.137Z",
   "source": "cwl"
 }
