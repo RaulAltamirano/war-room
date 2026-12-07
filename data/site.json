@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T00:27:02Z",
+  "generatedAt": "2026-12-07T08:44:15Z",
   "clan": {
     "name": "clandestinos",
     "level": 7,
@@ -11,9 +11,9 @@
     "streak": 0,
     "league": "Plata I",
     "capLeague": "Plata II",
-    "trophies": 29700,
+    "trophies": 30000,
     "builder": 18262,
-    "capital": 1002,
+    "capital": 1062,
     "members": 32,
     "freq": "Siempre",
     "location": "Internacional",
@@ -73,7 +73,7 @@
       "M",
       16,
       217,
-      1161,
+      1163,
       239,
       2424
     ],
@@ -81,7 +81,7 @@
       "kssto",
       "C",
       16,
-      186,
+      187,
       163,
       0,
       3204
@@ -141,15 +141,6 @@
       1860
     ],
     [
-      "ⓟⓐⓒⓜⓐⓝ",
-      "C",
-      13,
-      146,
-      401,
-      284,
-      2390
-    ],
-    [
       "يسوري❤️❤️",
       "M",
       13,
@@ -159,13 +150,13 @@
       1593
     ],
     [
-      "cozo 2000",
-      "E",
-      11,
-      95,
-      29,
-      133,
-      2277
+      "ⓟⓐⓒⓜⓐⓝ",
+      "C",
+      13,
+      146,
+      401,
+      286,
+      2390
     ],
     [
       "KOLET",
@@ -175,6 +166,15 @@
       0,
       0,
       1146
+    ],
+    [
+      "cozo 2000",
+      "E",
+      11,
+      95,
+      29,
+      133,
+      2277
     ],
     [
       "Casdo",
@@ -243,7 +243,7 @@
       "VORTEX",
       "M",
       12,
-      71,
+      72,
       0,
       0,
       842
@@ -14891,14 +14891,460 @@
           ]
         ]
       ]
+    },
+    {
+      "id": "w20261206",
+      "date": "2026-12-06",
+      "rival": "saas",
+      "res": "V",
+      "stars": [
+        36,
+        6
+      ],
+      "liga": true,
+      "rivalTag": "2QY00JCU9",
+      "members": [
+        [
+          "..::MURDOC::..",
+          "C",
+          [
+            100,
+            3,
+            3,
+            0,
+            0,
+            3,
+            100,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          16,
+          1,
+          [
+            [
+              3,
+              100,
+              1
+            ]
+          ]
+        ],
+        [
+          "kssto",
+          "C",
+          [
+            100,
+            3,
+            3,
+            0,
+            0,
+            3,
+            100,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          16,
+          2,
+          [
+            [
+              3,
+              100,
+              5
+            ]
+          ]
+        ],
+        [
+          "Meliodas",
+          "M",
+          [
+            100,
+            3,
+            3,
+            0,
+            0,
+            3,
+            100,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          16,
+          3,
+          [
+            [
+              3,
+              100,
+              11
+            ]
+          ]
+        ],
+        [
+          "Pete Zahut",
+          "E",
+          [
+            100,
+            3,
+            3,
+            0,
+            0,
+            3,
+            100,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          15,
+          4,
+          [
+            [
+              3,
+              100,
+              6
+            ]
+          ]
+        ],
+        [
+          "xlMURDOClx",
+          "C",
+          [
+            100,
+            3,
+            3,
+            0,
+            0,
+            3,
+            100,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          14,
+          5,
+          [
+            [
+              3,
+              100,
+              2
+            ]
+          ]
+        ],
+        [
+          "Lightwood",
+          "M",
+          [
+            100,
+            3,
+            3,
+            0,
+            0,
+            3,
+            100,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          14,
+          6,
+          [
+            [
+              3,
+              100,
+              10
+            ]
+          ]
+        ],
+        [
+          "ⓟⓐⓒⓜⓐⓝ",
+          "C",
+          [
+            100,
+            3,
+            3,
+            0,
+            0,
+            3,
+            100,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          13,
+          7,
+          [
+            [
+              3,
+              100,
+              13
+            ]
+          ]
+        ],
+        [
+          "Abrasive7X",
+          "C",
+          [
+            100,
+            3,
+            3,
+            0,
+            0,
+            3,
+            100,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          13,
+          8,
+          [
+            [
+              3,
+              100,
+              7
+            ]
+          ]
+        ],
+        [
+          "demiur",
+          "M",
+          [
+            100,
+            3,
+            3,
+            0,
+            0,
+            0,
+            100,
+            0,
+            0,
+            0,
+            100,
+            0,
+            0,
+            0,
+            1
+          ],
+          12,
+          10,
+          [
+            [
+              3,
+              100,
+              4
+            ]
+          ]
+        ],
+        [
+          "VORTEX",
+          "M",
+          [
+            0,
+            0,
+            0,
+            100,
+            1,
+            -3,
+            0,
+            0,
+            0,
+            0,
+            100,
+            0,
+            0,
+            0,
+            1
+          ],
+          12,
+          11,
+          []
+        ],
+        [
+          "cozo 2000",
+          "E",
+          [
+            100,
+            3,
+            3,
+            0,
+            0,
+            3,
+            100,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          11,
+          12,
+          [
+            [
+              3,
+              100,
+              8
+            ]
+          ]
+        ],
+        [
+          "joshua",
+          "M",
+          [
+            0,
+            0,
+            0,
+            100,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          11,
+          13,
+          []
+        ],
+        [
+          "Casdo",
+          "M",
+          [
+            0,
+            0,
+            0,
+            100,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          11,
+          14,
+          []
+        ],
+        [
+          "..::RAMIRO::..",
+          "M",
+          [
+            100,
+            3,
+            3,
+            0,
+            0,
+            3,
+            100,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          11,
+          16,
+          [
+            [
+              3,
+              100,
+              12
+            ]
+          ]
+        ],
+        [
+          "murdoc",
+          "M",
+          [
+            100,
+            3,
+            3,
+            0,
+            0,
+            3,
+            100,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          11,
+          17,
+          [
+            [
+              3,
+              100,
+              3
+            ]
+          ]
+        ]
+      ]
     }
   ],
   "activeWar": {
     "state": "inWar",
     "teamSize": 15,
     "attacksPerMember": 1,
-    "rival": "saas",
-    "rivalTag": "#2QY00JCU9",
+    "rival": "INC 100",
+    "rivalTag": "#9LP8PVUP",
     "us": [
       {
         "tag": "#Y0PPGVQL2",
@@ -14912,28 +15358,28 @@
         "name": "ⓟⓐⓒⓜⓐⓝ",
         "th": 13,
         "pos": 7,
-        "attacks": 1
+        "attacks": 0
       },
       {
         "tag": "#8ULYVJ09P",
         "name": "Meliodas",
         "th": 16,
         "pos": 3,
-        "attacks": 1
+        "attacks": 0
       },
       {
         "tag": "#GP2PGPUVJ",
         "name": "Pete Zahut",
         "th": 15,
         "pos": 4,
-        "attacks": 1
+        "attacks": 0
       },
       {
         "tag": "#LY9J99L9G",
         "name": "cozo 2000",
         "th": 11,
         "pos": 12,
-        "attacks": 1
+        "attacks": 0
       },
       {
         "tag": "#8VJYRRGQ",
@@ -14947,7 +15393,7 @@
         "name": "Lightwood",
         "th": 14,
         "pos": 6,
-        "attacks": 1
+        "attacks": 0
       },
       {
         "tag": "#R2ULCJ0J8",
@@ -14975,21 +15421,21 @@
         "name": "Abrasive7X",
         "th": 13,
         "pos": 8,
-        "attacks": 1
+        "attacks": 0
       },
       {
         "tag": "#2PJGU2YGJ",
         "name": "..::RAMIRO::..",
         "th": 11,
         "pos": 16,
-        "attacks": 1
+        "attacks": 0
       },
       {
         "tag": "#Y9GU8QYYG",
         "name": "kssto",
         "th": 16,
         "pos": 2,
-        "attacks": 1
+        "attacks": 0
       },
       {
         "tag": "#G0CQCCQR9",
@@ -15008,112 +15454,112 @@
     ],
     "them": [
       {
-        "tag": "#QY9R08VR9",
-        "name": "jeferson",
-        "th": 9,
-        "pos": 15,
-        "attacks": 0
-      },
-      {
-        "tag": "#LL9CC2P9Q",
-        "name": "JLCF1307",
-        "th": 13,
-        "pos": 3,
-        "attacks": 0
-      },
-      {
-        "tag": "#LJCQU9LU2",
-        "name": "boxgamer FULL",
-        "th": 12,
+        "tag": "#2099P29LG",
+        "name": "19vINCe14",
+        "th": 16,
         "pos": 5,
-        "attacks": 1
-      },
-      {
-        "tag": "#QR9JGJPLP",
-        "name": "Full JL",
-        "th": 11,
-        "pos": 7,
         "attacks": 0
       },
       {
-        "tag": "#LJPPYLQCR",
-        "name": "Capitao_Ro_Top",
-        "th": 11,
-        "pos": 8,
-        "attacks": 0
-      },
-      {
-        "tag": "#QGJL2L000",
-        "name": "King Pedro",
-        "th": 10,
-        "pos": 14,
-        "attacks": 0
-      },
-      {
-        "tag": "#GGPU2RV8R",
-        "name": "boxgamer 3",
-        "th": 10,
-        "pos": 11,
-        "attacks": 0
-      },
-      {
-        "tag": "#QPJUVUVVG",
-        "name": "robin",
+        "tag": "#8L29J9GP8",
+        "name": "RedRuLez",
         "th": 13,
-        "pos": 6,
-        "attacks": 0
-      },
-      {
-        "tag": "#28CCGRPVL",
-        "name": "boxgamer",
-        "th": 15,
-        "pos": 1,
-        "attacks": 1
-      },
-      {
-        "tag": "#L9QQGCVGC",
-        "name": "gamezx64",
-        "th": 10,
-        "pos": 12,
-        "attacks": 0
-      },
-      {
-        "tag": "#QRV9RUCPG",
-        "name": "Goabao",
-        "th": 10,
-        "pos": 13,
-        "attacks": 0
-      },
-      {
-        "tag": "#QC02L28Y0",
-        "name": "isaac",
-        "th": 11,
         "pos": 10,
         "attacks": 0
       },
       {
-        "tag": "#LUQ82QGJL",
-        "name": "dimitri192",
-        "th": 11,
-        "pos": 9,
+        "tag": "#QL08YYYJ2",
+        "name": "D'King of Hides",
+        "th": 13,
+        "pos": 11,
         "attacks": 0
       },
       {
-        "tag": "#GR2UQY00P",
-        "name": "Boxgamer RUSH",
-        "th": 14,
+        "tag": "#GUYC8VQLQ",
+        "name": "lykamarie",
+        "th": 15,
         "pos": 4,
         "attacks": 0
       },
       {
-        "tag": "#QLG8LG0GG",
-        "name": "Rush JL",
+        "tag": "#GUGCRC9VV",
+        "name": "young143",
+        "th": 11,
+        "pos": 15,
+        "attacks": 0
+      },
+      {
+        "tag": "#8J0CCY0PG",
+        "name": "Asta",
         "th": 16,
+        "pos": 3,
+        "attacks": 0
+      },
+      {
+        "tag": "#Q0G0QQGJL",
+        "name": "D A H Y U N I",
+        "th": 12,
+        "pos": 13,
+        "attacks": 1
+      },
+      {
+        "tag": "#2L2PQYRR8",
+        "name": "prince oliver",
+        "th": 15,
+        "pos": 7,
+        "attacks": 0
+      },
+      {
+        "tag": "#2J8UQPGVL",
+        "name": "chief banban",
+        "th": 13,
+        "pos": 12,
+        "attacks": 0
+      },
+      {
+        "tag": "#R08L08CJJ",
+        "name": "username007",
+        "th": 12,
+        "pos": 14,
+        "attacks": 0
+      },
+      {
+        "tag": "#2V2R2LG2J",
+        "name": "jpp",
+        "th": 18,
         "pos": 2,
+        "attacks": 0
+      },
+      {
+        "tag": "#PPCYUPR",
+        "name": "CYANN Gleeford",
+        "th": 15,
+        "pos": 6,
+        "attacks": 0
+      },
+      {
+        "tag": "#9PCV8GLU2",
+        "name": "Maxii Cute",
+        "th": 14,
+        "pos": 8,
+        "attacks": 0
+      },
+      {
+        "tag": "#LPLJVVCG9",
+        "name": "HEGEM SIBLINGS",
+        "th": 13,
+        "pos": 9,
+        "attacks": 0
+      },
+      {
+        "tag": "#PLLRQVV9G",
+        "name": "turkwets",
+        "th": 19,
+        "pos": 1,
         "attacks": 0
       }
     ],
-    "at": "2026-12-07T00:27:02.137Z",
+    "at": "2026-12-07T08:44:15.779Z",
     "source": "cwl"
   }
 }
