@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T07:47:23Z",
+  "generatedAt": "2026-12-08T19:53:41Z",
   "clan": {
     "name": "clandestinos",
     "level": 7,
@@ -12,7 +12,7 @@
     "league": "Plata I",
     "capLeague": "Plata II",
     "trophies": 30000,
-    "builder": 18266,
+    "builder": 18294,
     "capital": 1062,
     "members": 32,
     "freq": "Siempre",
@@ -64,7 +64,7 @@
       "C",
       16,
       215,
-      565,
+      642,
       0,
       2926
     ],
@@ -82,7 +82,7 @@
       "C",
       16,
       187,
-      239,
+      306,
       0,
       3204
     ],
@@ -101,7 +101,7 @@
       15,
       137,
       0,
-      202,
+      280,
       2520
     ],
     [
@@ -118,7 +118,7 @@
       "C",
       14,
       152,
-      191,
+      269,
       0,
       2343
     ],
@@ -153,9 +153,9 @@
       "ⓟⓐⓒⓜⓐⓝ",
       "C",
       13,
-      146,
+      147,
       467,
-      286,
+      363,
       2390
     ],
     [
@@ -182,7 +182,7 @@
       12,
       96,
       29,
-      133,
+      200,
       2277
     ],
     [
@@ -207,7 +207,7 @@
       "demiur",
       "M",
       12,
-      88,
+      89,
       1,
       0,
       1686
@@ -255,7 +255,7 @@
       80,
       0,
       0,
-      2303
+      2359
     ],
     [
       "kerrykopito",
@@ -15797,7 +15797,7 @@
         "name": "xlMURDOClx",
         "th": 14,
         "pos": 5,
-        "attacks": 0
+        "attacks": 1
       },
       {
         "tag": "#2VL98GPGU",
@@ -15818,7 +15818,7 @@
         "name": "Pete Zahut",
         "th": 15,
         "pos": 4,
-        "attacks": 0
+        "attacks": 1
       },
       {
         "tag": "#LY9J99L9G",
@@ -15832,7 +15832,7 @@
         "name": "..::MURDOC::..",
         "th": 16,
         "pos": 1,
-        "attacks": 0
+        "attacks": 1
       },
       {
         "tag": "#Y8RYV2000",
@@ -15867,7 +15867,7 @@
         "name": "Abrasive7X",
         "th": 13,
         "pos": 8,
-        "attacks": 0
+        "attacks": 1
       },
       {
         "tag": "#2PJGU2YGJ",
@@ -15881,14 +15881,14 @@
         "name": "kssto",
         "th": 16,
         "pos": 2,
-        "attacks": 0
+        "attacks": 1
       },
       {
         "tag": "#G0CQCCQR9",
         "name": "murdoc",
         "th": 11,
         "pos": 17,
-        "attacks": 0
+        "attacks": 1
       },
       {
         "tag": "#G92R92J98",
@@ -15981,7 +15981,7 @@
         "name": "sara",
         "th": 13,
         "pos": 8,
-        "attacks": 0
+        "attacks": 1
       },
       {
         "tag": "#GCVRPRQRV",
@@ -16005,7 +16005,7 @@
         "attacks": 0
       }
     ],
-    "at": "2026-12-08T07:47:23.667Z",
+    "at": "2026-12-08T19:53:41.538Z",
     "source": "cwl"
   }
 }

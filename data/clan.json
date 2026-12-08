@@ -16,7 +16,7 @@
   },
   "clanLevel": 7,
   "clanPoints": 30000,
-  "clanBuilderBasePoints": 18266,
+  "clanBuilderBasePoints": 18294,
   "clanCapitalPoints": 1062,
   "capitalLeague": {
     "id": 85000005,
@@ -49,11 +49,11 @@
         "id": 105000023,
         "name": "P.E.K.K.A League 23"
       },
-      "trophies": 20,
+      "trophies": 380,
       "builderBaseTrophies": 2926,
       "clanRank": 1,
       "previousClanRank": 1,
-      "donations": 565,
+      "donations": 642,
       "donationsReceived": 0,
       "playerHouse": {
         "elements": [
@@ -143,7 +143,7 @@
       "builderBaseTrophies": 3204,
       "clanRank": 3,
       "previousClanRank": 3,
-      "donations": 239,
+      "donations": 306,
       "donationsReceived": 0,
       "playerHouse": {
         "elements": [
@@ -234,7 +234,7 @@
       "clanRank": 5,
       "previousClanRank": 5,
       "donations": 0,
-      "donationsReceived": 202,
+      "donationsReceived": 280,
       "playerHouse": {
         "elements": [
           {
@@ -274,7 +274,7 @@
         "id": 105000016,
         "name": "Witch League 16"
       },
-      "trophies": 143,
+      "trophies": 271,
       "builderBaseTrophies": 1844,
       "clanRank": 6,
       "previousClanRank": 6,
@@ -303,7 +303,7 @@
       "builderBaseTrophies": 2343,
       "clanRank": 7,
       "previousClanRank": 7,
-      "donations": 191,
+      "donations": 269,
       "donationsReceived": 0,
       "playerHouse": {
         "elements": [
@@ -470,7 +470,7 @@
       "name": "ⓟⓐⓒⓜⓐⓝ",
       "role": "coLeader",
       "townHallLevel": 13,
-      "expLevel": 146,
+      "expLevel": 147,
       "league": {
         "id": 29000000,
         "name": "Unranked"
@@ -484,7 +484,7 @@
       "clanRank": 11,
       "previousClanRank": 11,
       "donations": 467,
-      "donationsReceived": 286,
+      "donationsReceived": 363,
       "builderBaseLeague": {
         "id": 44000021,
         "name": "Brass League II"
@@ -599,7 +599,7 @@
       "clanRank": 14,
       "previousClanRank": 13,
       "donations": 29,
-      "donationsReceived": 133,
+      "donationsReceived": 200,
       "playerHouse": {
         "elements": [
           {
@@ -639,7 +639,7 @@
         "id": 105000009,
         "name": "Archer League 9"
       },
-      "trophies": 357,
+      "trophies": 412,
       "builderBaseTrophies": 1439,
       "clanRank": 15,
       "previousClanRank": 15,
@@ -664,7 +664,7 @@
         "id": 105000008,
         "name": "Archer League 8"
       },
-      "trophies": 0,
+      "trophies": 10,
       "builderBaseTrophies": 1680,
       "clanRank": 16,
       "previousClanRank": 16,
@@ -700,7 +700,7 @@
       "name": "demiur",
       "role": "member",
       "townHallLevel": 12,
-      "expLevel": 88,
+      "expLevel": 89,
       "league": {
         "id": 29000000,
         "name": "Unranked"
@@ -934,8 +934,8 @@
         "id": 105000006,
         "name": "Barbarian League 6"
       },
-      "trophies": 40,
-      "builderBaseTrophies": 2303,
+      "trophies": 280,
+      "builderBaseTrophies": 2359,
       "clanRank": 22,
       "previousClanRank": 22,
       "donations": 0,
