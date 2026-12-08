@@ -16,7 +16,7 @@
   },
   "clanLevel": 7,
   "clanPoints": 30000,
-  "clanBuilderBasePoints": 18262,
+  "clanBuilderBasePoints": 18266,
   "clanCapitalPoints": 1062,
   "capitalLeague": {
     "id": 85000005,
@@ -49,11 +49,11 @@
         "id": 105000023,
         "name": "P.E.K.K.A League 23"
       },
-      "trophies": 0,
+      "trophies": 20,
       "builderBaseTrophies": 2926,
       "clanRank": 1,
       "previousClanRank": 1,
-      "donations": 518,
+      "donations": 565,
       "donationsReceived": 0,
       "playerHouse": {
         "elements": [
@@ -189,7 +189,7 @@
       "clanRank": 4,
       "previousClanRank": 4,
       "donations": 0,
-      "donationsReceived": 0,
+      "donationsReceived": 47,
       "playerHouse": {
         "elements": [
           {
@@ -274,8 +274,8 @@
         "id": 105000016,
         "name": "Witch League 16"
       },
-      "trophies": 78,
-      "builderBaseTrophies": 1831,
+      "trophies": 143,
+      "builderBaseTrophies": 1844,
       "clanRank": 6,
       "previousClanRank": 6,
       "donations": 75,
@@ -491,6 +491,51 @@
       }
     },
     {
+      "tag": "#QV20QPJGR",
+      "name": "Casdo",
+      "role": "member",
+      "townHallLevel": 12,
+      "expLevel": 80,
+      "league": {
+        "id": 29000000,
+        "name": "Unranked"
+      },
+      "leagueTier": {
+        "id": 105000010,
+        "name": "Wizard League 10"
+      },
+      "trophies": 29,
+      "builderBaseTrophies": 1626,
+      "clanRank": 12,
+      "previousClanRank": 14,
+      "donations": 0,
+      "donationsReceived": 0,
+      "playerHouse": {
+        "elements": [
+          {
+            "type": "ground",
+            "id": 82000000
+          },
+          {
+            "type": "walls",
+            "id": 82000053
+          },
+          {
+            "type": "roof",
+            "id": 82000029
+          },
+          {
+            "type": "decoration",
+            "id": 82000060
+          }
+        ]
+      },
+      "builderBaseLeague": {
+        "id": 44000016,
+        "name": "Copper League IV"
+      }
+    },
+    {
       "tag": "#GPYCLGLGG",
       "name": "KOLET",
       "role": "member",
@@ -506,7 +551,7 @@
       },
       "trophies": 0,
       "builderBaseTrophies": 1146,
-      "clanRank": 12,
+      "clanRank": 13,
       "previousClanRank": 12,
       "donations": 0,
       "donationsReceived": 0,
@@ -551,7 +596,7 @@
       },
       "trophies": 0,
       "builderBaseTrophies": 2277,
-      "clanRank": 13,
+      "clanRank": 14,
       "previousClanRank": 13,
       "donations": 29,
       "donationsReceived": 133,
@@ -581,51 +626,6 @@
       }
     },
     {
-      "tag": "#QV20QPJGR",
-      "name": "Casdo",
-      "role": "member",
-      "townHallLevel": 11,
-      "expLevel": 80,
-      "league": {
-        "id": 29000000,
-        "name": "Unranked"
-      },
-      "leagueTier": {
-        "id": 105000010,
-        "name": "Wizard League 10"
-      },
-      "trophies": 0,
-      "builderBaseTrophies": 1626,
-      "clanRank": 14,
-      "previousClanRank": 14,
-      "donations": 0,
-      "donationsReceived": 0,
-      "playerHouse": {
-        "elements": [
-          {
-            "type": "ground",
-            "id": 82000000
-          },
-          {
-            "type": "walls",
-            "id": 82000053
-          },
-          {
-            "type": "roof",
-            "id": 82000029
-          },
-          {
-            "type": "decoration",
-            "id": 82000060
-          }
-        ]
-      },
-      "builderBaseLeague": {
-        "id": 44000016,
-        "name": "Copper League IV"
-      }
-    },
-    {
       "tag": "#YJ8VRVPY",
       "name": "Brandon2.0 07",
       "role": "admin",
@@ -639,7 +639,7 @@
         "id": 105000009,
         "name": "Archer League 9"
       },
-      "trophies": 248,
+      "trophies": 357,
       "builderBaseTrophies": 1439,
       "clanRank": 15,
       "previousClanRank": 15,

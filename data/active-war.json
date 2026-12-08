@@ -2,15 +2,15 @@
   "state": "inWar",
   "teamSize": 15,
   "attacksPerMember": 1,
-  "rival": "INC 100",
-  "rivalTag": "#9LP8PVUP",
+  "rival": "412",
+  "rivalTag": "#2JY22C00C",
   "us": [
     {
       "tag": "#Y0PPGVQL2",
       "name": "xlMURDOClx",
       "th": 14,
       "pos": 5,
-      "attacks": 1
+      "attacks": 0
     },
     {
       "tag": "#2VL98GPGU",
@@ -24,47 +24,47 @@
       "name": "Meliodas",
       "th": 16,
       "pos": 3,
-      "attacks": 1
+      "attacks": 0
     },
     {
       "tag": "#GP2PGPUVJ",
       "name": "Pete Zahut",
       "th": 15,
       "pos": 4,
-      "attacks": 1
+      "attacks": 0
     },
     {
       "tag": "#LY9J99L9G",
       "name": "cozo 2000",
-      "th": 11,
+      "th": 12,
       "pos": 12,
-      "attacks": 1
+      "attacks": 0
     },
     {
       "tag": "#8VJYRRGQ",
       "name": "..::MURDOC::..",
       "th": 16,
       "pos": 1,
-      "attacks": 1
+      "attacks": 0
     },
     {
       "tag": "#Y8RYV2000",
       "name": "Lightwood",
       "th": 14,
       "pos": 6,
-      "attacks": 1
+      "attacks": 0
     },
     {
       "tag": "#R2ULCJ0J8",
       "name": "demiur",
       "th": 12,
       "pos": 10,
-      "attacks": 1
+      "attacks": 0
     },
     {
       "tag": "#QV20QPJGR",
       "name": "Casdo",
-      "th": 11,
+      "th": 12,
       "pos": 14,
       "attacks": 0
     },
@@ -80,7 +80,7 @@
       "name": "Abrasive7X",
       "th": 13,
       "pos": 8,
-      "attacks": 1
+      "attacks": 0
     },
     {
       "tag": "#2PJGU2YGJ",
@@ -94,14 +94,14 @@
       "name": "kssto",
       "th": 16,
       "pos": 2,
-      "attacks": 1
+      "attacks": 0
     },
     {
       "tag": "#G0CQCCQR9",
       "name": "murdoc",
       "th": 11,
       "pos": 17,
-      "attacks": 1
+      "attacks": 0
     },
     {
       "tag": "#G92R92J98",
@@ -113,111 +113,111 @@
   ],
   "them": [
     {
-      "tag": "#2099P29LG",
-      "name": "19vINCe14",
-      "th": 16,
-      "pos": 5,
+      "tag": "#2UJQCVGC",
+      "name": "snusbomb69",
+      "th": 17,
+      "pos": 2,
       "attacks": 0
     },
     {
-      "tag": "#8L29J9GP8",
-      "name": "RedRuLez",
+      "tag": "#GGJYJJU8C",
+      "name": "qucklord",
+      "th": 13,
+      "pos": 9,
+      "attacks": 0
+    },
+    {
+      "tag": "#QLPQGCL",
+      "name": "Mikehill14",
+      "th": 15,
+      "pos": 4,
+      "attacks": 0
+    },
+    {
+      "tag": "#GJYVPUQ9C",
+      "name": "bunslord",
       "th": 13,
       "pos": 10,
       "attacks": 0
     },
     {
-      "tag": "#QL08YYYJ2",
-      "name": "D'King of Hides",
-      "th": 13,
+      "tag": "#QV8Q2RVGC",
+      "name": "DanteIsA1Star",
+      "th": 12,
       "pos": 11,
       "attacks": 0
     },
     {
-      "tag": "#GUYC8VQLQ",
-      "name": "lykamarie",
-      "th": 15,
-      "pos": 4,
-      "attacks": 1
+      "tag": "#GRRVQPL28",
+      "name": "cole",
+      "th": 14,
+      "pos": 6,
+      "attacks": 0
     },
     {
-      "tag": "#GUGCRC9VV",
-      "name": "young143",
+      "tag": "#GRC0YC9LP",
+      "name": "Chad",
       "th": 11,
-      "pos": 15,
-      "attacks": 0
-    },
-    {
-      "tag": "#8J0CCY0PG",
-      "name": "Asta",
-      "th": 16,
-      "pos": 3,
-      "attacks": 0
-    },
-    {
-      "tag": "#Q0G0QQGJL",
-      "name": "D A H Y U N I",
-      "th": 12,
-      "pos": 13,
-      "attacks": 1
-    },
-    {
-      "tag": "#2L2PQYRR8",
-      "name": "prince oliver",
-      "th": 15,
-      "pos": 7,
-      "attacks": 0
-    },
-    {
-      "tag": "#2J8UQPGVL",
-      "name": "chief banban",
-      "th": 13,
-      "pos": 12,
-      "attacks": 0
-    },
-    {
-      "tag": "#R08L08CJJ",
-      "name": "username007",
-      "th": 12,
       "pos": 14,
       "attacks": 0
     },
     {
-      "tag": "#2V2R2LG2J",
-      "name": "jpp",
-      "th": 18,
-      "pos": 2,
-      "attacks": 1
-    },
-    {
-      "tag": "#PPCYUPR",
-      "name": "CYANN Gleeford",
-      "th": 15,
-      "pos": 6,
-      "attacks": 1
-    },
-    {
-      "tag": "#9PCV8GLU2",
-      "name": "Maxii Cute",
+      "tag": "#R9JCYQR0",
+      "name": "RustyVacuum69",
       "th": 14,
+      "pos": 5,
+      "attacks": 0
+    },
+    {
+      "tag": "#R9RPUV9L",
+      "name": "Lukehoov13",
+      "th": 13,
+      "pos": 7,
+      "attacks": 0
+    },
+    {
+      "tag": "#GJJJQLG0Y",
+      "name": "DANNY DIMES",
+      "th": 12,
+      "pos": 13,
+      "attacks": 0
+    },
+    {
+      "tag": "#YLPUQL8GY",
+      "name": "casey",
+      "th": 12,
+      "pos": 12,
+      "attacks": 0
+    },
+    {
+      "tag": "#GPRJ0UQPJ",
+      "name": "sara",
+      "th": 13,
       "pos": 8,
       "attacks": 0
     },
     {
-      "tag": "#LPLJVVCG9",
-      "name": "HEGEM SIBLINGS",
-      "th": 13,
-      "pos": 9,
-      "attacks": 1
+      "tag": "#GCVRPRQRV",
+      "name": "chase",
+      "th": 17,
+      "pos": 1,
+      "attacks": 0
     },
     {
-      "tag": "#PLLRQVV9G",
-      "name": "turkwets",
-      "th": 19,
-      "pos": 1,
-      "attacks": 1
+      "tag": "#G99PP9V9P",
+      "name": "Dmoench",
+      "th": 9,
+      "pos": 15,
+      "attacks": 0
+    },
+    {
+      "tag": "#Q9GP2JR9Y",
+      "name": "Daddy",
+      "th": 15,
+      "pos": 3,
+      "attacks": 0
     }
   ],
-  "at": "2026-12-07T22:17:17.052Z",
+  "at": "2026-12-08T07:47:23.667Z",
   "source": "cwl"
 }
