@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T19:53:41Z",
+  "generatedAt": "2026-12-09T04:26:48Z",
   "clan": {
     "name": "clandestinos",
     "level": 7,
@@ -64,7 +64,7 @@
       "C",
       16,
       215,
-      642,
+      717,
       0,
       2926
     ],
@@ -92,7 +92,7 @@
       14,
       147,
       0,
-      47,
+      92,
       2410
     ],
     [
@@ -117,7 +117,7 @@
       "xlMURDOClx",
       "C",
       14,
-      152,
+      153,
       269,
       0,
       2343
@@ -127,7 +127,7 @@
       "E",
       14,
       144,
-      0,
+      37,
       0,
       2138
     ],
@@ -135,7 +135,7 @@
       "Lightwood",
       "M",
       14,
-      163,
+      164,
       139,
       126,
       1860
@@ -182,7 +182,7 @@
       12,
       96,
       29,
-      200,
+      267,
       2277
     ],
     [
@@ -306,7 +306,7 @@
       "Lăn̈cəløt",
       "M",
       8,
-      40,
+      41,
       201,
       885,
       94
@@ -15804,14 +15804,14 @@
         "name": "ⓟⓐⓒⓜⓐⓝ",
         "th": 13,
         "pos": 7,
-        "attacks": 0
+        "attacks": 1
       },
       {
         "tag": "#8ULYVJ09P",
         "name": "Meliodas",
         "th": 16,
         "pos": 3,
-        "attacks": 0
+        "attacks": 1
       },
       {
         "tag": "#GP2PGPUVJ",
@@ -15825,7 +15825,7 @@
         "name": "cozo 2000",
         "th": 12,
         "pos": 12,
-        "attacks": 0
+        "attacks": 1
       },
       {
         "tag": "#8VJYRRGQ",
@@ -15839,14 +15839,14 @@
         "name": "Lightwood",
         "th": 14,
         "pos": 6,
-        "attacks": 0
+        "attacks": 1
       },
       {
         "tag": "#R2ULCJ0J8",
         "name": "demiur",
         "th": 12,
         "pos": 10,
-        "attacks": 0
+        "attacks": 1
       },
       {
         "tag": "#QV20QPJGR",
@@ -15904,7 +15904,7 @@
         "name": "snusbomb69",
         "th": 17,
         "pos": 2,
-        "attacks": 0
+        "attacks": 1
       },
       {
         "tag": "#GGJYJJU8C",
@@ -15967,7 +15967,7 @@
         "name": "DANNY DIMES",
         "th": 12,
         "pos": 13,
-        "attacks": 0
+        "attacks": 1
       },
       {
         "tag": "#YLPUQL8GY",
@@ -16005,7 +16005,7 @@
         "attacks": 0
       }
     ],
-    "at": "2026-12-08T19:53:41.538Z",
+    "at": "2026-12-09T04:26:47.983Z",
     "source": "cwl"
   }
 }
