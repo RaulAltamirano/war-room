@@ -15,8 +15,8 @@
     "medium": "https://api-assets.clashofclans.com/badges/200/3WD9AyeJMStQAh63HOjfWS90nA875oTgg1GWUO5-c8g.png"
   },
   "clanLevel": 7,
-  "clanPoints": 30000,
-  "clanBuilderBasePoints": 18294,
+  "clanPoints": 30200,
+  "clanBuilderBasePoints": 18333,
   "clanCapitalPoints": 1062,
   "capitalLeague": {
     "id": 85000005,
@@ -49,7 +49,7 @@
         "id": 105000023,
         "name": "P.E.K.K.A League 23"
       },
-      "trophies": 380,
+      "trophies": 391,
       "builderBaseTrophies": 2926,
       "clanRank": 1,
       "previousClanRank": 1,
@@ -85,7 +85,7 @@
       "name": "Meliodas",
       "role": "member",
       "townHallLevel": 16,
-      "expLevel": 217,
+      "expLevel": 218,
       "league": {
         "id": 29000000,
         "name": "Unranked"
@@ -274,11 +274,11 @@
         "id": 105000016,
         "name": "Witch League 16"
       },
-      "trophies": 281,
-      "builderBaseTrophies": 1844,
+      "trophies": 293,
+      "builderBaseTrophies": 1874,
       "clanRank": 6,
       "previousClanRank": 6,
-      "donations": 75,
+      "donations": 150,
       "donationsReceived": 599,
       "builderBaseLeague": {
         "id": 44000018,
@@ -483,8 +483,8 @@
       "builderBaseTrophies": 2390,
       "clanRank": 11,
       "previousClanRank": 11,
-      "donations": 467,
-      "donationsReceived": 363,
+      "donations": 600,
+      "donationsReceived": 438,
       "builderBaseLeague": {
         "id": 44000021,
         "name": "Brass League II"
@@ -504,8 +504,8 @@
         "id": 105000010,
         "name": "Wizard League 10"
       },
-      "trophies": 29,
-      "builderBaseTrophies": 1626,
+      "trophies": 117,
+      "builderBaseTrophies": 1711,
       "clanRank": 12,
       "previousClanRank": 12,
       "donations": 0,
@@ -531,8 +531,8 @@
         ]
       },
       "builderBaseLeague": {
-        "id": 44000016,
-        "name": "Copper League IV"
+        "id": 44000017,
+        "name": "Copper League III"
       }
     },
     {
@@ -595,7 +595,7 @@
         "name": "Wizard League 10"
       },
       "trophies": 0,
-      "builderBaseTrophies": 2277,
+      "builderBaseTrophies": 2299,
       "clanRank": 14,
       "previousClanRank": 14,
       "donations": 29,
@@ -966,6 +966,31 @@
       }
     },
     {
+      "tag": "#QLJRGP2C9",
+      "name": "ZackyB",
+      "role": "admin",
+      "townHallLevel": 11,
+      "expLevel": 55,
+      "league": {
+        "id": 29000000,
+        "name": "Unranked"
+      },
+      "leagueTier": {
+        "id": 105000006,
+        "name": "Barbarian League 6"
+      },
+      "trophies": 0,
+      "builderBaseTrophies": 109,
+      "clanRank": 23,
+      "previousClanRank": 27,
+      "donations": 0,
+      "donationsReceived": 0,
+      "builderBaseLeague": {
+        "id": 44000001,
+        "name": "Wood League IV"
+      }
+    },
+    {
       "tag": "#R9GR9QC9C",
       "name": "kerrykopito",
       "role": "member",
@@ -981,7 +1006,7 @@
       },
       "trophies": 0,
       "builderBaseTrophies": 1618,
-      "clanRank": 23,
+      "clanRank": 24,
       "previousClanRank": 23,
       "donations": 0,
       "donationsReceived": 0,
@@ -1026,10 +1051,10 @@
       },
       "trophies": 0,
       "builderBaseTrophies": 1791,
-      "clanRank": 24,
+      "clanRank": 25,
       "previousClanRank": 24,
       "donations": 11,
-      "donationsReceived": 666,
+      "donationsReceived": 799,
       "builderBaseLeague": {
         "id": 44000017,
         "name": "Copper League III"
@@ -1051,7 +1076,7 @@
       },
       "trophies": 0,
       "builderBaseTrophies": 111,
-      "clanRank": 25,
+      "clanRank": 26,
       "previousClanRank": 25,
       "donations": 0,
       "donationsReceived": 0,
@@ -1076,7 +1101,7 @@
       },
       "trophies": 0,
       "builderBaseTrophies": 586,
-      "clanRank": 26,
+      "clanRank": 27,
       "previousClanRank": 26,
       "donations": 0,
       "donationsReceived": 0,
@@ -1103,31 +1128,6 @@
       "builderBaseLeague": {
         "id": 44000005,
         "name": "Clay League V"
-      }
-    },
-    {
-      "tag": "#QLJRGP2C9",
-      "name": "ZackyB",
-      "role": "admin",
-      "townHallLevel": 10,
-      "expLevel": 55,
-      "league": {
-        "id": 29000000,
-        "name": "Unranked"
-      },
-      "leagueTier": {
-        "id": 105000004,
-        "name": "Barbarian League 4"
-      },
-      "trophies": 0,
-      "builderBaseTrophies": 109,
-      "clanRank": 27,
-      "previousClanRank": 27,
-      "donations": 0,
-      "donationsReceived": 0,
-      "builderBaseLeague": {
-        "id": 44000001,
-        "name": "Wood League IV"
       }
     },
     {
