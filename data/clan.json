@@ -16,7 +16,7 @@
   },
   "clanLevel": 7,
   "clanPoints": 30200,
-  "clanBuilderBasePoints": 18333,
+  "clanBuilderBasePoints": 18286,
   "clanCapitalPoints": 1062,
   "capitalLeague": {
     "id": 85000005,
@@ -49,7 +49,7 @@
         "id": 105000023,
         "name": "P.E.K.K.A League 23"
       },
-      "trophies": 391,
+      "trophies": 421,
       "builderBaseTrophies": 2926,
       "clanRank": 1,
       "previousClanRank": 1,
@@ -143,8 +143,8 @@
       "builderBaseTrophies": 3204,
       "clanRank": 3,
       "previousClanRank": 3,
-      "donations": 306,
-      "donationsReceived": 0,
+      "donations": 308,
+      "donationsReceived": 113,
       "playerHouse": {
         "elements": [
           {
@@ -220,7 +220,7 @@
       "name": "Pete Zahut",
       "role": "admin",
       "townHallLevel": 15,
-      "expLevel": 137,
+      "expLevel": 138,
       "league": {
         "id": 29000000,
         "name": "Unranked"
@@ -230,10 +230,10 @@
         "name": "Witch League 17"
       },
       "trophies": 0,
-      "builderBaseTrophies": 2520,
+      "builderBaseTrophies": 2556,
       "clanRank": 5,
       "previousClanRank": 5,
-      "donations": 0,
+      "donations": 113,
       "donationsReceived": 280,
       "playerHouse": {
         "elements": [
@@ -265,7 +265,7 @@
       "name": "Abrasive7X",
       "role": "coLeader",
       "townHallLevel": 13,
-      "expLevel": 107,
+      "expLevel": 108,
       "league": {
         "id": 29000000,
         "name": "Unranked"
@@ -275,14 +275,14 @@
         "name": "Witch League 16"
       },
       "trophies": 293,
-      "builderBaseTrophies": 1874,
+      "builderBaseTrophies": 1615,
       "clanRank": 6,
       "previousClanRank": 6,
       "donations": 150,
-      "donationsReceived": 599,
+      "donationsReceived": 656,
       "builderBaseLeague": {
-        "id": 44000018,
-        "name": "Copper League II"
+        "id": 44000016,
+        "name": "Copper League IV"
       }
     },
     {
@@ -303,7 +303,7 @@
       "builderBaseTrophies": 2343,
       "clanRank": 7,
       "previousClanRank": 7,
-      "donations": 269,
+      "donations": 326,
       "donationsReceived": 0,
       "playerHouse": {
         "elements": [
@@ -484,7 +484,7 @@
       "clanRank": 11,
       "previousClanRank": 11,
       "donations": 600,
-      "donationsReceived": 438,
+      "donationsReceived": 440,
       "builderBaseLeague": {
         "id": 44000021,
         "name": "Brass League II"
@@ -504,7 +504,7 @@
         "id": 105000010,
         "name": "Wizard League 10"
       },
-      "trophies": 117,
+      "trophies": 264,
       "builderBaseTrophies": 1711,
       "clanRank": 12,
       "previousClanRank": 12,
@@ -639,7 +639,7 @@
         "id": 105000009,
         "name": "Archer League 9"
       },
-      "trophies": 412,
+      "trophies": 434,
       "builderBaseTrophies": 1439,
       "clanRank": 15,
       "previousClanRank": 15,
@@ -664,7 +664,7 @@
         "id": 105000008,
         "name": "Archer League 8"
       },
-      "trophies": 10,
+      "trophies": 136,
       "builderBaseTrophies": 1680,
       "clanRank": 16,
       "previousClanRank": 16,
@@ -1040,7 +1040,7 @@
       "name": "..::RAMIRO::..",
       "role": "member",
       "townHallLevel": 11,
-      "expLevel": 121,
+      "expLevel": 122,
       "league": {
         "id": 29000000,
         "name": "Unranked"
@@ -1065,7 +1065,7 @@
       "name": "murdoc",
       "role": "member",
       "townHallLevel": 11,
-      "expLevel": 68,
+      "expLevel": 69,
       "league": {
         "id": 29000000,
         "name": "Unranked"
