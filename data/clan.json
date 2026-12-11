@@ -16,7 +16,7 @@
   },
   "clanLevel": 7,
   "clanPoints": 30200,
-  "clanBuilderBasePoints": 18317,
+  "clanBuilderBasePoints": 18340,
   "clanCapitalPoints": 1062,
   "capitalLeague": {
     "id": 85000005,
@@ -49,11 +49,11 @@
         "id": 105000023,
         "name": "P.E.K.K.A League 23"
       },
-      "trophies": 560,
+      "trophies": 584,
       "builderBaseTrophies": 2926,
       "clanRank": 1,
       "previousClanRank": 1,
-      "donations": 970,
+      "donations": 1012,
       "donationsReceived": 0,
       "playerHouse": {
         "elements": [
@@ -504,8 +504,8 @@
         "id": 105000010,
         "name": "Wizard League 10"
       },
-      "trophies": 344,
-      "builderBaseTrophies": 1711,
+      "trophies": 371,
+      "builderBaseTrophies": 1797,
       "clanRank": 12,
       "previousClanRank": 12,
       "donations": 0,
@@ -595,7 +595,7 @@
         "name": "Wizard League 10"
       },
       "trophies": 0,
-      "builderBaseTrophies": 2327,
+      "builderBaseTrophies": 2328,
       "clanRank": 14,
       "previousClanRank": 14,
       "donations": 29,
@@ -644,7 +644,7 @@
       "clanRank": 15,
       "previousClanRank": 15,
       "donations": 280,
-      "donationsReceived": 104,
+      "donationsReceived": 146,
       "builderBaseLeague": {
         "id": 44000014,
         "name": "Stone League I"
@@ -934,7 +934,7 @@
         "id": 105000006,
         "name": "Barbarian League 6"
       },
-      "trophies": 309,
+      "trophies": 320,
       "builderBaseTrophies": 2404,
       "clanRank": 22,
       "previousClanRank": 22,

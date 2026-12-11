@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T00:52:26Z",
+  "generatedAt": "2026-12-11T15:56:54Z",
   "clan": {
     "name": "clandestinos",
     "level": 7,
@@ -12,7 +12,7 @@
     "league": "Oro III",
     "capLeague": "Plata II",
     "trophies": 30200,
-    "builder": 18317,
+    "builder": 18340,
     "capital": 1062,
     "members": 32,
     "freq": "Siempre",
@@ -64,7 +64,7 @@
       "C",
       16,
       215,
-      970,
+      1012,
       0,
       2926
     ],
@@ -165,7 +165,7 @@
       81,
       0,
       0,
-      1711
+      1797
     ],
     [
       "KOLET",
@@ -183,7 +183,7 @@
       96,
       29,
       267,
-      2327
+      2328
     ],
     [
       "Brandon2.0 07",
@@ -191,7 +191,7 @@
       12,
       128,
       280,
-      104,
+      146,
       1439
     ],
     [
@@ -16684,8 +16684,296 @@
     }
   ],
   "activeWar": {
-    "state": "notInWar",
-    "at": "2026-12-11T00:52:26.456Z",
-    "source": "none"
+    "state": "preparation",
+    "teamSize": 20,
+    "attacksPerMember": 2,
+    "rival": "DX",
+    "rivalTag": "#2CC9Y82VQ",
+    "us": [
+      {
+        "tag": "#Y0PPGVQL2",
+        "name": "xlMURDOClx",
+        "th": 14,
+        "pos": 5,
+        "attacks": 0
+      },
+      {
+        "tag": "#GYR2UVLVP",
+        "name": "trueno⚡️",
+        "th": 11,
+        "pos": 17,
+        "attacks": 0
+      },
+      {
+        "tag": "#2VL98GPGU",
+        "name": "ⓟⓐⓒⓜⓐⓝ",
+        "th": 13,
+        "pos": 7,
+        "attacks": 0
+      },
+      {
+        "tag": "#8ULYVJ09P",
+        "name": "Meliodas",
+        "th": 16,
+        "pos": 3,
+        "attacks": 0
+      },
+      {
+        "tag": "#R820CCYQ0",
+        "name": "jhon cna",
+        "th": 10,
+        "pos": 19,
+        "attacks": 0
+      },
+      {
+        "tag": "#GP2PGPUVJ",
+        "name": "Pete Zahut",
+        "th": 15,
+        "pos": 4,
+        "attacks": 0
+      },
+      {
+        "tag": "#GPYCLGLGG",
+        "name": "KOLET",
+        "th": 11,
+        "pos": 13,
+        "attacks": 0
+      },
+      {
+        "tag": "#R9RPQGVV9",
+        "name": "Lăn̈cəløt",
+        "th": 8,
+        "pos": 20,
+        "attacks": 0
+      },
+      {
+        "tag": "#G09LQLJV0",
+        "name": "Shiba",
+        "th": 11,
+        "pos": 16,
+        "attacks": 0
+      },
+      {
+        "tag": "#QLJRGP2C9",
+        "name": "ZackyB",
+        "th": 11,
+        "pos": 18,
+        "attacks": 0
+      },
+      {
+        "tag": "#LY9J99L9G",
+        "name": "cozo 2000",
+        "th": 12,
+        "pos": 9,
+        "attacks": 0
+      },
+      {
+        "tag": "#8VJYRRGQ",
+        "name": "..::MURDOC::..",
+        "th": 16,
+        "pos": 1,
+        "attacks": 0
+      },
+      {
+        "tag": "#Y8RYV2000",
+        "name": "Lightwood",
+        "th": 14,
+        "pos": 6,
+        "attacks": 0
+      },
+      {
+        "tag": "#R2ULCJ0J8",
+        "name": "demiur",
+        "th": 12,
+        "pos": 8,
+        "attacks": 0
+      },
+      {
+        "tag": "#QV20QPJGR",
+        "name": "Casdo",
+        "th": 12,
+        "pos": 10,
+        "attacks": 0
+      },
+      {
+        "tag": "#GGUV8U2LQ",
+        "name": "joshua",
+        "th": 11,
+        "pos": 12,
+        "attacks": 0
+      },
+      {
+        "tag": "#2PJGU2YGJ",
+        "name": "..::RAMIRO::..",
+        "th": 11,
+        "pos": 14,
+        "attacks": 0
+      },
+      {
+        "tag": "#Y9GU8QYYG",
+        "name": "kssto",
+        "th": 16,
+        "pos": 2,
+        "attacks": 0
+      },
+      {
+        "tag": "#G0CQCCQR9",
+        "name": "murdoc",
+        "th": 11,
+        "pos": 15,
+        "attacks": 0
+      },
+      {
+        "tag": "#G92R92J98",
+        "name": "VORTEX",
+        "th": 12,
+        "pos": 11,
+        "attacks": 0
+      }
+    ],
+    "them": [
+      {
+        "tag": "#GJ0YPG0CV",
+        "name": "CHIKU",
+        "th": 11,
+        "pos": 13,
+        "attacks": 0
+      },
+      {
+        "tag": "#GCYVRUQLJ",
+        "name": "Boy boos",
+        "th": 11,
+        "pos": 16,
+        "attacks": 0
+      },
+      {
+        "tag": "#R88PRLP80",
+        "name": "kaung",
+        "th": 12,
+        "pos": 11,
+        "attacks": 0
+      },
+      {
+        "tag": "#GG9LY0CL9",
+        "name": "getgood.",
+        "th": 10,
+        "pos": 20,
+        "attacks": 0
+      },
+      {
+        "tag": "#YULQ09LVL",
+        "name": "rohit",
+        "th": 16,
+        "pos": 5,
+        "attacks": 0
+      },
+      {
+        "tag": "#GCJ002PLG",
+        "name": "DX • EGO",
+        "th": 15,
+        "pos": 3,
+        "attacks": 0
+      },
+      {
+        "tag": "#YU2GJ2PR8",
+        "name": "PUSKAR",
+        "th": 11,
+        "pos": 12,
+        "attacks": 0
+      },
+      {
+        "tag": "#90J8UG0QV",
+        "name": "Ranzow",
+        "th": 12,
+        "pos": 8,
+        "attacks": 0
+      },
+      {
+        "tag": "#GV09QVRQ2",
+        "name": "chosphel",
+        "th": 11,
+        "pos": 15,
+        "attacks": 0
+      },
+      {
+        "tag": "#R08RYP82R",
+        "name": "sol",
+        "th": 16,
+        "pos": 4,
+        "attacks": 0
+      },
+      {
+        "tag": "#R828JYLLU",
+        "name": "fincherdavid",
+        "th": 10,
+        "pos": 19,
+        "attacks": 0
+      },
+      {
+        "tag": "#R2V90892G",
+        "name": "Fairy_Queen",
+        "th": 12,
+        "pos": 9,
+        "attacks": 0
+      },
+      {
+        "tag": "#Q9Y89C0C8",
+        "name": "hehahq",
+        "th": 12,
+        "pos": 7,
+        "attacks": 0
+      },
+      {
+        "tag": "#2CYPL082G",
+        "name": "Lloyd900",
+        "th": 17,
+        "pos": 2,
+        "attacks": 0
+      },
+      {
+        "tag": "#YU220P8V9",
+        "name": "dx",
+        "th": 18,
+        "pos": 1,
+        "attacks": 0
+      },
+      {
+        "tag": "#GC2GQ8PC0",
+        "name": "Xavii",
+        "th": 11,
+        "pos": 14,
+        "attacks": 0
+      },
+      {
+        "tag": "#GLUGYUJV8",
+        "name": "Erfan",
+        "th": 10,
+        "pos": 18,
+        "attacks": 0
+      },
+      {
+        "tag": "#GJR00V9QU",
+        "name": "Fear of god",
+        "th": 11,
+        "pos": 17,
+        "attacks": 0
+      },
+      {
+        "tag": "#RG0JCPP9",
+        "name": "Rabbi",
+        "th": 12,
+        "pos": 10,
+        "attacks": 0
+      },
+      {
+        "tag": "#GCJU929CR",
+        "name": "Gollom",
+        "th": 16,
+        "pos": 6,
+        "attacks": 0
+      }
+    ],
+    "at": "2026-12-11T15:56:54.900Z",
+    "source": "currentwar"
   }
 }
