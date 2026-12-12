@@ -10,13 +10,13 @@
   },
   "isFamilyFriendly": true,
   "badgeUrls": {
-    "small": "https://api-assets.clashofclans.com/badges/70/3WD9AyeJMStQAh63HOjfWS90nA875oTgg1GWUO5-c8g.png",
-    "large": "https://api-assets.clashofclans.com/badges/512/3WD9AyeJMStQAh63HOjfWS90nA875oTgg1GWUO5-c8g.png",
-    "medium": "https://api-assets.clashofclans.com/badges/200/3WD9AyeJMStQAh63HOjfWS90nA875oTgg1GWUO5-c8g.png"
+    "small": "https://api-assets.clashofclans.com/badges/70/V2JKxsBWdUA71gs-4-xI_9DfqS0y3ju0EdfkBuNjbiw.png",
+    "large": "https://api-assets.clashofclans.com/badges/512/V2JKxsBWdUA71gs-4-xI_9DfqS0y3ju0EdfkBuNjbiw.png",
+    "medium": "https://api-assets.clashofclans.com/badges/200/V2JKxsBWdUA71gs-4-xI_9DfqS0y3ju0EdfkBuNjbiw.png"
   },
   "clanLevel": 7,
-  "clanPoints": 30200,
-  "clanBuilderBasePoints": 18340,
+  "clanPoints": 29700,
+  "clanBuilderBasePoints": 18159,
   "clanCapitalPoints": 1062,
   "capitalLeague": {
     "id": 85000005,
@@ -33,7 +33,7 @@
     "id": 48000007,
     "name": "Gold League III"
   },
-  "members": 32,
+  "members": 30,
   "memberList": [
     {
       "tag": "#8VJYRRGQ",
@@ -49,7 +49,7 @@
         "id": 105000023,
         "name": "P.E.K.K.A League 23"
       },
-      "trophies": 584,
+      "trophies": 624,
       "builderBaseTrophies": 2926,
       "clanRank": 1,
       "previousClanRank": 1,
@@ -99,7 +99,7 @@
       "clanRank": 2,
       "previousClanRank": 2,
       "donations": 1235,
-      "donationsReceived": 733,
+      "donationsReceived": 783,
       "playerHouse": {
         "elements": [
           {
@@ -143,7 +143,7 @@
       "builderBaseTrophies": 3204,
       "clanRank": 3,
       "previousClanRank": 3,
-      "donations": 413,
+      "donations": 439,
       "donationsReceived": 113,
       "playerHouse": {
         "elements": [
@@ -275,14 +275,14 @@
         "name": "Witch League 16"
       },
       "trophies": 293,
-      "builderBaseTrophies": 1589,
+      "builderBaseTrophies": 1650,
       "clanRank": 6,
       "previousClanRank": 6,
       "donations": 204,
       "donationsReceived": 676,
       "builderBaseLeague": {
-        "id": 44000015,
-        "name": "Copper League V"
+        "id": 44000016,
+        "name": "Copper League IV"
       }
     },
     {
@@ -393,7 +393,7 @@
       "builderBaseTrophies": 1860,
       "clanRank": 9,
       "previousClanRank": 9,
-      "donations": 280,
+      "donations": 304,
       "donationsReceived": 172,
       "playerHouse": {
         "elements": [
@@ -505,7 +505,7 @@
         "name": "Wizard League 10"
       },
       "trophies": 371,
-      "builderBaseTrophies": 1797,
+      "builderBaseTrophies": 1801,
       "clanRank": 12,
       "previousClanRank": 12,
       "donations": 0,
@@ -531,8 +531,8 @@
         ]
       },
       "builderBaseLeague": {
-        "id": 44000017,
-        "name": "Copper League III"
+        "id": 44000018,
+        "name": "Copper League II"
       }
     },
     {
@@ -585,7 +585,7 @@
       "name": "cozo 2000",
       "role": "admin",
       "townHallLevel": 12,
-      "expLevel": 96,
+      "expLevel": 97,
       "league": {
         "id": 29000000,
         "name": "Unranked"
@@ -1086,51 +1086,6 @@
       }
     },
     {
-      "tag": "#R282UJLVJ",
-      "name": "ElTiti",
-      "role": "member",
-      "townHallLevel": 10,
-      "expLevel": 45,
-      "league": {
-        "id": 29000000,
-        "name": "Unranked"
-      },
-      "leagueTier": {
-        "id": 105000005,
-        "name": "Barbarian League 5"
-      },
-      "trophies": 0,
-      "builderBaseTrophies": 586,
-      "clanRank": 27,
-      "previousClanRank": 27,
-      "donations": 0,
-      "donationsReceived": 0,
-      "playerHouse": {
-        "elements": [
-          {
-            "type": "ground",
-            "id": 82000000
-          },
-          {
-            "type": "walls",
-            "id": 82000048
-          },
-          {
-            "type": "roof",
-            "id": 82000009
-          },
-          {
-            "type": "decoration",
-            "id": 82000058
-          }
-        ]
-      },
-      "builderBaseLeague": {
-        "id": 44000005,
-        "name": "Clay League V"
-      }
-    },
-    {
       "tag": "#R9RPQGVV9",
       "name": "Lăn̈cəløt",
       "role": "member",
@@ -1146,7 +1101,7 @@
       },
       "trophies": 0,
       "builderBaseTrophies": 94,
-      "clanRank": 28,
+      "clanRank": 27,
       "previousClanRank": 28,
       "donations": 201,
       "donationsReceived": 911,
@@ -1191,7 +1146,7 @@
       },
       "trophies": 0,
       "builderBaseTrophies": 1114,
-      "clanRank": 29,
+      "clanRank": 28,
       "previousClanRank": 29,
       "donations": 0,
       "donationsReceived": 0,
@@ -1236,7 +1191,7 @@
       },
       "trophies": 0,
       "builderBaseTrophies": 455,
-      "clanRank": 30,
+      "clanRank": 29,
       "previousClanRank": 30,
       "donations": 0,
       "donationsReceived": 0,
@@ -1281,7 +1236,7 @@
       },
       "trophies": 0,
       "builderBaseTrophies": 2131,
-      "clanRank": 31,
+      "clanRank": 30,
       "previousClanRank": 31,
       "donations": 47,
       "donationsReceived": 0,
@@ -1308,51 +1263,6 @@
       "builderBaseLeague": {
         "id": 44000020,
         "name": "Brass League III"
-      }
-    },
-    {
-      "tag": "#R2PLC2008",
-      "name": "clandes",
-      "role": "member",
-      "townHallLevel": 9,
-      "expLevel": 54,
-      "league": {
-        "id": 29000000,
-        "name": "Unranked"
-      },
-      "leagueTier": {
-        "id": 105000000,
-        "name": "Unranked"
-      },
-      "trophies": 0,
-      "builderBaseTrophies": 1102,
-      "clanRank": 32,
-      "previousClanRank": 32,
-      "donations": 0,
-      "donationsReceived": 0,
-      "playerHouse": {
-        "elements": [
-          {
-            "type": "ground",
-            "id": 82000000
-          },
-          {
-            "type": "walls",
-            "id": 82000053
-          },
-          {
-            "type": "roof",
-            "id": 82000014
-          },
-          {
-            "type": "decoration",
-            "id": 82000063
-          }
-        ]
-      },
-      "builderBaseLeague": {
-        "id": 44000011,
-        "name": "Stone League IV"
       }
     }
   ],

@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-11T15:56:54Z",
+  "generatedAt": "2026-12-12T07:59:34Z",
   "clan": {
     "name": "clandestinos",
     "level": 7,
     "tag": "#2RGC02RYC",
-    "badge": "https://api-assets.clashofclans.com/badges/200/3WD9AyeJMStQAh63HOjfWS90nA875oTgg1GWUO5-c8g.png",
+    "badge": "https://api-assets.clashofclans.com/badges/200/V2JKxsBWdUA71gs-4-xI_9DfqS0y3ju0EdfkBuNjbiw.png",
     "w": 21,
     "t": 0,
     "l": 27,
     "streak": 0,
     "league": "Oro III",
     "capLeague": "Plata II",
-    "trophies": 30200,
-    "builder": 18340,
+    "trophies": 29700,
+    "builder": 18159,
     "capital": 1062,
-    "members": 32,
+    "members": 30,
     "freq": "Siempre",
     "location": "Internacional",
     "join": "Abierto a todos",
@@ -74,7 +74,7 @@
       16,
       218,
       1235,
-      733,
+      783,
       2424
     ],
     [
@@ -82,7 +82,7 @@
       "C",
       16,
       187,
-      413,
+      439,
       113,
       3204
     ],
@@ -111,7 +111,7 @@
       108,
       204,
       676,
-      1589
+      1650
     ],
     [
       "xlMURDOClx",
@@ -136,7 +136,7 @@
       "M",
       14,
       164,
-      280,
+      304,
       172,
       1860
     ],
@@ -165,7 +165,7 @@
       81,
       0,
       0,
-      1797
+      1801
     ],
     [
       "KOLET",
@@ -180,7 +180,7 @@
       "cozo 2000",
       "E",
       12,
-      96,
+      97,
       29,
       267,
       2328
@@ -294,15 +294,6 @@
       111
     ],
     [
-      "ElTiti",
-      "M",
-      10,
-      45,
-      0,
-      0,
-      586
-    ],
-    [
       "Lăn̈cəløt",
       "M",
       8,
@@ -337,15 +328,6 @@
       47,
       0,
       2131
-    ],
-    [
-      "clandes",
-      "M",
-      9,
-      54,
-      0,
-      0,
-      1102
     ]
   ],
   "wars": [
@@ -16684,7 +16666,7 @@
     }
   ],
   "activeWar": {
-    "state": "preparation",
+    "state": "inWar",
     "teamSize": 20,
     "attacksPerMember": 2,
     "rival": "DX",
@@ -16765,14 +16747,14 @@
         "name": "cozo 2000",
         "th": 12,
         "pos": 9,
-        "attacks": 0
+        "attacks": 1
       },
       {
         "tag": "#8VJYRRGQ",
         "name": "..::MURDOC::..",
         "th": 16,
         "pos": 1,
-        "attacks": 0
+        "attacks": 2
       },
       {
         "tag": "#Y8RYV2000",
@@ -16872,7 +16854,7 @@
         "name": "DX • EGO",
         "th": 15,
         "pos": 3,
-        "attacks": 0
+        "attacks": 2
       },
       {
         "tag": "#YU2GJ2PR8",
@@ -16900,7 +16882,7 @@
         "name": "sol",
         "th": 16,
         "pos": 4,
-        "attacks": 0
+        "attacks": 2
       },
       {
         "tag": "#R828JYLLU",
@@ -16914,21 +16896,21 @@
         "name": "Fairy_Queen",
         "th": 12,
         "pos": 9,
-        "attacks": 0
+        "attacks": 1
       },
       {
         "tag": "#Q9Y89C0C8",
         "name": "hehahq",
         "th": 12,
         "pos": 7,
-        "attacks": 0
+        "attacks": 2
       },
       {
         "tag": "#2CYPL082G",
         "name": "Lloyd900",
         "th": 17,
         "pos": 2,
-        "attacks": 0
+        "attacks": 1
       },
       {
         "tag": "#YU220P8V9",
@@ -16940,9 +16922,9 @@
       {
         "tag": "#GC2GQ8PC0",
         "name": "Xavii",
-        "th": 11,
+        "th": 12,
         "pos": 14,
-        "attacks": 0
+        "attacks": 1
       },
       {
         "tag": "#GLUGYUJV8",
@@ -16970,10 +16952,10 @@
         "name": "Gollom",
         "th": 16,
         "pos": 6,
-        "attacks": 0
+        "attacks": 2
       }
     ],
-    "at": "2026-12-11T15:56:54.900Z",
+    "at": "2026-12-12T07:59:34.334Z",
     "source": "currentwar"
   }
 }

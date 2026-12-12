@@ -1,5 +1,5 @@
 {
-  "state": "preparation",
+  "state": "inWar",
   "teamSize": 20,
   "attacksPerMember": 2,
   "rival": "DX",
@@ -80,14 +80,14 @@
       "name": "cozo 2000",
       "th": 12,
       "pos": 9,
-      "attacks": 0
+      "attacks": 1
     },
     {
       "tag": "#8VJYRRGQ",
       "name": "..::MURDOC::..",
       "th": 16,
       "pos": 1,
-      "attacks": 0
+      "attacks": 2
     },
     {
       "tag": "#Y8RYV2000",
@@ -187,7 +187,7 @@
       "name": "DX • EGO",
       "th": 15,
       "pos": 3,
-      "attacks": 0
+      "attacks": 2
     },
     {
       "tag": "#YU2GJ2PR8",
@@ -215,7 +215,7 @@
       "name": "sol",
       "th": 16,
       "pos": 4,
-      "attacks": 0
+      "attacks": 2
     },
     {
       "tag": "#R828JYLLU",
@@ -229,21 +229,21 @@
       "name": "Fairy_Queen",
       "th": 12,
       "pos": 9,
-      "attacks": 0
+      "attacks": 1
     },
     {
       "tag": "#Q9Y89C0C8",
       "name": "hehahq",
       "th": 12,
       "pos": 7,
-      "attacks": 0
+      "attacks": 2
     },
     {
       "tag": "#2CYPL082G",
       "name": "Lloyd900",
       "th": 17,
       "pos": 2,
-      "attacks": 0
+      "attacks": 1
     },
     {
       "tag": "#YU220P8V9",
@@ -255,9 +255,9 @@
     {
       "tag": "#GC2GQ8PC0",
       "name": "Xavii",
-      "th": 11,
+      "th": 12,
       "pos": 14,
-      "attacks": 0
+      "attacks": 1
     },
     {
       "tag": "#GLUGYUJV8",
@@ -285,9 +285,9 @@
       "name": "Gollom",
       "th": 16,
       "pos": 6,
-      "attacks": 0
+      "attacks": 2
     }
   ],
-  "at": "2026-12-11T15:56:54.900Z",
+  "at": "2026-12-12T07:59:34.334Z",
   "source": "currentwar"
 }
