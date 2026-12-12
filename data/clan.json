@@ -16,7 +16,7 @@
   },
   "clanLevel": 7,
   "clanPoints": 29700,
-  "clanBuilderBasePoints": 18159,
+  "clanBuilderBasePoints": 18163,
   "clanCapitalPoints": 1062,
   "capitalLeague": {
     "id": 85000005,
@@ -53,7 +53,7 @@
       "builderBaseTrophies": 2926,
       "clanRank": 1,
       "previousClanRank": 1,
-      "donations": 1012,
+      "donations": 1041,
       "donationsReceived": 0,
       "playerHouse": {
         "elements": [
@@ -99,7 +99,7 @@
       "clanRank": 2,
       "previousClanRank": 2,
       "donations": 1235,
-      "donationsReceived": 783,
+      "donationsReceived": 896,
       "playerHouse": {
         "elements": [
           {
@@ -233,7 +233,7 @@
       "builderBaseTrophies": 2556,
       "clanRank": 5,
       "previousClanRank": 5,
-      "donations": 113,
+      "donations": 197,
       "donationsReceived": 280,
       "playerHouse": {
         "elements": [
@@ -274,7 +274,7 @@
         "id": 105000016,
         "name": "Witch League 16"
       },
-      "trophies": 293,
+      "trophies": 306,
       "builderBaseTrophies": 1650,
       "clanRank": 6,
       "previousClanRank": 6,
@@ -540,7 +540,7 @@
       "name": "KOLET",
       "role": "member",
       "townHallLevel": 11,
-      "expLevel": 79,
+      "expLevel": 80,
       "league": {
         "id": 29000000,
         "name": "Unranked"
@@ -595,7 +595,7 @@
         "name": "Wizard League 10"
       },
       "trophies": 0,
-      "builderBaseTrophies": 2328,
+      "builderBaseTrophies": 2336,
       "clanRank": 14,
       "previousClanRank": 14,
       "donations": 29,
@@ -604,7 +604,7 @@
         "elements": [
           {
             "type": "ground",
-            "id": 82000164
+            "id": 82000002
           },
           {
             "type": "walls",
@@ -700,7 +700,7 @@
       "name": "demiur",
       "role": "member",
       "townHallLevel": 12,
-      "expLevel": 89,
+      "expLevel": 90,
       "league": {
         "id": 29000000,
         "name": "Unranked"
@@ -925,7 +925,7 @@
       "name": "jhon cna",
       "role": "member",
       "townHallLevel": 10,
-      "expLevel": 80,
+      "expLevel": 81,
       "league": {
         "id": 29000000,
         "name": "Unranked"
@@ -1102,7 +1102,7 @@
       "trophies": 0,
       "builderBaseTrophies": 94,
       "clanRank": 27,
-      "previousClanRank": 28,
+      "previousClanRank": 27,
       "donations": 201,
       "donationsReceived": 911,
       "playerHouse": {
@@ -1147,7 +1147,7 @@
       "trophies": 0,
       "builderBaseTrophies": 1114,
       "clanRank": 28,
-      "previousClanRank": 29,
+      "previousClanRank": 28,
       "donations": 0,
       "donationsReceived": 0,
       "playerHouse": {
@@ -1192,7 +1192,7 @@
       "trophies": 0,
       "builderBaseTrophies": 455,
       "clanRank": 29,
-      "previousClanRank": 30,
+      "previousClanRank": 29,
       "donations": 0,
       "donationsReceived": 0,
       "playerHouse": {
@@ -1237,7 +1237,7 @@
       "trophies": 0,
       "builderBaseTrophies": 2131,
       "clanRank": 30,
-      "previousClanRank": 31,
+      "previousClanRank": 30,
       "donations": 47,
       "donationsReceived": 0,
       "playerHouse": {

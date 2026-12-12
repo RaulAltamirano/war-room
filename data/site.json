@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T07:59:34Z",
+  "generatedAt": "2026-12-12T23:46:51Z",
   "clan": {
     "name": "clandestinos",
     "level": 7,
@@ -12,7 +12,7 @@
     "league": "Oro III",
     "capLeague": "Plata II",
     "trophies": 29700,
-    "builder": 18159,
+    "builder": 18163,
     "capital": 1062,
     "members": 30,
     "freq": "Siempre",
@@ -64,7 +64,7 @@
       "C",
       16,
       215,
-      1012,
+      1041,
       0,
       2926
     ],
@@ -74,7 +74,7 @@
       16,
       218,
       1235,
-      783,
+      896,
       2424
     ],
     [
@@ -100,7 +100,7 @@
       "E",
       15,
       138,
-      113,
+      197,
       280,
       2556
     ],
@@ -171,7 +171,7 @@
       "KOLET",
       "M",
       11,
-      79,
+      80,
       0,
       0,
       1146
@@ -183,7 +183,7 @@
       97,
       29,
       267,
-      2328
+      2336
     ],
     [
       "Brandon2.0 07",
@@ -207,7 +207,7 @@
       "demiur",
       "M",
       12,
-      89,
+      90,
       1,
       0,
       1686
@@ -252,7 +252,7 @@
       "jhon cna",
       "M",
       10,
-      80,
+      81,
       0,
       0,
       2404
@@ -16684,7 +16684,7 @@
         "name": "trueno⚡️",
         "th": 11,
         "pos": 17,
-        "attacks": 0
+        "attacks": 2
       },
       {
         "tag": "#2VL98GPGU",
@@ -16698,7 +16698,7 @@
         "name": "Meliodas",
         "th": 16,
         "pos": 3,
-        "attacks": 0
+        "attacks": 2
       },
       {
         "tag": "#R820CCYQ0",
@@ -16712,7 +16712,7 @@
         "name": "Pete Zahut",
         "th": 15,
         "pos": 4,
-        "attacks": 0
+        "attacks": 2
       },
       {
         "tag": "#GPYCLGLGG",
@@ -16726,7 +16726,7 @@
         "name": "Lăn̈cəløt",
         "th": 8,
         "pos": 20,
-        "attacks": 0
+        "attacks": 2
       },
       {
         "tag": "#G09LQLJV0",
@@ -16740,14 +16740,14 @@
         "name": "ZackyB",
         "th": 11,
         "pos": 18,
-        "attacks": 0
+        "attacks": 2
       },
       {
         "tag": "#LY9J99L9G",
         "name": "cozo 2000",
         "th": 12,
         "pos": 9,
-        "attacks": 1
+        "attacks": 2
       },
       {
         "tag": "#8VJYRRGQ",
@@ -16761,21 +16761,21 @@
         "name": "Lightwood",
         "th": 14,
         "pos": 6,
-        "attacks": 0
+        "attacks": 2
       },
       {
         "tag": "#R2ULCJ0J8",
         "name": "demiur",
         "th": 12,
         "pos": 8,
-        "attacks": 0
+        "attacks": 2
       },
       {
         "tag": "#QV20QPJGR",
         "name": "Casdo",
         "th": 12,
         "pos": 10,
-        "attacks": 0
+        "attacks": 2
       },
       {
         "tag": "#GGUV8U2LQ",
@@ -16796,14 +16796,14 @@
         "name": "kssto",
         "th": 16,
         "pos": 2,
-        "attacks": 0
+        "attacks": 2
       },
       {
         "tag": "#G0CQCCQR9",
         "name": "murdoc",
         "th": 11,
         "pos": 15,
-        "attacks": 0
+        "attacks": 2
       },
       {
         "tag": "#G92R92J98",
@@ -16819,7 +16819,7 @@
         "name": "CHIKU",
         "th": 11,
         "pos": 13,
-        "attacks": 0
+        "attacks": 2
       },
       {
         "tag": "#GCYVRUQLJ",
@@ -16910,7 +16910,7 @@
         "name": "Lloyd900",
         "th": 17,
         "pos": 2,
-        "attacks": 1
+        "attacks": 2
       },
       {
         "tag": "#YU220P8V9",
@@ -16924,7 +16924,7 @@
         "name": "Xavii",
         "th": 12,
         "pos": 14,
-        "attacks": 1
+        "attacks": 2
       },
       {
         "tag": "#GLUGYUJV8",
@@ -16945,7 +16945,7 @@
         "name": "Rabbi",
         "th": 12,
         "pos": 10,
-        "attacks": 0
+        "attacks": 1
       },
       {
         "tag": "#GCJU929CR",
@@ -16955,7 +16955,7 @@
         "attacks": 2
       }
     ],
-    "at": "2026-12-12T07:59:34.334Z",
+    "at": "2026-12-12T23:46:51.615Z",
     "source": "currentwar"
   }
 }
