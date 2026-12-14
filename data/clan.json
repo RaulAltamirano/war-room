@@ -16,7 +16,7 @@
   },
   "clanLevel": 7,
   "clanPoints": 29700,
-  "clanBuilderBasePoints": 18203,
+  "clanBuilderBasePoints": 18212,
   "clanCapitalPoints": 1062,
   "capitalLeague": {
     "id": 85000005,
@@ -95,24 +95,24 @@
         "name": "Golem League 21"
       },
       "trophies": 0,
-      "builderBaseTrophies": 2424,
+      "builderBaseTrophies": 2456,
       "clanRank": 2,
       "previousClanRank": 2,
-      "donations": 1235,
-      "donationsReceived": 1099,
+      "donations": 1261,
+      "donationsReceived": 1229,
       "playerHouse": {
         "elements": [
           {
             "type": "ground",
-            "id": 82000001
+            "id": 82000002
           },
           {
             "type": "walls",
-            "id": 82000053
+            "id": 82000052
           },
           {
             "type": "roof",
-            "id": 82000031
+            "id": 82000032
           },
           {
             "type": "decoration",
@@ -130,7 +130,7 @@
       "name": "kssto",
       "role": "coLeader",
       "townHallLevel": 16,
-      "expLevel": 187,
+      "expLevel": 188,
       "league": {
         "id": 29000000,
         "name": "Unranked"
@@ -139,7 +139,7 @@
         "id": 105000020,
         "name": "Golem League 20"
       },
-      "trophies": 0,
+      "trophies": 16,
       "builderBaseTrophies": 3204,
       "clanRank": 3,
       "previousClanRank": 3,
@@ -274,15 +274,15 @@
         "id": 105000016,
         "name": "Witch League 16"
       },
-      "trophies": 324,
-      "builderBaseTrophies": 1730,
+      "trophies": 351,
+      "builderBaseTrophies": 1568,
       "clanRank": 6,
       "previousClanRank": 6,
       "donations": 204,
       "donationsReceived": 676,
       "builderBaseLeague": {
-        "id": 44000017,
-        "name": "Copper League III"
+        "id": 44000015,
+        "name": "Copper League V"
       }
     },
     {
@@ -393,25 +393,25 @@
       "builderBaseTrophies": 1860,
       "clanRank": 9,
       "previousClanRank": 9,
-      "donations": 504,
+      "donations": 634,
       "donationsReceived": 172,
       "playerHouse": {
         "elements": [
           {
             "type": "ground",
-            "id": 82000000
+            "id": 82000002
           },
           {
             "type": "walls",
-            "id": 82000053
+            "id": 82000052
           },
           {
             "type": "roof",
-            "id": 82000009
+            "id": 82000031
           },
           {
             "type": "decoration",
-            "id": 82000063
+            "id": 82000064
           }
         ]
       },
@@ -470,7 +470,7 @@
       "name": "ⓟⓐⓒⓜⓐⓝ",
       "role": "coLeader",
       "townHallLevel": 13,
-      "expLevel": 147,
+      "expLevel": 148,
       "league": {
         "id": 29000000,
         "name": "Unranked"
@@ -639,7 +639,7 @@
         "id": 105000009,
         "name": "Archer League 9"
       },
-      "trophies": 434,
+      "trophies": 474,
       "builderBaseTrophies": 1439,
       "clanRank": 15,
       "previousClanRank": 15,
@@ -664,8 +664,8 @@
         "id": 105000008,
         "name": "Archer League 8"
       },
-      "trophies": 163,
-      "builderBaseTrophies": 1680,
+      "trophies": 270,
+      "builderBaseTrophies": 1802,
       "clanRank": 16,
       "previousClanRank": 16,
       "donations": 0,
@@ -691,8 +691,8 @@
         ]
       },
       "builderBaseLeague": {
-        "id": 44000016,
-        "name": "Copper League IV"
+        "id": 44000018,
+        "name": "Copper League II"
       }
     },
     {
@@ -1065,7 +1065,7 @@
       "name": "murdoc",
       "role": "member",
       "townHallLevel": 11,
-      "expLevel": 69,
+      "expLevel": 70,
       "league": {
         "id": 29000000,
         "name": "Unranked"
@@ -1090,7 +1090,7 @@
       "name": "Lăn̈cəløt",
       "role": "member",
       "townHallLevel": 8,
-      "expLevel": 42,
+      "expLevel": 43,
       "league": {
         "id": 29000000,
         "name": "Unranked"
@@ -1104,7 +1104,7 @@
       "clanRank": 27,
       "previousClanRank": 27,
       "donations": 201,
-      "donationsReceived": 911,
+      "donationsReceived": 937,
       "playerHouse": {
         "elements": [
           {

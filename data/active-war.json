@@ -1,5 +1,363 @@
 {
-  "state": "warEnded",
-  "at": "2026-12-13T10:49:03.052Z",
-  "source": "none"
+  "state": "preparation",
+  "teamSize": 25,
+  "attacksPerMember": 2,
+  "rival": "Ｔｈｅ ᴀᴠᴇɴɢᴇʀꜱ",
+  "rivalTag": "#2U9JV9PC2",
+  "us": [
+    {
+      "tag": "#GYR2UVLVP",
+      "name": "trueno⚡️",
+      "th": 11,
+      "pos": 22,
+      "attacks": 0
+    },
+    {
+      "tag": "#2VL98GPGU",
+      "name": "ⓟⓐⓒⓜⓐⓝ",
+      "th": 13,
+      "pos": 7,
+      "attacks": 0
+    },
+    {
+      "tag": "#8ULYVJ09P",
+      "name": "Meliodas",
+      "th": 16,
+      "pos": 3,
+      "attacks": 0
+    },
+    {
+      "tag": "#R820CCYQ0",
+      "name": "jhon cna",
+      "th": 10,
+      "pos": 24,
+      "attacks": 0
+    },
+    {
+      "tag": "#GP2PGPUVJ",
+      "name": "Pete Zahut",
+      "th": 15,
+      "pos": 5,
+      "attacks": 0
+    },
+    {
+      "tag": "#GPYCLGLGG",
+      "name": "KOLET",
+      "th": 11,
+      "pos": 14,
+      "attacks": 0
+    },
+    {
+      "tag": "#R08LUU9CV",
+      "name": "J-J POPEYE",
+      "th": 11,
+      "pos": 19,
+      "attacks": 0
+    },
+    {
+      "tag": "#R9RPQGVV9",
+      "name": "Lăn̈cəløt",
+      "th": 8,
+      "pos": 25,
+      "attacks": 0
+    },
+    {
+      "tag": "#G09LQLJV0",
+      "name": "Shiba",
+      "th": 11,
+      "pos": 20,
+      "attacks": 0
+    },
+    {
+      "tag": "#QLJRGP2C9",
+      "name": "ZackyB",
+      "th": 11,
+      "pos": 23,
+      "attacks": 0
+    },
+    {
+      "tag": "#LY9J99L9G",
+      "name": "cozo 2000",
+      "th": 12,
+      "pos": 10,
+      "attacks": 0
+    },
+    {
+      "tag": "#8VJYRRGQ",
+      "name": "..::MURDOC::..",
+      "th": 16,
+      "pos": 1,
+      "attacks": 0
+    },
+    {
+      "tag": "#8VCYYPVLU",
+      "name": "Nicolás",
+      "th": 15,
+      "pos": 4,
+      "attacks": 0
+    },
+    {
+      "tag": "#Y8RYV2000",
+      "name": "Lightwood",
+      "th": 14,
+      "pos": 6,
+      "attacks": 0
+    },
+    {
+      "tag": "#R2ULCJ0J8",
+      "name": "demiur",
+      "th": 12,
+      "pos": 9,
+      "attacks": 0
+    },
+    {
+      "tag": "#QV20QPJGR",
+      "name": "Casdo",
+      "th": 12,
+      "pos": 11,
+      "attacks": 0
+    },
+    {
+      "tag": "#YJ8VRVPY",
+      "name": "Brandon2.0 07",
+      "th": 12,
+      "pos": 8,
+      "attacks": 0
+    },
+    {
+      "tag": "#R9GR9QC9C",
+      "name": "kerrykopito",
+      "th": 11,
+      "pos": 21,
+      "attacks": 0
+    },
+    {
+      "tag": "#GGUV8U2LQ",
+      "name": "joshua",
+      "th": 11,
+      "pos": 15,
+      "attacks": 0
+    },
+    {
+      "tag": "#2PJGU2YGJ",
+      "name": "..::RAMIRO::..",
+      "th": 11,
+      "pos": 16,
+      "attacks": 0
+    },
+    {
+      "tag": "#Y9GU8QYYG",
+      "name": "kssto",
+      "th": 16,
+      "pos": 2,
+      "attacks": 0
+    },
+    {
+      "tag": "#GVQL0892Y",
+      "name": "minch",
+      "th": 11,
+      "pos": 17,
+      "attacks": 0
+    },
+    {
+      "tag": "#GC9ULU80G",
+      "name": "TaP",
+      "th": 11,
+      "pos": 13,
+      "attacks": 0
+    },
+    {
+      "tag": "#G0CQCCQR9",
+      "name": "murdoc",
+      "th": 11,
+      "pos": 18,
+      "attacks": 0
+    },
+    {
+      "tag": "#G92R92J98",
+      "name": "VORTEX",
+      "th": 12,
+      "pos": 12,
+      "attacks": 0
+    }
+  ],
+  "them": [
+    {
+      "tag": "#GRGQYPG2C",
+      "name": "Zappie",
+      "th": 12,
+      "pos": 12,
+      "attacks": 0
+    },
+    {
+      "tag": "#GCU2RGGPP",
+      "name": "florian85",
+      "th": 16,
+      "pos": 2,
+      "attacks": 0
+    },
+    {
+      "tag": "#JLG8J2GV",
+      "name": "Collin",
+      "th": 17,
+      "pos": 1,
+      "attacks": 0
+    },
+    {
+      "tag": "#QVR0Y8UQ0",
+      "name": "LABIB",
+      "th": 13,
+      "pos": 6,
+      "attacks": 0
+    },
+    {
+      "tag": "#GCGJUQYP0",
+      "name": "pain777",
+      "th": 11,
+      "pos": 21,
+      "attacks": 0
+    },
+    {
+      "tag": "#G98GVVR0R",
+      "name": "Mehedy",
+      "th": 16,
+      "pos": 3,
+      "attacks": 0
+    },
+    {
+      "tag": "#R2UJGPRJY",
+      "name": "Bisaya",
+      "th": 11,
+      "pos": 20,
+      "attacks": 0
+    },
+    {
+      "tag": "#GLLJ290CQ",
+      "name": "fullay",
+      "th": 11,
+      "pos": 23,
+      "attacks": 0
+    },
+    {
+      "tag": "#R298R0VJC",
+      "name": "AISS LUWIS",
+      "th": 12,
+      "pos": 11,
+      "attacks": 0
+    },
+    {
+      "tag": "#GJJ2VULUV",
+      "name": "mr aka",
+      "th": 13,
+      "pos": 10,
+      "attacks": 0
+    },
+    {
+      "tag": "#R9LVQJYY9",
+      "name": "..",
+      "th": 8,
+      "pos": 25,
+      "attacks": 0
+    },
+    {
+      "tag": "#GPCQP9J9V",
+      "name": "Labib 2.0",
+      "th": 11,
+      "pos": 17,
+      "attacks": 0
+    },
+    {
+      "tag": "#GV2PLC880",
+      "name": "Md.sikder",
+      "th": 12,
+      "pos": 13,
+      "attacks": 0
+    },
+    {
+      "tag": "#R8G2UJGPG",
+      "name": "Nikos",
+      "th": 11,
+      "pos": 18,
+      "attacks": 0
+    },
+    {
+      "tag": "#RPJV0YQLV",
+      "name": "vincent hell",
+      "th": 12,
+      "pos": 15,
+      "attacks": 0
+    },
+    {
+      "tag": "#R9PLGRQ8Q",
+      "name": "MOHON",
+      "th": 14,
+      "pos": 7,
+      "attacks": 0
+    },
+    {
+      "tag": "#GGPJ9822G",
+      "name": "....",
+      "th": 11,
+      "pos": 16,
+      "attacks": 0
+    },
+    {
+      "tag": "#GQVPGJRGP",
+      "name": "CᴀLL〲ᴍᴇ〲ᗪᴀᴅᴅʏ",
+      "th": 16,
+      "pos": 4,
+      "attacks": 0
+    },
+    {
+      "tag": "#RY0LVCLP8",
+      "name": "klkhaing",
+      "th": 12,
+      "pos": 14,
+      "attacks": 0
+    },
+    {
+      "tag": "#GUPR9VR09",
+      "name": "kyaw gyi",
+      "th": 11,
+      "pos": 19,
+      "attacks": 0
+    },
+    {
+      "tag": "#GUJQUP8RC",
+      "name": "Do11u",
+      "th": 11,
+      "pos": 22,
+      "attacks": 0
+    },
+    {
+      "tag": "#L9J9JY99Y",
+      "name": "lanlan_26",
+      "th": 13,
+      "pos": 8,
+      "attacks": 0
+    },
+    {
+      "tag": "#R088PGCU2",
+      "name": "minhaz 10",
+      "th": 16,
+      "pos": 5,
+      "attacks": 0
+    },
+    {
+      "tag": "#GVJ0G022G",
+      "name": "WAN",
+      "th": 11,
+      "pos": 24,
+      "attacks": 0
+    },
+    {
+      "tag": "#GYGRJV2PG",
+      "name": "falcone",
+      "th": 13,
+      "pos": 9,
+      "attacks": 0
+    }
+  ],
+  "at": "2026-12-14T02:15:38.472Z",
+  "source": "currentwar"
 }
