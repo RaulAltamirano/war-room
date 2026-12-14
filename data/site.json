@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T02:15:38Z",
+  "generatedAt": "2026-12-14T17:46:26Z",
   "clan": {
     "name": "clandestinos",
     "level": 7,
@@ -11,9 +11,9 @@
     "streak": 1,
     "league": "Oro III",
     "capLeague": "Plata II",
-    "trophies": 29700,
+    "trophies": 30200,
     "builder": 18212,
-    "capital": 1062,
+    "capital": 1087,
     "members": 30,
     "freq": "Siempre",
     "location": "Internacional",
@@ -64,7 +64,7 @@
       "C",
       16,
       215,
-      1044,
+      1092,
       0,
       2926
     ],
@@ -73,7 +73,7 @@
       "M",
       16,
       218,
-      1261,
+      1316,
       1229,
       2456
     ],
@@ -110,7 +110,7 @@
       13,
       108,
       204,
-      676,
+      708,
       1568
     ],
     [
@@ -126,17 +126,17 @@
       "al 100%",
       "E",
       14,
-      144,
+      145,
       37,
-      0,
+      48,
       2138
     ],
     [
       "Lightwood",
       "M",
       14,
-      164,
-      634,
+      165,
+      636,
       172,
       1860
     ],
@@ -162,10 +162,19 @@
       "Casdo",
       "M",
       12,
-      81,
+      82,
       0,
       0,
       1801
+    ],
+    [
+      "Brandon2.0 07",
+      "E",
+      12,
+      129,
+      280,
+      146,
+      1439
     ],
     [
       "KOLET",
@@ -184,15 +193,6 @@
       29,
       267,
       2336
-    ],
-    [
-      "Brandon2.0 07",
-      "E",
-      12,
-      128,
-      280,
-      146,
-      1439
     ],
     [
       "trueno⚡️",
@@ -297,9 +297,9 @@
       "Lăn̈cəløt",
       "M",
       8,
-      43,
+      44,
       201,
-      937,
+      962,
       94
     ],
     [
@@ -17298,7 +17298,7 @@
     }
   ],
   "activeWar": {
-    "state": "preparation",
+    "state": "inWar",
     "teamSize": 25,
     "attacksPerMember": 2,
     "rival": "Ｔｈｅ ᴀᴠᴇɴɢᴇʀꜱ",
@@ -17358,7 +17358,7 @@
         "name": "Lăn̈cəløt",
         "th": 8,
         "pos": 25,
-        "attacks": 0
+        "attacks": 1
       },
       {
         "tag": "#G09LQLJV0",
@@ -17421,7 +17421,7 @@
         "name": "Brandon2.0 07",
         "th": 12,
         "pos": 8,
-        "attacks": 0
+        "attacks": 2
       },
       {
         "tag": "#R9GR9QC9C",
@@ -17570,7 +17570,7 @@
         "name": "Md.sikder",
         "th": 12,
         "pos": 13,
-        "attacks": 0
+        "attacks": 1
       },
       {
         "tag": "#R8G2UJGPG",
@@ -17591,7 +17591,7 @@
         "name": "MOHON",
         "th": 14,
         "pos": 7,
-        "attacks": 0
+        "attacks": 2
       },
       {
         "tag": "#GGPJ9822G",
@@ -17619,7 +17619,7 @@
         "name": "kyaw gyi",
         "th": 11,
         "pos": 19,
-        "attacks": 0
+        "attacks": 1
       },
       {
         "tag": "#GUJQUP8RC",
@@ -17657,7 +17657,7 @@
         "attacks": 0
       }
     ],
-    "at": "2026-12-14T02:15:38.472Z",
+    "at": "2026-12-14T17:46:25.962Z",
     "source": "currentwar"
   }
 }

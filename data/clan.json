@@ -15,9 +15,9 @@
     "medium": "https://api-assets.clashofclans.com/badges/200/V2JKxsBWdUA71gs-4-xI_9DfqS0y3ju0EdfkBuNjbiw.png"
   },
   "clanLevel": 7,
-  "clanPoints": 29700,
+  "clanPoints": 30200,
   "clanBuilderBasePoints": 18212,
-  "clanCapitalPoints": 1062,
+  "clanCapitalPoints": 1087,
   "capitalLeague": {
     "id": 85000005,
     "name": "Silver League II"
@@ -46,14 +46,14 @@
         "name": "Unranked"
       },
       "leagueTier": {
-        "id": 105000023,
-        "name": "P.E.K.K.A League 23"
+        "id": 105000024,
+        "name": "P.E.K.K.A League 24"
       },
-      "trophies": 624,
+      "trophies": 0,
       "builderBaseTrophies": 2926,
       "clanRank": 1,
       "previousClanRank": 1,
-      "donations": 1044,
+      "donations": 1092,
       "donationsReceived": 0,
       "playerHouse": {
         "elements": [
@@ -98,7 +98,7 @@
       "builderBaseTrophies": 2456,
       "clanRank": 2,
       "previousClanRank": 2,
-      "donations": 1261,
+      "donations": 1316,
       "donationsReceived": 1229,
       "playerHouse": {
         "elements": [
@@ -139,7 +139,7 @@
         "id": 105000020,
         "name": "Golem League 20"
       },
-      "trophies": 16,
+      "trophies": 0,
       "builderBaseTrophies": 3204,
       "clanRank": 3,
       "previousClanRank": 3,
@@ -274,12 +274,12 @@
         "id": 105000016,
         "name": "Witch League 16"
       },
-      "trophies": 351,
+      "trophies": 0,
       "builderBaseTrophies": 1568,
       "clanRank": 6,
       "previousClanRank": 6,
       "donations": 204,
-      "donationsReceived": 676,
+      "donationsReceived": 708,
       "builderBaseLeague": {
         "id": 44000015,
         "name": "Copper League V"
@@ -335,7 +335,7 @@
       "name": "al 100%",
       "role": "admin",
       "townHallLevel": 14,
-      "expLevel": 144,
+      "expLevel": 145,
       "league": {
         "id": 29000000,
         "name": "Unranked"
@@ -349,7 +349,7 @@
       "clanRank": 8,
       "previousClanRank": 8,
       "donations": 37,
-      "donationsReceived": 0,
+      "donationsReceived": 48,
       "playerHouse": {
         "elements": [
           {
@@ -380,7 +380,7 @@
       "name": "Lightwood",
       "role": "member",
       "townHallLevel": 14,
-      "expLevel": 164,
+      "expLevel": 165,
       "league": {
         "id": 29000000,
         "name": "Unranked"
@@ -393,7 +393,7 @@
       "builderBaseTrophies": 1860,
       "clanRank": 9,
       "previousClanRank": 9,
-      "donations": 634,
+      "donations": 636,
       "donationsReceived": 172,
       "playerHouse": {
         "elements": [
@@ -495,16 +495,16 @@
       "name": "Casdo",
       "role": "member",
       "townHallLevel": 12,
-      "expLevel": 81,
+      "expLevel": 82,
       "league": {
         "id": 29000000,
         "name": "Unranked"
       },
       "leagueTier": {
-        "id": 105000010,
-        "name": "Wizard League 10"
+        "id": 105000011,
+        "name": "Wizard League 11"
       },
-      "trophies": 384,
+      "trophies": 0,
       "builderBaseTrophies": 1801,
       "clanRank": 12,
       "previousClanRank": 12,
@@ -536,6 +536,31 @@
       }
     },
     {
+      "tag": "#YJ8VRVPY",
+      "name": "Brandon2.0 07",
+      "role": "admin",
+      "townHallLevel": 12,
+      "expLevel": 129,
+      "league": {
+        "id": 29000000,
+        "name": "Unranked"
+      },
+      "leagueTier": {
+        "id": 105000010,
+        "name": "Wizard League 10"
+      },
+      "trophies": 11,
+      "builderBaseTrophies": 1439,
+      "clanRank": 13,
+      "previousClanRank": 15,
+      "donations": 280,
+      "donationsReceived": 146,
+      "builderBaseLeague": {
+        "id": 44000014,
+        "name": "Stone League I"
+      }
+    },
+    {
       "tag": "#GPYCLGLGG",
       "name": "KOLET",
       "role": "member",
@@ -551,7 +576,7 @@
       },
       "trophies": 0,
       "builderBaseTrophies": 1146,
-      "clanRank": 13,
+      "clanRank": 14,
       "previousClanRank": 13,
       "donations": 0,
       "donationsReceived": 0,
@@ -596,7 +621,7 @@
       },
       "trophies": 0,
       "builderBaseTrophies": 2336,
-      "clanRank": 14,
+      "clanRank": 15,
       "previousClanRank": 14,
       "donations": 29,
       "donationsReceived": 267,
@@ -626,31 +651,6 @@
       }
     },
     {
-      "tag": "#YJ8VRVPY",
-      "name": "Brandon2.0 07",
-      "role": "admin",
-      "townHallLevel": 12,
-      "expLevel": 128,
-      "league": {
-        "id": 29000000,
-        "name": "Unranked"
-      },
-      "leagueTier": {
-        "id": 105000009,
-        "name": "Archer League 9"
-      },
-      "trophies": 474,
-      "builderBaseTrophies": 1439,
-      "clanRank": 15,
-      "previousClanRank": 15,
-      "donations": 280,
-      "donationsReceived": 146,
-      "builderBaseLeague": {
-        "id": 44000014,
-        "name": "Stone League I"
-      }
-    },
-    {
       "tag": "#GYR2UVLVP",
       "name": "trueno⚡️",
       "role": "member",
@@ -661,10 +661,10 @@
         "name": "Unranked"
       },
       "leagueTier": {
-        "id": 105000008,
-        "name": "Archer League 8"
+        "id": 105000009,
+        "name": "Archer League 9"
       },
-      "trophies": 270,
+      "trophies": 0,
       "builderBaseTrophies": 1802,
       "clanRank": 16,
       "previousClanRank": 16,
@@ -931,10 +931,10 @@
         "name": "Unranked"
       },
       "leagueTier": {
-        "id": 105000006,
-        "name": "Barbarian League 6"
+        "id": 105000007,
+        "name": "Archer League 7"
       },
-      "trophies": 320,
+      "trophies": 0,
       "builderBaseTrophies": 2404,
       "clanRank": 22,
       "previousClanRank": 22,
@@ -1090,7 +1090,7 @@
       "name": "Lăn̈cəløt",
       "role": "member",
       "townHallLevel": 8,
-      "expLevel": 43,
+      "expLevel": 44,
       "league": {
         "id": 29000000,
         "name": "Unranked"
@@ -1104,7 +1104,7 @@
       "clanRank": 27,
       "previousClanRank": 27,
       "donations": 201,
-      "donationsReceived": 937,
+      "donationsReceived": 962,
       "playerHouse": {
         "elements": [
           {

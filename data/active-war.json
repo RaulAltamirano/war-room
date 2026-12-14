@@ -1,5 +1,5 @@
 {
-  "state": "preparation",
+  "state": "inWar",
   "teamSize": 25,
   "attacksPerMember": 2,
   "rival": "Ｔｈｅ ᴀᴠᴇɴɢᴇʀꜱ",
@@ -59,7 +59,7 @@
       "name": "Lăn̈cəløt",
       "th": 8,
       "pos": 25,
-      "attacks": 0
+      "attacks": 1
     },
     {
       "tag": "#G09LQLJV0",
@@ -122,7 +122,7 @@
       "name": "Brandon2.0 07",
       "th": 12,
       "pos": 8,
-      "attacks": 0
+      "attacks": 2
     },
     {
       "tag": "#R9GR9QC9C",
@@ -271,7 +271,7 @@
       "name": "Md.sikder",
       "th": 12,
       "pos": 13,
-      "attacks": 0
+      "attacks": 1
     },
     {
       "tag": "#R8G2UJGPG",
@@ -292,7 +292,7 @@
       "name": "MOHON",
       "th": 14,
       "pos": 7,
-      "attacks": 0
+      "attacks": 2
     },
     {
       "tag": "#GGPJ9822G",
@@ -320,7 +320,7 @@
       "name": "kyaw gyi",
       "th": 11,
       "pos": 19,
-      "attacks": 0
+      "attacks": 1
     },
     {
       "tag": "#GUJQUP8RC",
@@ -358,6 +358,6 @@
       "attacks": 0
     }
   ],
-  "at": "2026-12-14T02:15:38.472Z",
+  "at": "2026-12-14T17:46:25.962Z",
   "source": "currentwar"
 }
