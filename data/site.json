@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T06:51:15Z",
+  "generatedAt": "2026-12-16T17:40:41Z",
   "clan": {
     "name": "clandestinos",
     "level": 7,
@@ -64,7 +64,7 @@
       "C",
       16,
       215,
-      1319,
+      1490,
       0,
       2926
     ],
@@ -110,7 +110,7 @@
       13,
       109,
       279,
-      1052,
+      1174,
       1688
     ],
     [
@@ -172,8 +172,8 @@
       "E",
       12,
       129,
-      301,
-      146,
+      322,
+      216,
       1439
     ],
     [
@@ -17298,7 +17298,7 @@
     }
   ],
   "activeWar": {
-    "state": "preparation",
+    "state": "inWar",
     "teamSize": 25,
     "attacksPerMember": 2,
     "rival": "Laskar Gowa",
@@ -17470,7 +17470,7 @@
         "name": "murdoc",
         "th": 11,
         "pos": 20,
-        "attacks": 0
+        "attacks": 2
       },
       {
         "tag": "#G92R92J98",
@@ -17657,7 +17657,7 @@
         "attacks": 0
       }
     ],
-    "at": "2026-12-16T06:51:15.169Z",
+    "at": "2026-12-16T17:40:41.206Z",
     "source": "currentwar"
   }
 }

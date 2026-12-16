@@ -1,5 +1,5 @@
 {
-  "state": "preparation",
+  "state": "inWar",
   "teamSize": 25,
   "attacksPerMember": 2,
   "rival": "Laskar Gowa",
@@ -171,7 +171,7 @@
       "name": "murdoc",
       "th": 11,
       "pos": 20,
-      "attacks": 0
+      "attacks": 2
     },
     {
       "tag": "#G92R92J98",
@@ -358,6 +358,6 @@
       "attacks": 0
     }
   ],
-  "at": "2026-12-16T06:51:15.169Z",
+  "at": "2026-12-16T17:40:41.206Z",
   "source": "currentwar"
 }
