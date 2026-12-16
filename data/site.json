@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T17:40:41Z",
+  "generatedAt": "2026-12-16T23:38:33Z",
   "clan": {
     "name": "clandestinos",
     "level": 7,
@@ -63,8 +63,8 @@
       "..::MURDOC::..",
       "C",
       16,
-      215,
-      1490,
+      216,
+      1535,
       0,
       2926
     ],
@@ -82,8 +82,8 @@
       "C",
       16,
       188,
-      621,
-      113,
+      777,
+      308,
       3204
     ],
     [
@@ -100,8 +100,8 @@
       "E",
       15,
       139,
-      197,
-      406,
+      392,
+      562,
       2556
     ],
     [
@@ -110,7 +110,7 @@
       13,
       109,
       279,
-      1174,
+      1219,
       1688
     ],
     [
@@ -297,7 +297,7 @@
       "Lăn̈cəløt",
       "M",
       8,
-      44,
+      45,
       201,
       962,
       94
@@ -17316,7 +17316,7 @@
         "name": "xlMURDOClx",
         "th": 14,
         "pos": 6,
-        "attacks": 0
+        "attacks": 2
       },
       {
         "tag": "#GYR2UVLVP",
@@ -17351,7 +17351,7 @@
         "name": "Pete Zahut",
         "th": 15,
         "pos": 4,
-        "attacks": 0
+        "attacks": 2
       },
       {
         "tag": "#GPYCLGLGG",
@@ -17372,7 +17372,7 @@
         "name": "Lăn̈cəløt",
         "th": 8,
         "pos": 25,
-        "attacks": 0
+        "attacks": 2
       },
       {
         "tag": "#QLJRGP2C9",
@@ -17393,28 +17393,28 @@
         "name": "..::MURDOC::..",
         "th": 16,
         "pos": 1,
-        "attacks": 0
+        "attacks": 2
       },
       {
         "tag": "#Y8RYV2000",
         "name": "Lightwood",
         "th": 14,
         "pos": 5,
-        "attacks": 0
+        "attacks": 2
       },
       {
         "tag": "#R2ULCJ0J8",
         "name": "demiur",
         "th": 12,
         "pos": 11,
-        "attacks": 0
+        "attacks": 2
       },
       {
         "tag": "#QV20QPJGR",
         "name": "Casdo",
         "th": 12,
         "pos": 13,
-        "attacks": 0
+        "attacks": 2
       },
       {
         "tag": "#YJ8VRVPY",
@@ -17435,7 +17435,7 @@
         "name": "Abrasive7X",
         "th": 13,
         "pos": 8,
-        "attacks": 0
+        "attacks": 1
       },
       {
         "tag": "#2PJGU2YGJ",
@@ -17449,7 +17449,7 @@
         "name": "kssto",
         "th": 16,
         "pos": 2,
-        "attacks": 0
+        "attacks": 2
       },
       {
         "tag": "#GVQL0892Y",
@@ -17535,7 +17535,7 @@
         "name": "rey",
         "th": 8,
         "pos": 24,
-        "attacks": 0
+        "attacks": 2
       },
       {
         "tag": "#R89GY2JUQ",
@@ -17657,7 +17657,7 @@
         "attacks": 0
       }
     ],
-    "at": "2026-12-16T17:40:41.206Z",
+    "at": "2026-12-16T23:38:33.403Z",
     "source": "currentwar"
   }
 }

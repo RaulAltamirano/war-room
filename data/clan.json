@@ -40,7 +40,7 @@
       "name": "..::MURDOC::..",
       "role": "coLeader",
       "townHallLevel": 16,
-      "expLevel": 215,
+      "expLevel": 216,
       "league": {
         "id": 29000000,
         "name": "Unranked"
@@ -49,11 +49,11 @@
         "id": 105000024,
         "name": "P.E.K.K.A League 24"
       },
-      "trophies": 31,
+      "trophies": 500,
       "builderBaseTrophies": 2926,
       "clanRank": 1,
       "previousClanRank": 1,
-      "donations": 1490,
+      "donations": 1535,
       "donationsReceived": 0,
       "playerHouse": {
         "elements": [
@@ -143,8 +143,8 @@
       "builderBaseTrophies": 3204,
       "clanRank": 3,
       "previousClanRank": 3,
-      "donations": 621,
-      "donationsReceived": 113,
+      "donations": 777,
+      "donationsReceived": 308,
       "playerHouse": {
         "elements": [
           {
@@ -233,8 +233,8 @@
       "builderBaseTrophies": 2556,
       "clanRank": 5,
       "previousClanRank": 5,
-      "donations": 197,
-      "donationsReceived": 406,
+      "donations": 392,
+      "donationsReceived": 562,
       "playerHouse": {
         "elements": [
           {
@@ -274,12 +274,12 @@
         "id": 105000016,
         "name": "Witch League 16"
       },
-      "trophies": 337,
+      "trophies": 354,
       "builderBaseTrophies": 1688,
       "clanRank": 6,
       "previousClanRank": 6,
       "donations": 279,
-      "donationsReceived": 1174,
+      "donationsReceived": 1219,
       "builderBaseLeague": {
         "id": 44000016,
         "name": "Copper League IV"
@@ -1090,7 +1090,7 @@
       "name": "Lăn̈cəløt",
       "role": "member",
       "townHallLevel": 8,
-      "expLevel": 44,
+      "expLevel": 45,
       "league": {
         "id": 29000000,
         "name": "Unranked"

@@ -17,7 +17,7 @@
       "name": "xlMURDOClx",
       "th": 14,
       "pos": 6,
-      "attacks": 0
+      "attacks": 2
     },
     {
       "tag": "#GYR2UVLVP",
@@ -52,7 +52,7 @@
       "name": "Pete Zahut",
       "th": 15,
       "pos": 4,
-      "attacks": 0
+      "attacks": 2
     },
     {
       "tag": "#GPYCLGLGG",
@@ -73,7 +73,7 @@
       "name": "Lăn̈cəløt",
       "th": 8,
       "pos": 25,
-      "attacks": 0
+      "attacks": 2
     },
     {
       "tag": "#QLJRGP2C9",
@@ -94,28 +94,28 @@
       "name": "..::MURDOC::..",
       "th": 16,
       "pos": 1,
-      "attacks": 0
+      "attacks": 2
     },
     {
       "tag": "#Y8RYV2000",
       "name": "Lightwood",
       "th": 14,
       "pos": 5,
-      "attacks": 0
+      "attacks": 2
     },
     {
       "tag": "#R2ULCJ0J8",
       "name": "demiur",
       "th": 12,
       "pos": 11,
-      "attacks": 0
+      "attacks": 2
     },
     {
       "tag": "#QV20QPJGR",
       "name": "Casdo",
       "th": 12,
       "pos": 13,
-      "attacks": 0
+      "attacks": 2
     },
     {
       "tag": "#YJ8VRVPY",
@@ -136,7 +136,7 @@
       "name": "Abrasive7X",
       "th": 13,
       "pos": 8,
-      "attacks": 0
+      "attacks": 1
     },
     {
       "tag": "#2PJGU2YGJ",
@@ -150,7 +150,7 @@
       "name": "kssto",
       "th": 16,
       "pos": 2,
-      "attacks": 0
+      "attacks": 2
     },
     {
       "tag": "#GVQL0892Y",
@@ -236,7 +236,7 @@
       "name": "rey",
       "th": 8,
       "pos": 24,
-      "attacks": 0
+      "attacks": 2
     },
     {
       "tag": "#R89GY2JUQ",
@@ -358,6 +358,6 @@
       "attacks": 0
     }
   ],
-  "at": "2026-12-16T17:40:41.206Z",
+  "at": "2026-12-16T23:38:33.403Z",
   "source": "currentwar"
 }
