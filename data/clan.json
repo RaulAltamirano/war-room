@@ -26,7 +26,7 @@
   "warFrequency": "always",
   "warWinStreak": 2,
   "warWins": 23,
-  "warTies": 0,
+  "warTies": 1,
   "warLosses": 27,
   "isWarLogPublic": true,
   "warLeague": {
@@ -49,7 +49,7 @@
         "id": 105000024,
         "name": "P.E.K.K.A League 24"
       },
-      "trophies": 518,
+      "trophies": 533,
       "builderBaseTrophies": 2926,
       "clanRank": 1,
       "previousClanRank": 1,
