@@ -222,7 +222,7 @@
       "name": "@LG",
       "th": 15,
       "pos": 4,
-      "attacks": 0
+      "attacks": 2
     },
     {
       "tag": "#R8Q9UGRL9",
@@ -257,7 +257,7 @@
       "name": "LG✓03",
       "th": 11,
       "pos": 20,
-      "attacks": 0
+      "attacks": 2
     },
     {
       "tag": "#9V82VYCGQ",
@@ -271,28 +271,28 @@
       "name": "Nandar",
       "th": 14,
       "pos": 8,
-      "attacks": 0
+      "attacks": 2
     },
     {
       "tag": "#2LJPU0UPR",
       "name": "hakim",
       "th": 16,
       "pos": 3,
-      "attacks": 0
+      "attacks": 2
     },
     {
       "tag": "#8GPQP2CUL",
       "name": "aidil",
       "th": 14,
       "pos": 9,
-      "attacks": 0
+      "attacks": 2
     },
     {
       "tag": "#YJCYJ2GC0",
       "name": "☆blue☆",
       "th": 17,
       "pos": 1,
-      "attacks": 0
+      "attacks": 2
     },
     {
       "tag": "#9JP99JV0",
@@ -320,7 +320,7 @@
       "name": "LG√02",
       "th": 11,
       "pos": 21,
-      "attacks": 0
+      "attacks": 2
     },
     {
       "tag": "#R9VGYLQRC",
@@ -334,7 +334,7 @@
       "name": "azka",
       "th": 14,
       "pos": 7,
-      "attacks": 0
+      "attacks": 1
     },
     {
       "tag": "#RP0CVUVPU",
@@ -348,16 +348,16 @@
       "name": "BLU hunter.x",
       "th": 17,
       "pos": 2,
-      "attacks": 0
+      "attacks": 2
     },
     {
       "tag": "#QRVR9GPV0",
       "name": "^SA/AS^",
       "th": 11,
       "pos": 18,
-      "attacks": 0
+      "attacks": 2
     }
   ],
-  "at": "2026-12-17T03:54:41.796Z",
+  "at": "2026-12-17T10:41:36.011Z",
   "source": "currentwar"
 }
