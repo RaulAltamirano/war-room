@@ -139,12 +139,12 @@
         "id": 105000020,
         "name": "Golem League 20"
       },
-      "trophies": 0,
+      "trophies": 12,
       "builderBaseTrophies": 3204,
       "clanRank": 3,
       "previousClanRank": 3,
       "donations": 777,
-      "donationsReceived": 308,
+      "donationsReceived": 391,
       "playerHouse": {
         "elements": [
           {
@@ -278,7 +278,7 @@
       "builderBaseTrophies": 1688,
       "clanRank": 6,
       "previousClanRank": 6,
-      "donations": 279,
+      "donations": 362,
       "donationsReceived": 1266,
       "builderBaseLeague": {
         "id": 44000016,
@@ -303,7 +303,7 @@
       "builderBaseTrophies": 2343,
       "clanRank": 7,
       "previousClanRank": 7,
-      "donations": 326,
+      "donations": 366,
       "donationsReceived": 0,
       "playerHouse": {
         "elements": [
@@ -554,7 +554,7 @@
       "clanRank": 13,
       "previousClanRank": 13,
       "donations": 343,
-      "donationsReceived": 216,
+      "donationsReceived": 256,
       "builderBaseLeague": {
         "id": 44000014,
         "name": "Stone League I"
@@ -1065,7 +1065,7 @@
       "name": "murdoc",
       "role": "member",
       "townHallLevel": 11,
-      "expLevel": 71,
+      "expLevel": 72,
       "league": {
         "id": 29000000,
         "name": "Unranked"
@@ -1099,7 +1099,7 @@
         "id": 105000002,
         "name": "Skeleton League 2"
       },
-      "trophies": 80,
+      "trophies": 120,
       "builderBaseTrophies": 94,
       "clanRank": 27,
       "previousClanRank": 27,
