@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T23:38:33Z",
+  "generatedAt": "2026-12-17T03:54:41Z",
   "clan": {
     "name": "clandestinos",
     "level": 7,
@@ -64,7 +64,7 @@
       "C",
       16,
       216,
-      1535,
+      1561,
       0,
       2926
     ],
@@ -110,7 +110,7 @@
       13,
       109,
       279,
-      1219,
+      1266,
       1688
     ],
     [
@@ -172,7 +172,7 @@
       "E",
       12,
       129,
-      322,
+      343,
       216,
       1439
     ],
@@ -17337,7 +17337,7 @@
         "name": "Meliodas",
         "th": 16,
         "pos": 3,
-        "attacks": 0
+        "attacks": 2
       },
       {
         "tag": "#R820CCYQ0",
@@ -17379,7 +17379,7 @@
         "name": "ZackyB",
         "th": 11,
         "pos": 23,
-        "attacks": 0
+        "attacks": 1
       },
       {
         "tag": "#LY9J99L9G",
@@ -17421,7 +17421,7 @@
         "name": "Brandon2.0 07",
         "th": 12,
         "pos": 10,
-        "attacks": 0
+        "attacks": 2
       },
       {
         "tag": "#GGUV8U2LQ",
@@ -17435,7 +17435,7 @@
         "name": "Abrasive7X",
         "th": 13,
         "pos": 8,
-        "attacks": 1
+        "attacks": 2
       },
       {
         "tag": "#2PJGU2YGJ",
@@ -17493,7 +17493,7 @@
         "name": "RULL RBT MALINO",
         "th": 12,
         "pos": 10,
-        "attacks": 0
+        "attacks": 2
       },
       {
         "tag": "#GUP0PL2V0",
@@ -17507,7 +17507,7 @@
         "name": "leny",
         "th": 11,
         "pos": 16,
-        "attacks": 0
+        "attacks": 2
       },
       {
         "tag": "#28P0U0YGV",
@@ -17626,7 +17626,7 @@
         "name": "rizky",
         "th": 12,
         "pos": 12,
-        "attacks": 0
+        "attacks": 2
       },
       {
         "tag": "#2C0GGJR9R",
@@ -17640,7 +17640,7 @@
         "name": "troy",
         "th": 11,
         "pos": 14,
-        "attacks": 0
+        "attacks": 1
       },
       {
         "tag": "#2L28VVJRG",
@@ -17657,7 +17657,7 @@
         "attacks": 0
       }
     ],
-    "at": "2026-12-16T23:38:33.403Z",
+    "at": "2026-12-17T03:54:41.796Z",
     "source": "currentwar"
   }
 }

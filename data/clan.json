@@ -53,7 +53,7 @@
       "builderBaseTrophies": 2926,
       "clanRank": 1,
       "previousClanRank": 1,
-      "donations": 1535,
+      "donations": 1561,
       "donationsReceived": 0,
       "playerHouse": {
         "elements": [
@@ -94,7 +94,7 @@
         "id": 105000021,
         "name": "Golem League 21"
       },
-      "trophies": 142,
+      "trophies": 171,
       "builderBaseTrophies": 2456,
       "clanRank": 2,
       "previousClanRank": 2,
@@ -274,12 +274,12 @@
         "id": 105000016,
         "name": "Witch League 16"
       },
-      "trophies": 354,
+      "trophies": 394,
       "builderBaseTrophies": 1688,
       "clanRank": 6,
       "previousClanRank": 6,
       "donations": 279,
-      "donationsReceived": 1219,
+      "donationsReceived": 1266,
       "builderBaseLeague": {
         "id": 44000016,
         "name": "Copper League IV"
@@ -553,7 +553,7 @@
       "builderBaseTrophies": 1439,
       "clanRank": 13,
       "previousClanRank": 13,
-      "donations": 322,
+      "donations": 343,
       "donationsReceived": 216,
       "builderBaseLeague": {
         "id": 44000014,
