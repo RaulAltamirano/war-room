@@ -16,7 +16,7 @@
   },
   "clanLevel": 7,
   "clanPoints": 30200,
-  "clanBuilderBasePoints": 18245,
+  "clanBuilderBasePoints": 18166,
   "clanCapitalPoints": 1087,
   "capitalLeague": {
     "id": 85000005,
@@ -49,7 +49,7 @@
         "id": 105000024,
         "name": "P.E.K.K.A League 24"
       },
-      "trophies": 533,
+      "trophies": 549,
       "builderBaseTrophies": 2926,
       "clanRank": 1,
       "previousClanRank": 1,
@@ -175,7 +175,7 @@
       "name": "imparable",
       "role": "leader",
       "townHallLevel": 14,
-      "expLevel": 147,
+      "expLevel": 148,
       "league": {
         "id": 29000011,
         "name": "Crystal League II"
@@ -184,7 +184,7 @@
         "id": 105000017,
         "name": "Witch League 17"
       },
-      "trophies": 0,
+      "trophies": 40,
       "builderBaseTrophies": 2422,
       "clanRank": 4,
       "previousClanRank": 4,
@@ -265,7 +265,7 @@
       "name": "Abrasive7X",
       "role": "coLeader",
       "townHallLevel": 13,
-      "expLevel": 109,
+      "expLevel": 110,
       "league": {
         "id": 29000000,
         "name": "Unranked"
@@ -275,14 +275,14 @@
         "name": "Witch League 16"
       },
       "trophies": 394,
-      "builderBaseTrophies": 1688,
+      "builderBaseTrophies": 1119,
       "clanRank": 6,
       "previousClanRank": 6,
       "donations": 362,
       "donationsReceived": 1266,
       "builderBaseLeague": {
-        "id": 44000016,
-        "name": "Copper League IV"
+        "id": 44000011,
+        "name": "Stone League IV"
       }
     },
     {
@@ -515,7 +515,7 @@
       "name": "ⓟⓐⓒⓜⓐⓝ",
       "role": "coLeader",
       "townHallLevel": 13,
-      "expLevel": 148,
+      "expLevel": 149,
       "league": {
         "id": 29000000,
         "name": "Unranked"
@@ -620,7 +620,7 @@
         "name": "Wizard League 10"
       },
       "trophies": 0,
-      "builderBaseTrophies": 2336,
+      "builderBaseTrophies": 2296,
       "clanRank": 15,
       "previousClanRank": 15,
       "donations": 29,
@@ -665,7 +665,7 @@
         "name": "Archer League 9"
       },
       "trophies": 0,
-      "builderBaseTrophies": 1802,
+      "builderBaseTrophies": 1890,
       "clanRank": 16,
       "previousClanRank": 16,
       "donations": 0,
