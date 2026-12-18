@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T17:06:13Z",
+  "generatedAt": "2026-12-18T21:14:55Z",
   "clan": {
     "name": "clandestinos",
     "level": 7,
@@ -64,7 +64,7 @@
       "C",
       16,
       216,
-      1561,
+      1634,
       0,
       2926
     ],
@@ -101,7 +101,7 @@
       15,
       139,
       392,
-      562,
+      718,
       2556
     ],
     [
@@ -118,7 +118,7 @@
       "C",
       14,
       153,
-      366,
+      404,
       0,
       2343
     ],
@@ -244,7 +244,7 @@
       "M",
       12,
       73,
-      0,
+      45,
       0,
       281
     ],
@@ -18050,7 +18050,7 @@
     }
   ],
   "activeWar": {
-    "state": "preparation",
+    "state": "inWar",
     "teamSize": 30,
     "attacksPerMember": 2,
     "rival": "cavite boys",
@@ -18110,7 +18110,7 @@
         "name": "Pete Zahut",
         "th": 15,
         "pos": 5,
-        "attacks": 0
+        "attacks": 2
       },
       {
         "tag": "#GPYCLGLGG",
@@ -18159,14 +18159,14 @@
         "name": "cozo 2000",
         "th": 12,
         "pos": 14,
-        "attacks": 0
+        "attacks": 1
       },
       {
         "tag": "#8VJYRRGQ",
         "name": "..::MURDOC::..",
         "th": 16,
         "pos": 3,
-        "attacks": 0
+        "attacks": 2
       },
       {
         "tag": "#8VCYYPVLU",
@@ -18236,7 +18236,7 @@
         "name": "kssto",
         "th": 16,
         "pos": 1,
-        "attacks": 0
+        "attacks": 1
       },
       {
         "tag": "#GVQL0892Y",
@@ -18255,9 +18255,9 @@
       {
         "tag": "#G0CQCCQR9",
         "name": "murdoc",
-        "th": 11,
+        "th": 12,
         "pos": 23,
-        "attacks": 0
+        "attacks": 2
       },
       {
         "tag": "#G92R92J98",
@@ -18273,14 +18273,14 @@
         "name": "Hannya",
         "th": 10,
         "pos": 27,
-        "attacks": 0
+        "attacks": 2
       },
       {
         "tag": "#GJPVL8UCG",
         "name": "wasalak",
         "th": 10,
         "pos": 28,
-        "attacks": 0
+        "attacks": 2
       },
       {
         "tag": "#LUP890P0U",
@@ -18294,7 +18294,7 @@
         "name": "sumant",
         "th": 12,
         "pos": 19,
-        "attacks": 0
+        "attacks": 2
       },
       {
         "tag": "#GRRJ0LG8L",
@@ -18336,7 +18336,7 @@
         "name": "Zenkiee",
         "th": 12,
         "pos": 17,
-        "attacks": 0
+        "attacks": 1
       },
       {
         "tag": "#9V0QGVGRV",
@@ -18479,7 +18479,7 @@
         "attacks": 0
       }
     ],
-    "at": "2026-12-18T17:06:13.699Z",
+    "at": "2026-12-18T21:14:55.688Z",
     "source": "currentwar"
   }
 }
