@@ -15,7 +15,7 @@
     "medium": "https://api-assets.clashofclans.com/badges/200/V2JKxsBWdUA71gs-4-xI_9DfqS0y3ju0EdfkBuNjbiw.png"
   },
   "clanLevel": 7,
-  "clanPoints": 30200,
+  "clanPoints": 30400,
   "clanBuilderBasePoints": 18166,
   "clanCapitalPoints": 1087,
   "capitalLeague": {
@@ -425,7 +425,7 @@
       "name": "Casdo",
       "role": "member",
       "townHallLevel": 12,
-      "expLevel": 82,
+      "expLevel": 83,
       "league": {
         "id": 29000000,
         "name": "Unranked"
@@ -876,6 +876,31 @@
       }
     },
     {
+      "tag": "#G0CQCCQR9",
+      "name": "murdoc",
+      "role": "member",
+      "townHallLevel": 12,
+      "expLevel": 73,
+      "league": {
+        "id": 29000000,
+        "name": "Unranked"
+      },
+      "leagueTier": {
+        "id": 105000008,
+        "name": "Archer League 8"
+      },
+      "trophies": 0,
+      "builderBaseTrophies": 281,
+      "clanRank": 21,
+      "previousClanRank": 0,
+      "donations": 0,
+      "donationsReceived": 0,
+      "builderBaseLeague": {
+        "id": 44000002,
+        "name": "Wood League III"
+      }
+    },
+    {
       "tag": "#G92R92J98",
       "name": "VORTEX",
       "role": "member",
@@ -891,7 +916,7 @@
       },
       "trophies": 0,
       "builderBaseTrophies": 842,
-      "clanRank": 21,
+      "clanRank": 22,
       "previousClanRank": 21,
       "donations": 0,
       "donationsReceived": 0,
@@ -936,7 +961,7 @@
       },
       "trophies": 0,
       "builderBaseTrophies": 2404,
-      "clanRank": 22,
+      "clanRank": 23,
       "previousClanRank": 22,
       "donations": 0,
       "donationsReceived": 0,
@@ -981,7 +1006,7 @@
       },
       "trophies": 0,
       "builderBaseTrophies": 109,
-      "clanRank": 23,
+      "clanRank": 24,
       "previousClanRank": 23,
       "donations": 2,
       "donationsReceived": 0,
@@ -1006,7 +1031,7 @@
       },
       "trophies": 0,
       "builderBaseTrophies": 1618,
-      "clanRank": 24,
+      "clanRank": 25,
       "previousClanRank": 24,
       "donations": 0,
       "donationsReceived": 0,
@@ -1051,7 +1076,7 @@
       },
       "trophies": 0,
       "builderBaseTrophies": 1791,
-      "clanRank": 25,
+      "clanRank": 26,
       "previousClanRank": 25,
       "donations": 11,
       "donationsReceived": 932,
@@ -1061,36 +1086,11 @@
       }
     },
     {
-      "tag": "#G0CQCCQR9",
-      "name": "murdoc",
-      "role": "member",
-      "townHallLevel": 11,
-      "expLevel": 72,
-      "league": {
-        "id": 29000000,
-        "name": "Unranked"
-      },
-      "leagueTier": {
-        "id": 105000006,
-        "name": "Barbarian League 6"
-      },
-      "trophies": 0,
-      "builderBaseTrophies": 281,
-      "clanRank": 26,
-      "previousClanRank": 26,
-      "donations": 0,
-      "donationsReceived": 0,
-      "builderBaseLeague": {
-        "id": 44000002,
-        "name": "Wood League III"
-      }
-    },
-    {
       "tag": "#R9RPQGVV9",
       "name": "Lăn̈cəløt",
       "role": "member",
       "townHallLevel": 8,
-      "expLevel": 45,
+      "expLevel": 46,
       "league": {
         "id": 29000000,
         "name": "Unranked"
