@@ -16,7 +16,7 @@
   },
   "clanLevel": 7,
   "clanPoints": 30400,
-  "clanBuilderBasePoints": 18180,
+  "clanBuilderBasePoints": 18205,
   "clanCapitalPoints": 1087,
   "capitalLeague": {
     "id": 85000005,
@@ -610,7 +610,7 @@
       "name": "cozo 2000",
       "role": "admin",
       "townHallLevel": 12,
-      "expLevel": 98,
+      "expLevel": 99,
       "league": {
         "id": 29000000,
         "name": "Unranked"
@@ -620,7 +620,7 @@
         "name": "Wizard League 10"
       },
       "trophies": 0,
-      "builderBaseTrophies": 2325,
+      "builderBaseTrophies": 2375,
       "clanRank": 15,
       "previousClanRank": 15,
       "donations": 29,

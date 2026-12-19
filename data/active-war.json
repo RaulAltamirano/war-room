@@ -66,7 +66,7 @@
       "name": "KOLET",
       "th": 11,
       "pos": 19,
-      "attacks": 0
+      "attacks": 1
     },
     {
       "tag": "#R08LUU9CV",
@@ -108,7 +108,7 @@
       "name": "cozo 2000",
       "th": 12,
       "pos": 14,
-      "attacks": 1
+      "attacks": 2
     },
     {
       "tag": "#8VJYRRGQ",
@@ -143,7 +143,7 @@
       "name": "Casdo",
       "th": 12,
       "pos": 16,
-      "attacks": 0
+      "attacks": 2
     },
     {
       "tag": "#YJ8VRVPY",
@@ -299,21 +299,21 @@
       "name": "joemar",
       "th": 13,
       "pos": 11,
-      "attacks": 0
+      "attacks": 2
     },
     {
       "tag": "#Q9200UPVP",
       "name": "ÃÑÎMË",
       "th": 11,
       "pos": 22,
-      "attacks": 1
+      "attacks": 2
     },
     {
       "tag": "#L0GPGC2R9",
       "name": "Small Gab",
       "th": 11,
       "pos": 21,
-      "attacks": 0
+      "attacks": 1
     },
     {
       "tag": "#8GC8PY22Q",
@@ -369,7 +369,7 @@
       "name": "Big Gab",
       "th": 13,
       "pos": 10,
-      "attacks": 0
+      "attacks": 1
     },
     {
       "tag": "#GUGJ02L9Q",
@@ -411,7 +411,7 @@
       "name": "BigG",
       "th": 9,
       "pos": 29,
-      "attacks": 0
+      "attacks": 1
     },
     {
       "tag": "#R28R89JRQ",
@@ -428,6 +428,6 @@
       "attacks": 0
     }
   ],
-  "at": "2026-12-19T11:14:01.070Z",
+  "at": "2026-12-19T15:57:56.840Z",
   "source": "currentwar"
 }
