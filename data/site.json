@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T05:49:52Z",
+  "generatedAt": "2026-12-19T11:14:01Z",
   "clan": {
     "name": "clandestinos",
     "level": 7,
@@ -18068,7 +18068,7 @@
         "name": "imparable",
         "th": 14,
         "pos": 9,
-        "attacks": 0
+        "attacks": 2
       },
       {
         "tag": "#Y0PPGVQL2",
@@ -18096,7 +18096,7 @@
         "name": "Meliodas",
         "th": 16,
         "pos": 2,
-        "attacks": 0
+        "attacks": 2
       },
       {
         "tag": "#R820CCYQ0",
@@ -18131,7 +18131,7 @@
         "name": "al 100%",
         "th": 14,
         "pos": 6,
-        "attacks": 0
+        "attacks": 2
       },
       {
         "tag": "#R9RPQGVV9",
@@ -18287,7 +18287,7 @@
         "name": "ETIVAC. 07",
         "th": 15,
         "pos": 3,
-        "attacks": 1
+        "attacks": 2
       },
       {
         "tag": "#P2PUYYCVP",
@@ -18322,7 +18322,7 @@
         "name": "Angel",
         "th": 11,
         "pos": 24,
-        "attacks": 1
+        "attacks": 2
       },
       {
         "tag": "#GRL209V8L",
@@ -18371,7 +18371,7 @@
         "name": "xxanx",
         "th": 14,
         "pos": 6,
-        "attacks": 1
+        "attacks": 2
       },
       {
         "tag": "#R89UP9VJJ",
@@ -18385,7 +18385,7 @@
         "name": "⚡⚡⚡TAGIZ⚡⚡⚡",
         "th": 15,
         "pos": 2,
-        "attacks": 1
+        "attacks": 2
       },
       {
         "tag": "#R982RJPRG",
@@ -18399,7 +18399,7 @@
         "name": "✓✓✓ZIGAT✓✓✓",
         "th": 13,
         "pos": 8,
-        "attacks": 1
+        "attacks": 2
       },
       {
         "tag": "#LQVPG8V2L",
@@ -18427,7 +18427,7 @@
         "name": "Stain.",
         "th": 13,
         "pos": 13,
-        "attacks": 0
+        "attacks": 2
       },
       {
         "tag": "#R8P82PVCC",
@@ -18441,7 +18441,7 @@
         "name": "TH7",
         "th": 16,
         "pos": 1,
-        "attacks": 0
+        "attacks": 2
       },
       {
         "tag": "#LG9UGGCLU",
@@ -18455,7 +18455,7 @@
         "name": "CAROT",
         "th": 12,
         "pos": 20,
-        "attacks": 1
+        "attacks": 2
       },
       {
         "tag": "#R2Y009GYL",
@@ -18479,7 +18479,7 @@
         "attacks": 0
       }
     ],
-    "at": "2026-12-19T05:49:51.962Z",
+    "at": "2026-12-19T11:14:01.070Z",
     "source": "currentwar"
   }
 }
