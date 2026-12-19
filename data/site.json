@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T00:45:22Z",
+  "generatedAt": "2026-12-19T05:49:52Z",
   "clan": {
     "name": "clandestinos",
     "level": 7,
@@ -12,7 +12,7 @@
     "league": "Oro III",
     "capLeague": "Plata II",
     "trophies": 30400,
-    "builder": 18166,
+    "builder": 18180,
     "capital": 1087,
     "members": 30,
     "freq": "Siempre",
@@ -73,7 +73,7 @@
       "M",
       16,
       218,
-      1316,
+      1321,
       1229,
       2456
     ],
@@ -82,7 +82,7 @@
       "C",
       16,
       188,
-      777,
+      803,
       391,
       3204
     ],
@@ -110,7 +110,7 @@
       13,
       110,
       362,
-      1266,
+      1390,
       1119
     ],
     [
@@ -171,8 +171,8 @@
       "Brandon2.0 07",
       "E",
       12,
-      129,
-      343,
+      130,
+      436,
       256,
       1439
     ],
@@ -192,7 +192,7 @@
       98,
       29,
       267,
-      2296
+      2325
     ],
     [
       "trueno⚡️",
@@ -18082,7 +18082,7 @@
         "name": "trueno⚡️",
         "th": 11,
         "pos": 26,
-        "attacks": 0
+        "attacks": 1
       },
       {
         "tag": "#2VL98GPGU",
@@ -18187,7 +18187,7 @@
         "name": "demiur",
         "th": 12,
         "pos": 15,
-        "attacks": 0
+        "attacks": 2
       },
       {
         "tag": "#QV20QPJGR",
@@ -18222,7 +18222,7 @@
         "name": "Abrasive7X",
         "th": 13,
         "pos": 11,
-        "attacks": 0
+        "attacks": 2
       },
       {
         "tag": "#2PJGU2YGJ",
@@ -18236,7 +18236,7 @@
         "name": "kssto",
         "th": 16,
         "pos": 1,
-        "attacks": 1
+        "attacks": 2
       },
       {
         "tag": "#GVQL0892Y",
@@ -18322,7 +18322,7 @@
         "name": "Angel",
         "th": 11,
         "pos": 24,
-        "attacks": 0
+        "attacks": 1
       },
       {
         "tag": "#GRL209V8L",
@@ -18336,7 +18336,7 @@
         "name": "Zenkiee",
         "th": 12,
         "pos": 17,
-        "attacks": 1
+        "attacks": 2
       },
       {
         "tag": "#9V0QGVGRV",
@@ -18378,7 +18378,7 @@
         "name": "jhaytin01",
         "th": 12,
         "pos": 18,
-        "attacks": 1
+        "attacks": 2
       },
       {
         "tag": "#9LUQQRCVC",
@@ -18392,7 +18392,7 @@
         "name": "AzerO_08",
         "th": 12,
         "pos": 15,
-        "attacks": 1
+        "attacks": 2
       },
       {
         "tag": "#QUCPU0RYV",
@@ -18406,7 +18406,7 @@
         "name": "⚡⚡SAYOTE⚡⚡",
         "th": 14,
         "pos": 5,
-        "attacks": 0
+        "attacks": 1
       },
       {
         "tag": "#R9RGQGPPP",
@@ -18434,7 +18434,7 @@
         "name": "betty",
         "th": 13,
         "pos": 12,
-        "attacks": 0
+        "attacks": 1
       },
       {
         "tag": "#QG9Q2C0G9",
@@ -18479,7 +18479,7 @@
         "attacks": 0
       }
     ],
-    "at": "2026-12-19T00:45:22.826Z",
+    "at": "2026-12-19T05:49:51.962Z",
     "source": "currentwar"
   }
 }

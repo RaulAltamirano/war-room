@@ -16,7 +16,7 @@
   },
   "clanLevel": 7,
   "clanPoints": 30400,
-  "clanBuilderBasePoints": 18166,
+  "clanBuilderBasePoints": 18180,
   "clanCapitalPoints": 1087,
   "capitalLeague": {
     "id": 85000005,
@@ -98,7 +98,7 @@
       "builderBaseTrophies": 2456,
       "clanRank": 2,
       "previousClanRank": 2,
-      "donations": 1316,
+      "donations": 1321,
       "donationsReceived": 1229,
       "playerHouse": {
         "elements": [
@@ -143,7 +143,7 @@
       "builderBaseTrophies": 3204,
       "clanRank": 3,
       "previousClanRank": 3,
-      "donations": 777,
+      "donations": 803,
       "donationsReceived": 391,
       "playerHouse": {
         "elements": [
@@ -279,7 +279,7 @@
       "clanRank": 6,
       "previousClanRank": 6,
       "donations": 362,
-      "donationsReceived": 1266,
+      "donationsReceived": 1390,
       "builderBaseLeague": {
         "id": 44000011,
         "name": "Stone League IV"
@@ -540,7 +540,7 @@
       "name": "Brandon2.0 07",
       "role": "admin",
       "townHallLevel": 12,
-      "expLevel": 129,
+      "expLevel": 130,
       "league": {
         "id": 29000000,
         "name": "Unranked"
@@ -553,7 +553,7 @@
       "builderBaseTrophies": 1439,
       "clanRank": 13,
       "previousClanRank": 13,
-      "donations": 343,
+      "donations": 436,
       "donationsReceived": 256,
       "builderBaseLeague": {
         "id": 44000014,
@@ -620,7 +620,7 @@
         "name": "Wizard League 10"
       },
       "trophies": 0,
-      "builderBaseTrophies": 2296,
+      "builderBaseTrophies": 2325,
       "clanRank": 15,
       "previousClanRank": 15,
       "donations": 29,
