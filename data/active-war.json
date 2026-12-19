@@ -24,7 +24,7 @@
       "name": "xlMURDOClx",
       "th": 14,
       "pos": 8,
-      "attacks": 0
+      "attacks": 2
     },
     {
       "tag": "#GYR2UVLVP",
@@ -87,7 +87,7 @@
       "name": "Lăn̈cəløt",
       "th": 8,
       "pos": 30,
-      "attacks": 0
+      "attacks": 2
     },
     {
       "tag": "#G09LQLJV0",
@@ -129,7 +129,7 @@
       "name": "Lightwood",
       "th": 14,
       "pos": 7,
-      "attacks": 0
+      "attacks": 2
     },
     {
       "tag": "#R2ULCJ0J8",
@@ -236,7 +236,7 @@
       "name": "ETIVAC. 07",
       "th": 15,
       "pos": 3,
-      "attacks": 0
+      "attacks": 1
     },
     {
       "tag": "#P2PUYYCVP",
@@ -257,7 +257,7 @@
       "name": "shix",
       "th": 11,
       "pos": 25,
-      "attacks": 0
+      "attacks": 2
     },
     {
       "tag": "#YVUGUUVPQ",
@@ -292,7 +292,7 @@
       "name": "Macmac",
       "th": 14,
       "pos": 7,
-      "attacks": 0
+      "attacks": 2
     },
     {
       "tag": "#L8V2C2C9G",
@@ -306,7 +306,7 @@
       "name": "ÃÑÎMË",
       "th": 11,
       "pos": 22,
-      "attacks": 0
+      "attacks": 1
     },
     {
       "tag": "#L0GPGC2R9",
@@ -320,35 +320,35 @@
       "name": "xxanx",
       "th": 14,
       "pos": 6,
-      "attacks": 0
+      "attacks": 1
     },
     {
       "tag": "#R89UP9VJJ",
       "name": "jhaytin01",
       "th": 12,
       "pos": 18,
-      "attacks": 0
+      "attacks": 1
     },
     {
       "tag": "#9LUQQRCVC",
       "name": "⚡⚡⚡TAGIZ⚡⚡⚡",
       "th": 15,
       "pos": 2,
-      "attacks": 0
+      "attacks": 1
     },
     {
       "tag": "#R982RJPRG",
       "name": "AzerO_08",
       "th": 12,
       "pos": 15,
-      "attacks": 0
+      "attacks": 1
     },
     {
       "tag": "#QUCPU0RYV",
       "name": "✓✓✓ZIGAT✓✓✓",
       "th": 13,
       "pos": 8,
-      "attacks": 0
+      "attacks": 1
     },
     {
       "tag": "#LQVPG8V2L",
@@ -404,7 +404,7 @@
       "name": "CAROT",
       "th": 12,
       "pos": 20,
-      "attacks": 0
+      "attacks": 1
     },
     {
       "tag": "#R2Y009GYL",
@@ -428,6 +428,6 @@
       "attacks": 0
     }
   ],
-  "at": "2026-12-18T21:14:55.688Z",
+  "at": "2026-12-19T00:45:22.826Z",
   "source": "currentwar"
 }
