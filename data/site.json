@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T19:29:55Z",
+  "generatedAt": "2026-12-19T22:27:52Z",
   "clan": {
     "name": "clandestinos",
     "level": 7,
@@ -12,7 +12,7 @@
     "league": "Oro III",
     "capLeague": "Plata II",
     "trophies": 30400,
-    "builder": 18202,
+    "builder": 18207,
     "capital": 1087,
     "members": 30,
     "freq": "Siempre",
@@ -201,7 +201,7 @@
       75,
       0,
       132,
-      1879
+      1899
     ],
     [
       "demiur",
@@ -18409,7 +18409,7 @@
         "attacks": 0
       }
     ],
-    "at": "2026-12-19T19:29:54.947Z",
+    "at": "2026-12-19T22:27:52.353Z",
     "source": "currentwar"
   }
 }
