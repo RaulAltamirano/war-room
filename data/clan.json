@@ -16,7 +16,7 @@
   },
   "clanLevel": 7,
   "clanPoints": 30400,
-  "clanBuilderBasePoints": 18205,
+  "clanBuilderBasePoints": 18202,
   "clanCapitalPoints": 1087,
   "capitalLeague": {
     "id": 85000005,
@@ -24,10 +24,10 @@
   },
   "requiredTrophies": 200,
   "warFrequency": "always",
-  "warWinStreak": 2,
+  "warWinStreak": 0,
   "warWins": 23,
   "warTies": 1,
-  "warLosses": 27,
+  "warLosses": 28,
   "isWarLogPublic": true,
   "warLeague": {
     "id": 48000007,
@@ -665,7 +665,7 @@
         "name": "Archer League 9"
       },
       "trophies": 0,
-      "builderBaseTrophies": 1890,
+      "builderBaseTrophies": 1879,
       "clanRank": 16,
       "previousClanRank": 16,
       "donations": 0,
@@ -700,7 +700,7 @@
       "name": "demiur",
       "role": "member",
       "townHallLevel": 12,
-      "expLevel": 91,
+      "expLevel": 92,
       "league": {
         "id": 29000000,
         "name": "Unranked"
