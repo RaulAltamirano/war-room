@@ -16,7 +16,7 @@
   },
   "clanLevel": 7,
   "clanPoints": 30400,
-  "clanBuilderBasePoints": 18229,
+  "clanBuilderBasePoints": 18252,
   "clanCapitalPoints": 1087,
   "capitalLeague": {
     "id": 85000005,
@@ -98,7 +98,7 @@
       "builderBaseTrophies": 2456,
       "clanRank": 2,
       "previousClanRank": 2,
-      "donations": 1321,
+      "donations": 1347,
       "donationsReceived": 1229,
       "playerHouse": {
         "elements": [
@@ -139,11 +139,11 @@
         "id": 105000020,
         "name": "Golem League 20"
       },
-      "trophies": 271,
+      "trophies": 389,
       "builderBaseTrophies": 3204,
       "clanRank": 3,
       "previousClanRank": 3,
-      "donations": 803,
+      "donations": 843,
       "donationsReceived": 474,
       "playerHouse": {
         "elements": [
@@ -278,7 +278,7 @@
       "builderBaseTrophies": 1119,
       "clanRank": 6,
       "previousClanRank": 6,
-      "donations": 363,
+      "donations": 393,
       "donationsReceived": 1390,
       "builderBaseLeague": {
         "id": 44000011,
@@ -554,7 +554,7 @@
       "clanRank": 13,
       "previousClanRank": 13,
       "donations": 436,
-      "donationsReceived": 257,
+      "donationsReceived": 297,
       "builderBaseLeague": {
         "id": 44000014,
         "name": "Stone League I"
@@ -610,7 +610,7 @@
       "name": "cozo 2000",
       "role": "admin",
       "townHallLevel": 12,
-      "expLevel": 99,
+      "expLevel": 100,
       "league": {
         "id": 29000000,
         "name": "Unranked"
@@ -620,7 +620,7 @@
         "name": "Wizard League 10"
       },
       "trophies": 0,
-      "builderBaseTrophies": 2418,
+      "builderBaseTrophies": 2464,
       "clanRank": 15,
       "previousClanRank": 15,
       "donations": 29,
@@ -995,7 +995,7 @@
       "name": "ZackyB",
       "role": "admin",
       "townHallLevel": 11,
-      "expLevel": 56,
+      "expLevel": 57,
       "league": {
         "id": 29000000,
         "name": "Unranked"
@@ -1009,7 +1009,7 @@
       "clanRank": 24,
       "previousClanRank": 24,
       "donations": 2,
-      "donationsReceived": 0,
+      "donationsReceived": 30,
       "builderBaseLeague": {
         "id": 44000001,
         "name": "Wood League IV"
@@ -1104,7 +1104,7 @@
       "clanRank": 27,
       "previousClanRank": 27,
       "donations": 201,
-      "donationsReceived": 962,
+      "donationsReceived": 988,
       "playerHouse": {
         "elements": [
           {
