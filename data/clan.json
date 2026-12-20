@@ -16,7 +16,7 @@
   },
   "clanLevel": 7,
   "clanPoints": 30400,
-  "clanBuilderBasePoints": 18207,
+  "clanBuilderBasePoints": 18203,
   "clanCapitalPoints": 1087,
   "capitalLeague": {
     "id": 85000005,
@@ -139,12 +139,12 @@
         "id": 105000020,
         "name": "Golem League 20"
       },
-      "trophies": 12,
+      "trophies": 271,
       "builderBaseTrophies": 3204,
       "clanRank": 3,
       "previousClanRank": 3,
       "donations": 803,
-      "donationsReceived": 391,
+      "donationsReceived": 474,
       "playerHouse": {
         "elements": [
           {
@@ -233,7 +233,7 @@
       "builderBaseTrophies": 2556,
       "clanRank": 5,
       "previousClanRank": 5,
-      "donations": 392,
+      "donations": 475,
       "donationsReceived": 718,
       "playerHouse": {
         "elements": [
@@ -620,7 +620,7 @@
         "name": "Wizard League 10"
       },
       "trophies": 0,
-      "builderBaseTrophies": 2375,
+      "builderBaseTrophies": 2367,
       "clanRank": 15,
       "previousClanRank": 15,
       "donations": 29,
