@@ -16,7 +16,7 @@
   },
   "clanLevel": 7,
   "clanPoints": 30400,
-  "clanBuilderBasePoints": 18203,
+  "clanBuilderBasePoints": 18229,
   "clanCapitalPoints": 1087,
   "capitalLeague": {
     "id": 85000005,
@@ -94,7 +94,7 @@
         "id": 105000021,
         "name": "Golem League 21"
       },
-      "trophies": 188,
+      "trophies": 207,
       "builderBaseTrophies": 2456,
       "clanRank": 2,
       "previousClanRank": 2,
@@ -278,7 +278,7 @@
       "builderBaseTrophies": 1119,
       "clanRank": 6,
       "previousClanRank": 6,
-      "donations": 362,
+      "donations": 363,
       "donationsReceived": 1390,
       "builderBaseLeague": {
         "id": 44000011,
@@ -554,7 +554,7 @@
       "clanRank": 13,
       "previousClanRank": 13,
       "donations": 436,
-      "donationsReceived": 256,
+      "donationsReceived": 257,
       "builderBaseLeague": {
         "id": 44000014,
         "name": "Stone League I"
@@ -620,7 +620,7 @@
         "name": "Wizard League 10"
       },
       "trophies": 0,
-      "builderBaseTrophies": 2367,
+      "builderBaseTrophies": 2418,
       "clanRank": 15,
       "previousClanRank": 15,
       "donations": 29,
@@ -646,8 +646,8 @@
         ]
       },
       "builderBaseLeague": {
-        "id": 44000021,
-        "name": "Brass League II"
+        "id": 44000022,
+        "name": "Brass League I"
       }
     },
     {
