@@ -15,7 +15,7 @@
     "medium": "https://api-assets.clashofclans.com/badges/200/V2JKxsBWdUA71gs-4-xI_9DfqS0y3ju0EdfkBuNjbiw.png"
   },
   "clanLevel": 7,
-  "clanPoints": 30400,
+  "clanPoints": 30500,
   "clanBuilderBasePoints": 18252,
   "clanCapitalPoints": 1087,
   "capitalLeague": {
@@ -39,17 +39,17 @@
       "tag": "#8VJYRRGQ",
       "name": "..::MURDOC::..",
       "role": "coLeader",
-      "townHallLevel": 16,
+      "townHallLevel": 17,
       "expLevel": 216,
       "league": {
         "id": 29000000,
         "name": "Unranked"
       },
       "leagueTier": {
-        "id": 105000024,
-        "name": "P.E.K.K.A League 24"
+        "id": 105000025,
+        "name": "Titan League 25"
       },
-      "trophies": 549,
+      "trophies": 0,
       "builderBaseTrophies": 2926,
       "clanRank": 1,
       "previousClanRank": 1,
@@ -94,7 +94,7 @@
         "id": 105000021,
         "name": "Golem League 21"
       },
-      "trophies": 207,
+      "trophies": 0,
       "builderBaseTrophies": 2456,
       "clanRank": 2,
       "previousClanRank": 2,
@@ -143,7 +143,7 @@
       "builderBaseTrophies": 3204,
       "clanRank": 3,
       "previousClanRank": 3,
-      "donations": 843,
+      "donations": 921,
       "donationsReceived": 474,
       "playerHouse": {
         "elements": [
@@ -171,51 +171,6 @@
       }
     },
     {
-      "tag": "#QL2V8CYRU",
-      "name": "imparable",
-      "role": "leader",
-      "townHallLevel": 14,
-      "expLevel": 148,
-      "league": {
-        "id": 29000011,
-        "name": "Crystal League II"
-      },
-      "leagueTier": {
-        "id": 105000017,
-        "name": "Witch League 17"
-      },
-      "trophies": 60,
-      "builderBaseTrophies": 2422,
-      "clanRank": 4,
-      "previousClanRank": 4,
-      "donations": 51,
-      "donationsReceived": 92,
-      "playerHouse": {
-        "elements": [
-          {
-            "type": "ground",
-            "id": 82000002
-          },
-          {
-            "type": "walls",
-            "id": 82000049
-          },
-          {
-            "type": "roof",
-            "id": 82000032
-          },
-          {
-            "type": "decoration",
-            "id": 82000064
-          }
-        ]
-      },
-      "builderBaseLeague": {
-        "id": 44000022,
-        "name": "Brass League I"
-      }
-    },
-    {
       "tag": "#GP2PGPUVJ",
       "name": "Pete Zahut",
       "role": "admin",
@@ -231,10 +186,10 @@
       },
       "trophies": 0,
       "builderBaseTrophies": 2556,
-      "clanRank": 5,
+      "clanRank": 4,
       "previousClanRank": 5,
       "donations": 475,
-      "donationsReceived": 718,
+      "donationsReceived": 796,
       "playerHouse": {
         "elements": [
           {
@@ -276,13 +231,58 @@
       },
       "trophies": 394,
       "builderBaseTrophies": 1119,
-      "clanRank": 6,
+      "clanRank": 5,
       "previousClanRank": 6,
       "donations": 393,
       "donationsReceived": 1390,
       "builderBaseLeague": {
         "id": 44000011,
         "name": "Stone League IV"
+      }
+    },
+    {
+      "tag": "#QL2V8CYRU",
+      "name": "imparable",
+      "role": "leader",
+      "townHallLevel": 14,
+      "expLevel": 148,
+      "league": {
+        "id": 29000011,
+        "name": "Crystal League II"
+      },
+      "leagueTier": {
+        "id": 105000016,
+        "name": "Witch League 16"
+      },
+      "trophies": 0,
+      "builderBaseTrophies": 2422,
+      "clanRank": 6,
+      "previousClanRank": 4,
+      "donations": 51,
+      "donationsReceived": 92,
+      "playerHouse": {
+        "elements": [
+          {
+            "type": "ground",
+            "id": 82000002
+          },
+          {
+            "type": "walls",
+            "id": 82000049
+          },
+          {
+            "type": "roof",
+            "id": 82000032
+          },
+          {
+            "type": "decoration",
+            "id": 82000064
+          }
+        ]
+      },
+      "builderBaseLeague": {
+        "id": 44000022,
+        "name": "Brass League I"
       }
     },
     {
@@ -1096,10 +1096,10 @@
         "name": "Unranked"
       },
       "leagueTier": {
-        "id": 105000002,
-        "name": "Skeleton League 2"
+        "id": 105000003,
+        "name": "Skeleton League 3"
       },
-      "trophies": 120,
+      "trophies": 0,
       "builderBaseTrophies": 94,
       "clanRank": 27,
       "previousClanRank": 27,
