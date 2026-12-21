@@ -122,7 +122,7 @@
       "name": "Casdo",
       "th": 12,
       "pos": 15,
-      "attacks": 0
+      "attacks": 1
     },
     {
       "tag": "#YJ8VRVPY",
@@ -178,7 +178,7 @@
       "name": "murdoc",
       "th": 12,
       "pos": 16,
-      "attacks": 0
+      "attacks": 2
     }
   ],
   "them": [
@@ -222,7 +222,7 @@
       "name": "javad king",
       "th": 17,
       "pos": 1,
-      "attacks": 1
+      "attacks": 2
     },
     {
       "tag": "#R8C8JCYPV",
@@ -257,14 +257,14 @@
       "name": "کیسان",
       "th": 10,
       "pos": 25,
-      "attacks": 0
+      "attacks": 2
     },
     {
       "tag": "#GJ88C8L9C",
       "name": "乂『YOUNES』乂",
       "th": 13,
       "pos": 9,
-      "attacks": 0
+      "attacks": 2
     },
     {
       "tag": "#R8GPJP8CU",
@@ -358,6 +358,6 @@
       "attacks": 0
     }
   ],
-  "at": "2026-12-20T20:55:08.845Z",
+  "at": "2026-12-21T00:01:50.059Z",
   "source": "currentwar"
 }
