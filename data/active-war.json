@@ -115,7 +115,7 @@
       "name": "demiur",
       "th": 12,
       "pos": 14,
-      "attacks": 0
+      "attacks": 2
     },
     {
       "tag": "#QV20QPJGR",
@@ -129,7 +129,7 @@
       "name": "Brandon2.0 07",
       "th": 12,
       "pos": 12,
-      "attacks": 1
+      "attacks": 2
     },
     {
       "tag": "#R9GR9QC9C",
@@ -208,7 +208,7 @@
       "name": "majid",
       "th": 12,
       "pos": 14,
-      "attacks": 0
+      "attacks": 2
     },
     {
       "tag": "#QY90RJR9R",
@@ -292,7 +292,7 @@
       "name": "ZEUS",
       "th": 12,
       "pos": 13,
-      "attacks": 0
+      "attacks": 1
     },
     {
       "tag": "#P892YQJJV",
@@ -348,7 +348,7 @@
       "name": "پوچ",
       "th": 11,
       "pos": 23,
-      "attacks": 0
+      "attacks": 2
     },
     {
       "tag": "#PJC8R02RR",
@@ -358,6 +358,6 @@
       "attacks": 0
     }
   ],
-  "at": "2026-12-21T05:58:51.945Z",
+  "at": "2026-12-21T14:21:52.745Z",
   "source": "currentwar"
 }

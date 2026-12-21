@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-21T05:58:51Z",
+  "generatedAt": "2026-12-21T14:21:52Z",
   "clan": {
     "name": "clandestinos",
-    "level": 7,
+    "level": 8,
     "tag": "#2RGC02RYC",
-    "badge": "https://api-assets.clashofclans.com/badges/200/V2JKxsBWdUA71gs-4-xI_9DfqS0y3ju0EdfkBuNjbiw.png",
+    "badge": "https://api-assets.clashofclans.com/badges/200/o_bZQFqytS2ZOeUH0Z8kNwnFp9MC9a9w_eKoD4sF0xc.png",
     "w": 23,
     "t": 1,
     "l": 28,
     "streak": 0,
     "league": "Oro III",
     "capLeague": "Plata II",
-    "trophies": 30500,
-    "builder": 18252,
-    "capital": 1087,
+    "trophies": 31000,
+    "builder": 18205,
+    "capital": 1171,
     "members": 30,
     "freq": "Siempre",
     "location": "Internacional",
@@ -141,15 +141,6 @@
       1860
     ],
     [
-      "Casdo",
-      "M",
-      12,
-      83,
-      0,
-      0,
-      1801
-    ],
-    [
       "يسوري❤️❤️",
       "M",
       13,
@@ -166,6 +157,15 @@
       754,
       547,
       2390
+    ],
+    [
+      "Casdo",
+      "M",
+      12,
+      83,
+      0,
+      0,
+      1801
     ],
     [
       "Brandon2.0 07",
@@ -192,7 +192,7 @@
       100,
       29,
       267,
-      2464
+      2370
     ],
     [
       "trueno⚡️",
@@ -202,6 +202,15 @@
       0,
       132,
       1899
+    ],
+    [
+      "ZackyB",
+      "E",
+      12,
+      57,
+      2,
+      30,
+      109
     ],
     [
       "demiur",
@@ -265,15 +274,6 @@
       0,
       0,
       2404
-    ],
-    [
-      "ZackyB",
-      "E",
-      11,
-      57,
-      2,
-      30,
-      109
     ],
     [
       "kerrykopito",
@@ -18166,7 +18166,7 @@
         "name": "demiur",
         "th": 12,
         "pos": 14,
-        "attacks": 0
+        "attacks": 2
       },
       {
         "tag": "#QV20QPJGR",
@@ -18180,7 +18180,7 @@
         "name": "Brandon2.0 07",
         "th": 12,
         "pos": 12,
-        "attacks": 1
+        "attacks": 2
       },
       {
         "tag": "#R9GR9QC9C",
@@ -18259,7 +18259,7 @@
         "name": "majid",
         "th": 12,
         "pos": 14,
-        "attacks": 0
+        "attacks": 2
       },
       {
         "tag": "#QY90RJR9R",
@@ -18343,7 +18343,7 @@
         "name": "ZEUS",
         "th": 12,
         "pos": 13,
-        "attacks": 0
+        "attacks": 1
       },
       {
         "tag": "#P892YQJJV",
@@ -18399,7 +18399,7 @@
         "name": "پوچ",
         "th": 11,
         "pos": 23,
-        "attacks": 0
+        "attacks": 2
       },
       {
         "tag": "#PJC8R02RR",
@@ -18409,7 +18409,7 @@
         "attacks": 0
       }
     ],
-    "at": "2026-12-21T05:58:51.945Z",
+    "at": "2026-12-21T14:21:52.745Z",
     "source": "currentwar"
   }
 }
