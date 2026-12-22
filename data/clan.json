@@ -16,7 +16,7 @@
   },
   "clanLevel": 8,
   "clanPoints": 31000,
-  "clanBuilderBasePoints": 18192,
+  "clanBuilderBasePoints": 18169,
   "clanCapitalPoints": 1171,
   "capitalLeague": {
     "id": 85000005,
@@ -98,7 +98,7 @@
       "builderBaseTrophies": 2456,
       "clanRank": 2,
       "previousClanRank": 2,
-      "donations": 1347,
+      "donations": 1388,
       "donationsReceived": 1229,
       "playerHouse": {
         "elements": [
@@ -143,7 +143,7 @@
       "builderBaseTrophies": 3204,
       "clanRank": 3,
       "previousClanRank": 3,
-      "donations": 1127,
+      "donations": 1132,
       "donationsReceived": 527,
       "playerHouse": {
         "elements": [
@@ -171,6 +171,31 @@
       }
     },
     {
+      "tag": "#Q02JR2JYV",
+      "name": "Abrasive7X",
+      "role": "coLeader",
+      "townHallLevel": 13,
+      "expLevel": 111,
+      "league": {
+        "id": 29000000,
+        "name": "Unranked"
+      },
+      "leagueTier": {
+        "id": 105000017,
+        "name": "Witch League 17"
+      },
+      "trophies": 92,
+      "builderBaseTrophies": 1119,
+      "clanRank": 4,
+      "previousClanRank": 5,
+      "donations": 393,
+      "donationsReceived": 1437,
+      "builderBaseLeague": {
+        "id": 44000011,
+        "name": "Stone League IV"
+      }
+    },
+    {
       "tag": "#GP2PGPUVJ",
       "name": "Pete Zahut",
       "role": "admin",
@@ -186,8 +211,8 @@
       },
       "trophies": 0,
       "builderBaseTrophies": 2556,
-      "clanRank": 4,
-      "previousClanRank": 5,
+      "clanRank": 5,
+      "previousClanRank": 4,
       "donations": 505,
       "donationsReceived": 796,
       "playerHouse": {
@@ -216,31 +241,6 @@
       }
     },
     {
-      "tag": "#Q02JR2JYV",
-      "name": "Abrasive7X",
-      "role": "coLeader",
-      "townHallLevel": 13,
-      "expLevel": 111,
-      "league": {
-        "id": 29000000,
-        "name": "Unranked"
-      },
-      "leagueTier": {
-        "id": 105000017,
-        "name": "Witch League 17"
-      },
-      "trophies": 0,
-      "builderBaseTrophies": 1119,
-      "clanRank": 5,
-      "previousClanRank": 6,
-      "donations": 393,
-      "donationsReceived": 1390,
-      "builderBaseLeague": {
-        "id": 44000011,
-        "name": "Stone League IV"
-      }
-    },
-    {
       "tag": "#QL2V8CYRU",
       "name": "imparable",
       "role": "leader",
@@ -257,7 +257,7 @@
       "trophies": 18,
       "builderBaseTrophies": 2422,
       "clanRank": 6,
-      "previousClanRank": 4,
+      "previousClanRank": 6,
       "donations": 51,
       "donationsReceived": 92,
       "playerHouse": {
@@ -380,7 +380,7 @@
       "name": "Lightwood",
       "role": "member",
       "townHallLevel": 14,
-      "expLevel": 165,
+      "expLevel": 166,
       "league": {
         "id": 29000000,
         "name": "Unranked"
@@ -434,10 +434,10 @@
         "id": 105000011,
         "name": "Wizard League 11"
       },
-      "trophies": 128,
+      "trophies": 168,
       "builderBaseTrophies": 1801,
       "clanRank": 10,
-      "previousClanRank": 10,
+      "previousClanRank": 12,
       "donations": 0,
       "donationsReceived": 0,
       "playerHouse": {
@@ -483,8 +483,8 @@
       "builderBaseTrophies": 1439,
       "clanRank": 11,
       "previousClanRank": 13,
-      "donations": 436,
-      "donationsReceived": 339,
+      "donations": 478,
+      "donationsReceived": 380,
       "builderBaseLeague": {
         "id": 44000014,
         "name": "Stone League I"
@@ -507,7 +507,7 @@
       "trophies": 0,
       "builderBaseTrophies": 1593,
       "clanRank": 12,
-      "previousClanRank": 11,
+      "previousClanRank": 10,
       "donations": 0,
       "donationsReceived": 0,
       "playerHouse": {
@@ -552,7 +552,7 @@
       "trophies": 0,
       "builderBaseTrophies": 2390,
       "clanRank": 13,
-      "previousClanRank": 12,
+      "previousClanRank": 11,
       "donations": 848,
       "donationsReceived": 654,
       "builderBaseLeague": {
@@ -620,7 +620,7 @@
         "name": "Wizard League 10"
       },
       "trophies": 0,
-      "builderBaseTrophies": 2350,
+      "builderBaseTrophies": 2304,
       "clanRank": 15,
       "previousClanRank": 15,
       "donations": 29,
@@ -712,7 +712,7 @@
       "trophies": 27,
       "builderBaseTrophies": 1686,
       "clanRank": 17,
-      "previousClanRank": 17,
+      "previousClanRank": 18,
       "donations": 1,
       "donationsReceived": 0,
       "playerHouse": {
@@ -757,7 +757,7 @@
       "trophies": 0,
       "builderBaseTrophies": 109,
       "clanRank": 18,
-      "previousClanRank": 24,
+      "previousClanRank": 17,
       "donations": 2,
       "donationsReceived": 30,
       "builderBaseLeague": {
@@ -782,7 +782,7 @@
       "trophies": 0,
       "builderBaseTrophies": 1166,
       "clanRank": 19,
-      "previousClanRank": 18,
+      "previousClanRank": 19,
       "donations": 0,
       "donationsReceived": 0,
       "playerHouse": {
@@ -827,7 +827,7 @@
       "trophies": 0,
       "builderBaseTrophies": 2394,
       "clanRank": 20,
-      "previousClanRank": 19,
+      "previousClanRank": 20,
       "donations": 0,
       "donationsReceived": 0,
       "playerHouse": {
@@ -872,7 +872,7 @@
       "trophies": 0,
       "builderBaseTrophies": 1687,
       "clanRank": 21,
-      "previousClanRank": 20,
+      "previousClanRank": 21,
       "donations": 0,
       "donationsReceived": 0,
       "playerHouse": {
@@ -917,7 +917,7 @@
       "trophies": 0,
       "builderBaseTrophies": 281,
       "clanRank": 22,
-      "previousClanRank": 21,
+      "previousClanRank": 22,
       "donations": 45,
       "donationsReceived": 0,
       "builderBaseLeague": {
@@ -942,7 +942,7 @@
       "trophies": 0,
       "builderBaseTrophies": 842,
       "clanRank": 23,
-      "previousClanRank": 22,
+      "previousClanRank": 23,
       "donations": 0,
       "donationsReceived": 0,
       "playerHouse": {
@@ -987,7 +987,7 @@
       "trophies": 0,
       "builderBaseTrophies": 2404,
       "clanRank": 24,
-      "previousClanRank": 23,
+      "previousClanRank": 24,
       "donations": 0,
       "donationsReceived": 0,
       "playerHouse": {
@@ -1090,7 +1090,7 @@
       "name": "Lăn̈cəløt",
       "role": "member",
       "townHallLevel": 9,
-      "expLevel": 47,
+      "expLevel": 48,
       "league": {
         "id": 29000000,
         "name": "Unranked"
