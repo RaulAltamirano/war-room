@@ -1,7 +1,7 @@
 {
   "tag": "#2RGC02RYC",
   "name": "clandestinos",
-  "type": "open",
+  "type": "inviteOnly",
   "description": "Bienvenidos todos y todas 💞 es un placer invitarles a nuestro clan donde todos son bienvenidos y poder competir juntos 💞😻",
   "location": {
     "id": 32000006,
@@ -15,8 +15,8 @@
     "medium": "https://api-assets.clashofclans.com/badges/200/o_bZQFqytS2ZOeUH0Z8kNwnFp9MC9a9w_eKoD4sF0xc.png"
   },
   "clanLevel": 8,
-  "clanPoints": 27700,
-  "clanBuilderBasePoints": 17105,
+  "clanPoints": 28000,
+  "clanBuilderBasePoints": 17133,
   "clanCapitalPoints": 1171,
   "capitalLeague": {
     "id": 85000005,
@@ -40,7 +40,7 @@
       "name": "..::MURDOC::..",
       "role": "coLeader",
       "townHallLevel": 17,
-      "expLevel": 216,
+      "expLevel": 217,
       "league": {
         "id": 29000000,
         "name": "Unranked"
@@ -50,10 +50,10 @@
         "name": "Titan League 25"
       },
       "trophies": 50,
-      "builderBaseTrophies": 2926,
+      "builderBaseTrophies": 3073,
       "clanRank": 1,
       "previousClanRank": 1,
-      "donations": 1635,
+      "donations": 1685,
       "donationsReceived": 0,
       "playerHouse": {
         "elements": [
@@ -76,8 +76,8 @@
         ]
       },
       "builderBaseLeague": {
-        "id": 44000024,
-        "name": "Iron League II"
+        "id": 44000025,
+        "name": "Iron League I"
       }
     },
     {
@@ -130,7 +130,7 @@
       "name": "kssto",
       "role": "coLeader",
       "townHallLevel": 16,
-      "expLevel": 188,
+      "expLevel": 189,
       "league": {
         "id": 29000000,
         "name": "Unranked"
@@ -140,10 +140,10 @@
         "name": "Golem League 21"
       },
       "trophies": 0,
-      "builderBaseTrophies": 3278,
+      "builderBaseTrophies": 3188,
       "clanRank": 3,
       "previousClanRank": 3,
-      "donations": 1132,
+      "donations": 1288,
       "donationsReceived": 527,
       "playerHouse": {
         "elements": [
@@ -166,8 +166,8 @@
         ]
       },
       "builderBaseLeague": {
-        "id": 44000026,
-        "name": "Steel League III"
+        "id": 44000025,
+        "name": "Iron League I"
       }
     },
     {
@@ -189,7 +189,7 @@
       "clanRank": 4,
       "previousClanRank": 5,
       "donations": 393,
-      "donationsReceived": 1437,
+      "donationsReceived": 1561,
       "builderBaseLeague": {
         "id": 44000011,
         "name": "Stone League IV"
@@ -200,7 +200,7 @@
       "name": "Pete Zahut",
       "role": "admin",
       "townHallLevel": 15,
-      "expLevel": 139,
+      "expLevel": 140,
       "league": {
         "id": 29000000,
         "name": "Unranked"
@@ -214,7 +214,7 @@
       "clanRank": 5,
       "previousClanRank": 4,
       "donations": 505,
-      "donationsReceived": 796,
+      "donationsReceived": 952,
       "playerHouse": {
         "elements": [
           {
@@ -483,8 +483,8 @@
       "builderBaseTrophies": 1439,
       "clanRank": 11,
       "previousClanRank": 11,
-      "donations": 478,
-      "donationsReceived": 380,
+      "donations": 592,
+      "donationsReceived": 420,
       "builderBaseLeague": {
         "id": 44000014,
         "name": "Stone League I"
@@ -516,6 +516,31 @@
       }
     },
     {
+      "tag": "#G0CQCCQR9",
+      "name": "murdoc",
+      "role": "member",
+      "townHallLevel": 13,
+      "expLevel": 75,
+      "league": {
+        "id": 29000000,
+        "name": "Unranked"
+      },
+      "leagueTier": {
+        "id": 105000011,
+        "name": "Wizard League 11"
+      },
+      "trophies": 0,
+      "builderBaseTrophies": 281,
+      "clanRank": 13,
+      "previousClanRank": 22,
+      "donations": 45,
+      "donationsReceived": 0,
+      "builderBaseLeague": {
+        "id": 44000002,
+        "name": "Wood League III"
+      }
+    },
+    {
       "tag": "#GPYCLGLGG",
       "name": "KOLET",
       "role": "member",
@@ -531,7 +556,7 @@
       },
       "trophies": 0,
       "builderBaseTrophies": 1146,
-      "clanRank": 13,
+      "clanRank": 14,
       "previousClanRank": 14,
       "donations": 0,
       "donationsReceived": 0,
@@ -576,7 +601,7 @@
       },
       "trophies": 0,
       "builderBaseTrophies": 2304,
-      "clanRank": 14,
+      "clanRank": 15,
       "previousClanRank": 15,
       "donations": 29,
       "donationsReceived": 267,
@@ -621,7 +646,7 @@
       },
       "trophies": 0,
       "builderBaseTrophies": 1887,
-      "clanRank": 15,
+      "clanRank": 16,
       "previousClanRank": 16,
       "donations": 0,
       "donationsReceived": 132,
@@ -664,9 +689,9 @@
         "id": 105000008,
         "name": "Archer League 8"
       },
-      "trophies": 54,
+      "trophies": 94,
       "builderBaseTrophies": 1686,
-      "clanRank": 16,
+      "clanRank": 17,
       "previousClanRank": 17,
       "donations": 1,
       "donationsReceived": 0,
@@ -711,7 +736,7 @@
       },
       "trophies": 0,
       "builderBaseTrophies": 109,
-      "clanRank": 17,
+      "clanRank": 18,
       "previousClanRank": 18,
       "donations": 2,
       "donationsReceived": 30,
@@ -736,7 +761,7 @@
       },
       "trophies": 0,
       "builderBaseTrophies": 1166,
-      "clanRank": 18,
+      "clanRank": 19,
       "previousClanRank": 19,
       "donations": 0,
       "donationsReceived": 0,
@@ -763,31 +788,6 @@
       "builderBaseLeague": {
         "id": 44000011,
         "name": "Stone League IV"
-      }
-    },
-    {
-      "tag": "#G0CQCCQR9",
-      "name": "murdoc",
-      "role": "member",
-      "townHallLevel": 12,
-      "expLevel": 75,
-      "league": {
-        "id": 29000000,
-        "name": "Unranked"
-      },
-      "leagueTier": {
-        "id": 105000008,
-        "name": "Archer League 8"
-      },
-      "trophies": 0,
-      "builderBaseTrophies": 281,
-      "clanRank": 19,
-      "previousClanRank": 22,
-      "donations": 45,
-      "donationsReceived": 0,
-      "builderBaseLeague": {
-        "id": 44000002,
-        "name": "Wood League III"
       }
     },
     {
@@ -839,7 +839,7 @@
       "tag": "#R820CCYQ0",
       "name": "jhon cna",
       "role": "member",
-      "townHallLevel": 10,
+      "townHallLevel": 11,
       "expLevel": 81,
       "league": {
         "id": 29000000,
