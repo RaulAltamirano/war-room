@@ -15,8 +15,8 @@
     "medium": "https://api-assets.clashofclans.com/badges/200/o_bZQFqytS2ZOeUH0Z8kNwnFp9MC9a9w_eKoD4sF0xc.png"
   },
   "clanLevel": 8,
-  "clanPoints": 31000,
-  "clanBuilderBasePoints": 18169,
+  "clanPoints": 28300,
+  "clanBuilderBasePoints": 17068,
   "clanCapitalPoints": 1171,
   "capitalLeague": {
     "id": 85000005,
@@ -33,7 +33,7 @@
     "id": 48000007,
     "name": "Gold League III"
   },
-  "members": 30,
+  "members": 26,
   "memberList": [
     {
       "tag": "#8VJYRRGQ",
@@ -49,7 +49,7 @@
         "id": 105000025,
         "name": "Titan League 25"
       },
-      "trophies": 15,
+      "trophies": 35,
       "builderBaseTrophies": 2926,
       "clanRank": 1,
       "previousClanRank": 1,
@@ -255,10 +255,10 @@
         "name": "Witch League 16"
       },
       "trophies": 18,
-      "builderBaseTrophies": 2422,
+      "builderBaseTrophies": 2473,
       "clanRank": 6,
       "previousClanRank": 6,
-      "donations": 51,
+      "donations": 99,
       "donationsReceived": 92,
       "playerHouse": {
         "elements": [
@@ -349,7 +349,7 @@
       "clanRank": 8,
       "previousClanRank": 8,
       "donations": 37,
-      "donationsReceived": 48,
+      "donationsReceived": 96,
       "playerHouse": {
         "elements": [
           {
@@ -479,7 +479,7 @@
         "id": 105000011,
         "name": "Wizard League 11"
       },
-      "trophies": 40,
+      "trophies": 69,
       "builderBaseTrophies": 1439,
       "clanRank": 11,
       "previousClanRank": 13,
@@ -488,51 +488,6 @@
       "builderBaseLeague": {
         "id": 44000014,
         "name": "Stone League I"
-      }
-    },
-    {
-      "tag": "#L8Q82PUQ0",
-      "name": "يسوري❤️❤️",
-      "role": "member",
-      "townHallLevel": 13,
-      "expLevel": 107,
-      "league": {
-        "id": 29000000,
-        "name": "Unranked"
-      },
-      "leagueTier": {
-        "id": 105000011,
-        "name": "Wizard League 11"
-      },
-      "trophies": 0,
-      "builderBaseTrophies": 1593,
-      "clanRank": 12,
-      "previousClanRank": 10,
-      "donations": 0,
-      "donationsReceived": 0,
-      "playerHouse": {
-        "elements": [
-          {
-            "type": "ground",
-            "id": 82000000
-          },
-          {
-            "type": "walls",
-            "id": 82000048
-          },
-          {
-            "type": "roof",
-            "id": 82000009
-          },
-          {
-            "type": "decoration",
-            "id": 82000058
-          }
-        ]
-      },
-      "builderBaseLeague": {
-        "id": 44000015,
-        "name": "Copper League V"
       }
     },
     {
@@ -551,7 +506,7 @@
       },
       "trophies": 0,
       "builderBaseTrophies": 2390,
-      "clanRank": 13,
+      "clanRank": 12,
       "previousClanRank": 11,
       "donations": 848,
       "donationsReceived": 654,
@@ -576,7 +531,7 @@
       },
       "trophies": 0,
       "builderBaseTrophies": 1146,
-      "clanRank": 14,
+      "clanRank": 13,
       "previousClanRank": 14,
       "donations": 0,
       "donationsReceived": 0,
@@ -621,7 +576,7 @@
       },
       "trophies": 0,
       "builderBaseTrophies": 2304,
-      "clanRank": 15,
+      "clanRank": 14,
       "previousClanRank": 15,
       "donations": 29,
       "donationsReceived": 267,
@@ -666,7 +621,7 @@
       },
       "trophies": 0,
       "builderBaseTrophies": 1887,
-      "clanRank": 16,
+      "clanRank": 15,
       "previousClanRank": 16,
       "donations": 0,
       "donationsReceived": 132,
@@ -709,9 +664,9 @@
         "id": 105000008,
         "name": "Archer League 8"
       },
-      "trophies": 27,
+      "trophies": 54,
       "builderBaseTrophies": 1686,
-      "clanRank": 17,
+      "clanRank": 16,
       "previousClanRank": 18,
       "donations": 1,
       "donationsReceived": 0,
@@ -756,7 +711,7 @@
       },
       "trophies": 0,
       "builderBaseTrophies": 109,
-      "clanRank": 18,
+      "clanRank": 17,
       "previousClanRank": 17,
       "donations": 2,
       "donationsReceived": 30,
@@ -781,7 +736,7 @@
       },
       "trophies": 0,
       "builderBaseTrophies": 1166,
-      "clanRank": 19,
+      "clanRank": 18,
       "previousClanRank": 19,
       "donations": 0,
       "donationsReceived": 0,
@@ -811,96 +766,6 @@
       }
     },
     {
-      "tag": "#GVQL0892Y",
-      "name": "minch",
-      "role": "member",
-      "townHallLevel": 11,
-      "expLevel": 87,
-      "league": {
-        "id": 29000000,
-        "name": "Unranked"
-      },
-      "leagueTier": {
-        "id": 105000008,
-        "name": "Archer League 8"
-      },
-      "trophies": 0,
-      "builderBaseTrophies": 2394,
-      "clanRank": 20,
-      "previousClanRank": 20,
-      "donations": 0,
-      "donationsReceived": 0,
-      "playerHouse": {
-        "elements": [
-          {
-            "type": "ground",
-            "id": 82000001
-          },
-          {
-            "type": "walls",
-            "id": 82000049
-          },
-          {
-            "type": "roof",
-            "id": 82000017
-          },
-          {
-            "type": "decoration",
-            "id": 82000062
-          }
-        ]
-      },
-      "builderBaseLeague": {
-        "id": 44000021,
-        "name": "Brass League II"
-      }
-    },
-    {
-      "tag": "#GC9ULU80G",
-      "name": "TaP",
-      "role": "member",
-      "townHallLevel": 11,
-      "expLevel": 83,
-      "league": {
-        "id": 29000000,
-        "name": "Unranked"
-      },
-      "leagueTier": {
-        "id": 105000008,
-        "name": "Archer League 8"
-      },
-      "trophies": 0,
-      "builderBaseTrophies": 1687,
-      "clanRank": 21,
-      "previousClanRank": 21,
-      "donations": 0,
-      "donationsReceived": 0,
-      "playerHouse": {
-        "elements": [
-          {
-            "type": "ground",
-            "id": 82000000
-          },
-          {
-            "type": "walls",
-            "id": 82000048
-          },
-          {
-            "type": "roof",
-            "id": 82000014
-          },
-          {
-            "type": "decoration",
-            "id": 82000063
-          }
-        ]
-      },
-      "builderBaseLeague": {
-        "id": 44000016,
-        "name": "Copper League IV"
-      }
-    },
-    {
       "tag": "#G0CQCCQR9",
       "name": "murdoc",
       "role": "member",
@@ -916,7 +781,7 @@
       },
       "trophies": 0,
       "builderBaseTrophies": 281,
-      "clanRank": 22,
+      "clanRank": 19,
       "previousClanRank": 22,
       "donations": 45,
       "donationsReceived": 0,
@@ -941,7 +806,7 @@
       },
       "trophies": 0,
       "builderBaseTrophies": 842,
-      "clanRank": 23,
+      "clanRank": 20,
       "previousClanRank": 23,
       "donations": 0,
       "donationsReceived": 0,
@@ -986,7 +851,7 @@
       },
       "trophies": 0,
       "builderBaseTrophies": 2404,
-      "clanRank": 24,
+      "clanRank": 21,
       "previousClanRank": 24,
       "donations": 0,
       "donationsReceived": 0,
@@ -1031,7 +896,7 @@
       },
       "trophies": 0,
       "builderBaseTrophies": 1618,
-      "clanRank": 25,
+      "clanRank": 22,
       "previousClanRank": 25,
       "donations": 0,
       "donationsReceived": 0,
@@ -1076,7 +941,7 @@
       },
       "trophies": 0,
       "builderBaseTrophies": 1791,
-      "clanRank": 26,
+      "clanRank": 23,
       "previousClanRank": 26,
       "donations": 16,
       "donationsReceived": 1066,
@@ -1101,7 +966,7 @@
       },
       "trophies": 0,
       "builderBaseTrophies": 94,
-      "clanRank": 27,
+      "clanRank": 24,
       "previousClanRank": 27,
       "donations": 201,
       "donationsReceived": 988,
@@ -1131,51 +996,6 @@
       }
     },
     {
-      "tag": "#R08LUU9CV",
-      "name": "J-J POPEYE",
-      "role": "member",
-      "townHallLevel": 11,
-      "expLevel": 73,
-      "league": {
-        "id": 29000000,
-        "name": "Unranked"
-      },
-      "leagueTier": {
-        "id": 105000000,
-        "name": "Unranked"
-      },
-      "trophies": 0,
-      "builderBaseTrophies": 1114,
-      "clanRank": 28,
-      "previousClanRank": 28,
-      "donations": 0,
-      "donationsReceived": 0,
-      "playerHouse": {
-        "elements": [
-          {
-            "type": "ground",
-            "id": 82000001
-          },
-          {
-            "type": "walls",
-            "id": 82000053
-          },
-          {
-            "type": "roof",
-            "id": 82000015
-          },
-          {
-            "type": "decoration",
-            "id": 82000063
-          }
-        ]
-      },
-      "builderBaseLeague": {
-        "id": 44000011,
-        "name": "Stone League IV"
-      }
-    },
-    {
       "tag": "#G09LQLJV0",
       "name": "Shiba",
       "role": "member",
@@ -1191,7 +1011,7 @@
       },
       "trophies": 0,
       "builderBaseTrophies": 455,
-      "clanRank": 29,
+      "clanRank": 25,
       "previousClanRank": 29,
       "donations": 0,
       "donationsReceived": 0,
@@ -1236,7 +1056,7 @@
       },
       "trophies": 0,
       "builderBaseTrophies": 2131,
-      "clanRank": 30,
+      "clanRank": 26,
       "previousClanRank": 30,
       "donations": 47,
       "donationsReceived": 0,
