@@ -16,7 +16,7 @@
   },
   "clanLevel": 8,
   "clanPoints": 28000,
-  "clanBuilderBasePoints": 16776,
+  "clanBuilderBasePoints": 17134,
   "clanCapitalPoints": 1171,
   "capitalLeague": {
     "id": 85000005,
@@ -33,7 +33,7 @@
     "id": 48000007,
     "name": "Gold League III"
   },
-  "members": 25,
+  "members": 27,
   "memberList": [
     {
       "tag": "#8VJYRRGQ",
@@ -98,7 +98,7 @@
       "builderBaseTrophies": 2456,
       "clanRank": 2,
       "previousClanRank": 2,
-      "donations": 1388,
+      "donations": 1465,
       "donationsReceived": 1229,
       "playerHouse": {
         "elements": [
@@ -185,14 +185,14 @@
         "name": "Witch League 17"
       },
       "trophies": 92,
-      "builderBaseTrophies": 1119,
+      "builderBaseTrophies": 1275,
       "clanRank": 4,
       "previousClanRank": 4,
       "donations": 393,
       "donationsReceived": 1561,
       "builderBaseLeague": {
-        "id": 44000011,
-        "name": "Stone League IV"
+        "id": 44000012,
+        "name": "Stone League III"
       }
     },
     {
@@ -254,7 +254,7 @@
         "id": 105000016,
         "name": "Witch League 16"
       },
-      "trophies": 44,
+      "trophies": 59,
       "builderBaseTrophies": 2473,
       "clanRank": 6,
       "previousClanRank": 6,
@@ -435,7 +435,7 @@
         "name": "Wizard League 11"
       },
       "trophies": 168,
-      "builderBaseTrophies": 1752,
+      "builderBaseTrophies": 1838,
       "clanRank": 10,
       "previousClanRank": 10,
       "donations": 0,
@@ -461,8 +461,8 @@
         ]
       },
       "builderBaseLeague": {
-        "id": 44000017,
-        "name": "Copper League III"
+        "id": 44000018,
+        "name": "Copper League II"
       }
     },
     {
@@ -509,7 +509,7 @@
       "clanRank": 12,
       "previousClanRank": 12,
       "donations": 848,
-      "donationsReceived": 654,
+      "donationsReceived": 731,
       "builderBaseLeague": {
         "id": 44000021,
         "name": "Brass League II"
@@ -1058,6 +1058,56 @@
       "builderBaseLeague": {
         "id": 44000020,
         "name": "Brass League III"
+      }
+    },
+    {
+      "tag": "#RP9GQGP9R",
+      "name": "keykey",
+      "role": "member",
+      "townHallLevel": 3,
+      "expLevel": 6,
+      "league": {
+        "id": 29000000,
+        "name": "Unranked"
+      },
+      "leagueTier": {
+        "id": 105000000,
+        "name": "Unranked"
+      },
+      "trophies": 0,
+      "builderBaseTrophies": 0,
+      "clanRank": 26,
+      "previousClanRank": 0,
+      "donations": 0,
+      "donationsReceived": 0,
+      "builderBaseLeague": {
+        "id": 44000000,
+        "name": "Wood League V"
+      }
+    },
+    {
+      "tag": "#2PJGU2YGJ",
+      "name": "..::RAMIRO::..",
+      "role": "member",
+      "townHallLevel": 11,
+      "expLevel": 122,
+      "league": {
+        "id": 29000000,
+        "name": "Unranked"
+      },
+      "leagueTier": {
+        "id": 105000000,
+        "name": "Unranked"
+      },
+      "trophies": 0,
+      "builderBaseTrophies": 1791,
+      "clanRank": 27,
+      "previousClanRank": 0,
+      "donations": 0,
+      "donationsReceived": 0,
+      "builderBaseLeague": {
+        "id": 44000017,
+        "name": "Copper League III"
       }
     }
   ],

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T02:59:36Z",
+  "generatedAt": "2026-12-23T09:40:47Z",
   "clan": {
     "name": "clandestinos",
     "level": 8,
@@ -12,9 +12,9 @@
     "league": "Oro III",
     "capLeague": "Plata II",
     "trophies": 28000,
-    "builder": 16776,
+    "builder": 17134,
     "capital": 1171,
-    "members": 25,
+    "members": 27,
     "freq": "Siempre",
     "location": "Internacional",
     "join": "Solo con invitación",
@@ -73,7 +73,7 @@
       "M",
       16,
       218,
-      1388,
+      1465,
       1229,
       2456
     ],
@@ -93,7 +93,7 @@
       111,
       393,
       1561,
-      1119
+      1275
     ],
     [
       "Pete Zahut",
@@ -147,7 +147,7 @@
       84,
       0,
       0,
-      1752
+      1838
     ],
     [
       "Brandon2.0 07",
@@ -164,7 +164,7 @@
       13,
       149,
       848,
-      654,
+      731,
       2390
     ],
     [
@@ -283,6 +283,24 @@
       47,
       0,
       2131
+    ],
+    [
+      "keykey",
+      "M",
+      3,
+      6,
+      0,
+      0,
+      0
+    ],
+    [
+      "..::RAMIRO::..",
+      "M",
+      11,
+      122,
+      0,
+      0,
+      1791
     ]
   ],
   "wars": [
@@ -18037,7 +18055,7 @@
         "name": "ⓟⓐⓒⓜⓐⓝ",
         "th": 13,
         "pos": 10,
-        "attacks": 1
+        "attacks": 2
       },
       {
         "tag": "#8ULYVJ09P",
@@ -18128,7 +18146,7 @@
         "name": "Casdo",
         "th": 12,
         "pos": 15,
-        "attacks": 1
+        "attacks": 2
       },
       {
         "tag": "#YJ8VRVPY",
@@ -18221,7 +18239,7 @@
         "name": "Orpon",
         "th": 9,
         "pos": 24,
-        "attacks": 0
+        "attacks": 1
       },
       {
         "tag": "#GGVPYLGJY",
@@ -18235,7 +18253,7 @@
         "name": "RAKIB MINIMUM",
         "th": 15,
         "pos": 6,
-        "attacks": 0
+        "attacks": 2
       },
       {
         "tag": "#9R2CLYGCC",
@@ -18263,7 +18281,7 @@
         "name": "Prince",
         "th": 13,
         "pos": 11,
-        "attacks": 0
+        "attacks": 2
       },
       {
         "tag": "#8GJQJ208U",
@@ -18312,7 +18330,7 @@
         "name": "tauhidvai",
         "th": 13,
         "pos": 7,
-        "attacks": 0
+        "attacks": 2
       },
       {
         "tag": "#9R90VYPR8",
@@ -18326,7 +18344,7 @@
         "name": "BIG LUCIFAR",
         "th": 14,
         "pos": 5,
-        "attacks": 0
+        "attacks": 2
       },
       {
         "tag": "#G82Q08C0Q",
@@ -18347,7 +18365,7 @@
         "name": "rakib",
         "th": 13,
         "pos": 13,
-        "attacks": 0
+        "attacks": 2
       },
       {
         "tag": "#G88VG8GLJ",
@@ -18364,7 +18382,7 @@
         "attacks": 0
       }
     ],
-    "at": "2026-12-23T02:59:36.609Z",
+    "at": "2026-12-23T09:40:47.219Z",
     "source": "currentwar"
   }
 }
