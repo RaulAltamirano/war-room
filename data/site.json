@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T22:38:06Z",
+  "generatedAt": "2026-12-23T02:59:36Z",
   "clan": {
     "name": "clandestinos",
     "level": 8,
@@ -12,9 +12,9 @@
     "league": "Oro III",
     "capLeague": "Plata II",
     "trophies": 28000,
-    "builder": 17133,
+    "builder": 16776,
     "capital": 1171,
-    "members": 26,
+    "members": 25,
     "freq": "Siempre",
     "location": "Internacional",
     "join": "Solo con invitación",
@@ -64,7 +64,7 @@
       "C",
       17,
       217,
-      1685,
+      1751,
       0,
       3073
     ],
@@ -147,7 +147,7 @@
       84,
       0,
       0,
-      1801
+      1752
     ],
     [
       "Brandon2.0 07",
@@ -192,7 +192,7 @@
       100,
       29,
       267,
-      2304
+      2219
     ],
     [
       "trueno⚡️",
@@ -283,15 +283,6 @@
       47,
       0,
       2131
-    ],
-    [
-      "..::RAMIRO::..",
-      "M",
-      11,
-      122,
-      16,
-      1066,
-      1791
     ]
   ],
   "wars": [
@@ -18046,14 +18037,14 @@
         "name": "ⓟⓐⓒⓜⓐⓝ",
         "th": 13,
         "pos": 10,
-        "attacks": 0
+        "attacks": 1
       },
       {
         "tag": "#8ULYVJ09P",
         "name": "Meliodas",
         "th": 16,
         "pos": 3,
-        "attacks": 0
+        "attacks": 2
       },
       {
         "tag": "#R820CCYQ0",
@@ -18137,7 +18128,7 @@
         "name": "Casdo",
         "th": 12,
         "pos": 15,
-        "attacks": 0
+        "attacks": 1
       },
       {
         "tag": "#YJ8VRVPY",
@@ -18172,7 +18163,7 @@
         "name": "kssto",
         "th": 16,
         "pos": 2,
-        "attacks": 0
+        "attacks": 2
       },
       {
         "tag": "#GVQL0892Y",
@@ -18373,7 +18364,7 @@
         "attacks": 0
       }
     ],
-    "at": "2026-12-22T22:38:06.235Z",
+    "at": "2026-12-23T02:59:36.609Z",
     "source": "currentwar"
   }
 }
