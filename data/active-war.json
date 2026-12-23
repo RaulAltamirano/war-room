@@ -278,7 +278,7 @@
       "name": "Tawhid",
       "th": 15,
       "pos": 4,
-      "attacks": 0
+      "attacks": 2
     },
     {
       "tag": "#YQCRRGPCC",
@@ -334,7 +334,7 @@
       "name": "Free fire king",
       "th": 9,
       "pos": 25,
-      "attacks": 0
+      "attacks": 2
     },
     {
       "tag": "#QR2920UU8",
@@ -358,6 +358,6 @@
       "attacks": 0
     }
   ],
-  "at": "2026-12-23T09:40:47.219Z",
+  "at": "2026-12-23T16:56:36.409Z",
   "source": "currentwar"
 }

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T09:40:47Z",
+  "generatedAt": "2026-12-23T16:56:36Z",
   "clan": {
     "name": "clandestinos",
     "level": 8,
@@ -12,7 +12,7 @@
     "league": "Oro III",
     "capLeague": "Plata II",
     "trophies": 28000,
-    "builder": 17134,
+    "builder": 17148,
     "capital": 1171,
     "members": 27,
     "freq": "Siempre",
@@ -147,7 +147,7 @@
       84,
       0,
       0,
-      1838
+      1895
     ],
     [
       "Brandon2.0 07",
@@ -18302,7 +18302,7 @@
         "name": "Tawhid",
         "th": 15,
         "pos": 4,
-        "attacks": 0
+        "attacks": 2
       },
       {
         "tag": "#YQCRRGPCC",
@@ -18358,7 +18358,7 @@
         "name": "Free fire king",
         "th": 9,
         "pos": 25,
-        "attacks": 0
+        "attacks": 2
       },
       {
         "tag": "#QR2920UU8",
@@ -18382,7 +18382,7 @@
         "attacks": 0
       }
     ],
-    "at": "2026-12-23T09:40:47.219Z",
+    "at": "2026-12-23T16:56:36.409Z",
     "source": "currentwar"
   }
 }
