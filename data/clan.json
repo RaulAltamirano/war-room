@@ -15,8 +15,8 @@
     "medium": "https://api-assets.clashofclans.com/badges/200/o_bZQFqytS2ZOeUH0Z8kNwnFp9MC9a9w_eKoD4sF0xc.png"
   },
   "clanLevel": 8,
-  "clanPoints": 28000,
-  "clanBuilderBasePoints": 17148,
+  "clanPoints": 28300,
+  "clanBuilderBasePoints": 17144,
   "clanCapitalPoints": 1171,
   "capitalLeague": {
     "id": 85000005,
@@ -24,8 +24,8 @@
   },
   "requiredTrophies": 200,
   "warFrequency": "always",
-  "warWinStreak": 0,
-  "warWins": 23,
+  "warWinStreak": 1,
+  "warWins": 24,
   "warTies": 1,
   "warLosses": 29,
   "isWarLogPublic": true,
@@ -49,11 +49,11 @@
         "id": 105000025,
         "name": "Titan League 25"
       },
-      "trophies": 145,
+      "trophies": 537,
       "builderBaseTrophies": 3073,
       "clanRank": 1,
       "previousClanRank": 1,
-      "donations": 1751,
+      "donations": 1828,
       "donationsReceived": 0,
       "playerHouse": {
         "elements": [
@@ -189,10 +189,55 @@
       "clanRank": 4,
       "previousClanRank": 4,
       "donations": 393,
-      "donationsReceived": 1561,
+      "donationsReceived": 1638,
       "builderBaseLeague": {
         "id": 44000012,
         "name": "Stone League III"
+      }
+    },
+    {
+      "tag": "#Y0PPGVQL2",
+      "name": "xlMURDOClx",
+      "role": "coLeader",
+      "townHallLevel": 15,
+      "expLevel": 155,
+      "league": {
+        "id": 29000000,
+        "name": "Unranked"
+      },
+      "leagueTier": {
+        "id": 105000017,
+        "name": "Witch League 17"
+      },
+      "trophies": 0,
+      "builderBaseTrophies": 2343,
+      "clanRank": 5,
+      "previousClanRank": 7,
+      "donations": 404,
+      "donationsReceived": 0,
+      "playerHouse": {
+        "elements": [
+          {
+            "type": "ground",
+            "id": 82000001
+          },
+          {
+            "type": "walls",
+            "id": 82000053
+          },
+          {
+            "type": "roof",
+            "id": 82000017
+          },
+          {
+            "type": "decoration",
+            "id": 82000062
+          }
+        ]
+      },
+      "builderBaseLeague": {
+        "id": 44000021,
+        "name": "Brass League II"
       }
     },
     {
@@ -211,7 +256,7 @@
       },
       "trophies": 0,
       "builderBaseTrophies": 2556,
-      "clanRank": 5,
+      "clanRank": 6,
       "previousClanRank": 5,
       "donations": 505,
       "donationsReceived": 952,
@@ -254,9 +299,9 @@
         "id": 105000016,
         "name": "Witch League 16"
       },
-      "trophies": 59,
+      "trophies": 79,
       "builderBaseTrophies": 2473,
-      "clanRank": 6,
+      "clanRank": 7,
       "previousClanRank": 6,
       "donations": 99,
       "donationsReceived": 92,
@@ -283,51 +328,6 @@
       "builderBaseLeague": {
         "id": 44000022,
         "name": "Brass League I"
-      }
-    },
-    {
-      "tag": "#Y0PPGVQL2",
-      "name": "xlMURDOClx",
-      "role": "coLeader",
-      "townHallLevel": 14,
-      "expLevel": 154,
-      "league": {
-        "id": 29000000,
-        "name": "Unranked"
-      },
-      "leagueTier": {
-        "id": 105000014,
-        "name": "Valkyrie League 14"
-      },
-      "trophies": 0,
-      "builderBaseTrophies": 2343,
-      "clanRank": 7,
-      "previousClanRank": 7,
-      "donations": 404,
-      "donationsReceived": 0,
-      "playerHouse": {
-        "elements": [
-          {
-            "type": "ground",
-            "id": 82000001
-          },
-          {
-            "type": "walls",
-            "id": 82000053
-          },
-          {
-            "type": "roof",
-            "id": 82000017
-          },
-          {
-            "type": "decoration",
-            "id": 82000062
-          }
-        ]
-      },
-      "builderBaseLeague": {
-        "id": 44000021,
-        "name": "Brass League II"
       }
     },
     {
@@ -520,7 +520,7 @@
       "name": "murdoc",
       "role": "member",
       "townHallLevel": 13,
-      "expLevel": 75,
+      "expLevel": 76,
       "league": {
         "id": 29000000,
         "name": "Unranked"
@@ -545,7 +545,7 @@
       "name": "KOLET",
       "role": "member",
       "townHallLevel": 11,
-      "expLevel": 81,
+      "expLevel": 82,
       "league": {
         "id": 29000000,
         "name": "Unranked"
@@ -600,7 +600,7 @@
         "name": "Wizard League 10"
       },
       "trophies": 0,
-      "builderBaseTrophies": 2219,
+      "builderBaseTrophies": 2211,
       "clanRank": 15,
       "previousClanRank": 15,
       "donations": 29,
