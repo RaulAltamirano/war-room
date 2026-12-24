@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T16:41:00Z",
+  "generatedAt": "2026-12-24T21:44:35Z",
   "clan": {
     "name": "clandestinos",
     "level": 8,
@@ -73,8 +73,8 @@
       "C",
       16,
       189,
-      1288,
-      527,
+      1444,
+      610,
       3188
     ],
     [
@@ -109,8 +109,8 @@
       "E",
       15,
       140,
-      505,
-      952,
+      588,
+      1108,
       2556
     ],
     [
@@ -191,7 +191,7 @@
       12,
       101,
       29,
-      267,
+      339,
       2207
     ],
     [
@@ -208,7 +208,7 @@
       "M",
       12,
       92,
-      1,
+      73,
       0,
       1686
     ],
@@ -18023,7 +18023,7 @@
     }
   ],
   "activeWar": {
-    "state": "preparation",
+    "state": "inWar",
     "teamSize": 25,
     "attacksPerMember": 2,
     "rival": "P.E.K.KA's Army",
@@ -18039,9 +18039,9 @@
       {
         "tag": "#Y0PPGVQL2",
         "name": "xlMURDOClx",
-        "th": 14,
+        "th": 15,
         "pos": 8,
-        "attacks": 0
+        "attacks": 1
       },
       {
         "tag": "#GYR2UVLVP",
@@ -18069,14 +18069,14 @@
         "name": "jhon cna",
         "th": 11,
         "pos": 24,
-        "attacks": 0
+        "attacks": 1
       },
       {
         "tag": "#GP2PGPUVJ",
         "name": "Pete Zahut",
         "th": 15,
         "pos": 5,
-        "attacks": 0
+        "attacks": 1
       },
       {
         "tag": "#GPYCLGLGG",
@@ -18097,7 +18097,7 @@
         "name": "Lăn̈cəløt",
         "th": 9,
         "pos": 25,
-        "attacks": 0
+        "attacks": 2
       },
       {
         "tag": "#G09LQLJV0",
@@ -18146,7 +18146,7 @@
         "name": "demiur",
         "th": 12,
         "pos": 14,
-        "attacks": 0
+        "attacks": 2
       },
       {
         "tag": "#QV20QPJGR",
@@ -18188,14 +18188,14 @@
         "name": "kssto",
         "th": 16,
         "pos": 2,
-        "attacks": 0
+        "attacks": 1
       },
       {
         "tag": "#G0CQCCQR9",
         "name": "murdoc",
         "th": 13,
         "pos": 15,
-        "attacks": 0
+        "attacks": 2
       },
       {
         "tag": "#G92R92J98",
@@ -18232,7 +18232,7 @@
         "name": "pinkbellier",
         "th": 14,
         "pos": 6,
-        "attacks": 0
+        "attacks": 2
       },
       {
         "tag": "#GC8G0JQGC",
@@ -18302,21 +18302,21 @@
         "name": "Shamim",
         "th": 10,
         "pos": 23,
-        "attacks": 0
+        "attacks": 2
       },
       {
         "tag": "#Q8QL29LYU",
         "name": "GaNgStEr_",
         "th": 13,
         "pos": 12,
-        "attacks": 0
+        "attacks": 2
       },
       {
         "tag": "#R2GP08PCG",
         "name": "⭐⭐Starlight⭐⭐",
         "th": 11,
         "pos": 22,
-        "attacks": 0
+        "attacks": 1
       },
       {
         "tag": "#R88U8RYVC",
@@ -18365,7 +18365,7 @@
         "name": "SiNHA",
         "th": 12,
         "pos": 16,
-        "attacks": 0
+        "attacks": 1
       },
       {
         "tag": "#8U9Q9PPL8",
@@ -18382,7 +18382,7 @@
         "attacks": 0
       }
     ],
-    "at": "2026-12-24T16:40:59.945Z",
+    "at": "2026-12-24T21:44:35.098Z",
     "source": "currentwar"
   }
 }
