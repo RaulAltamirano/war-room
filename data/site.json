@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T21:46:52Z",
+  "generatedAt": "2026-12-24T02:03:13Z",
   "clan": {
     "name": "clandestinos",
     "level": 8,
@@ -12,7 +12,7 @@
     "league": "Oro III",
     "capLeague": "Plata II",
     "trophies": 28300,
-    "builder": 17144,
+    "builder": 17135,
     "capital": 1171,
     "members": 27,
     "freq": "Siempre",
@@ -147,7 +147,7 @@
       84,
       0,
       0,
-      1895
+      1858
     ],
     [
       "Brandon2.0 07",
@@ -198,7 +198,7 @@
       "trueno⚡️",
       "M",
       11,
-      75,
+      76,
       0,
       132,
       1887
@@ -18382,7 +18382,7 @@
         "attacks": 0
       }
     ],
-    "at": "2026-12-23T21:46:52.040Z",
+    "at": "2026-12-24T02:03:13.406Z",
     "source": "currentwar"
   }
 }

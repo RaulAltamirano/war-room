@@ -16,7 +16,7 @@
   },
   "clanLevel": 8,
   "clanPoints": 28300,
-  "clanBuilderBasePoints": 17144,
+  "clanBuilderBasePoints": 17135,
   "clanCapitalPoints": 1171,
   "capitalLeague": {
     "id": 85000005,
@@ -49,7 +49,7 @@
         "id": 105000025,
         "name": "Titan League 25"
       },
-      "trophies": 537,
+      "trophies": 552,
       "builderBaseTrophies": 3073,
       "clanRank": 1,
       "previousClanRank": 1,
@@ -435,7 +435,7 @@
         "name": "Wizard League 11"
       },
       "trophies": 168,
-      "builderBaseTrophies": 1895,
+      "builderBaseTrophies": 1858,
       "clanRank": 10,
       "previousClanRank": 10,
       "donations": 0,
@@ -635,7 +635,7 @@
       "name": "trueno⚡️",
       "role": "member",
       "townHallLevel": 11,
-      "expLevel": 75,
+      "expLevel": 76,
       "league": {
         "id": 29000000,
         "name": "Unranked"
@@ -1077,7 +1077,7 @@
       "trophies": 0,
       "builderBaseTrophies": 0,
       "clanRank": 26,
-      "previousClanRank": 0,
+      "previousClanRank": 26,
       "donations": 0,
       "donationsReceived": 0,
       "builderBaseLeague": {
@@ -1102,7 +1102,7 @@
       "trophies": 0,
       "builderBaseTrophies": 1791,
       "clanRank": 27,
-      "previousClanRank": 0,
+      "previousClanRank": 27,
       "donations": 0,
       "donationsReceived": 0,
       "builderBaseLeague": {
