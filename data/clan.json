@@ -16,7 +16,7 @@
   },
   "clanLevel": 8,
   "clanPoints": 28300,
-  "clanBuilderBasePoints": 17092,
+  "clanBuilderBasePoints": 17090,
   "clanCapitalPoints": 1171,
   "capitalLeague": {
     "id": 85000005,
@@ -81,51 +81,6 @@
       }
     },
     {
-      "tag": "#8ULYVJ09P",
-      "name": "Meliodas",
-      "role": "member",
-      "townHallLevel": 16,
-      "expLevel": 218,
-      "league": {
-        "id": 29000000,
-        "name": "Unranked"
-      },
-      "leagueTier": {
-        "id": 105000021,
-        "name": "Golem League 21"
-      },
-      "trophies": 0,
-      "builderBaseTrophies": 2456,
-      "clanRank": 2,
-      "previousClanRank": 2,
-      "donations": 1465,
-      "donationsReceived": 1229,
-      "playerHouse": {
-        "elements": [
-          {
-            "type": "ground",
-            "id": 82000002
-          },
-          {
-            "type": "walls",
-            "id": 82000052
-          },
-          {
-            "type": "roof",
-            "id": 82000032
-          },
-          {
-            "type": "decoration",
-            "id": 82000064
-          }
-        ]
-      },
-      "builderBaseLeague": {
-        "id": 44000022,
-        "name": "Brass League I"
-      }
-    },
-    {
       "tag": "#Y9GU8QYYG",
       "name": "kssto",
       "role": "coLeader",
@@ -139,9 +94,9 @@
         "id": 105000021,
         "name": "Golem League 21"
       },
-      "trophies": 0,
+      "trophies": 29,
       "builderBaseTrophies": 3188,
-      "clanRank": 3,
+      "clanRank": 2,
       "previousClanRank": 3,
       "donations": 1288,
       "donationsReceived": 527,
@@ -168,6 +123,51 @@
       "builderBaseLeague": {
         "id": 44000025,
         "name": "Iron League I"
+      }
+    },
+    {
+      "tag": "#8ULYVJ09P",
+      "name": "Meliodas",
+      "role": "member",
+      "townHallLevel": 16,
+      "expLevel": 218,
+      "league": {
+        "id": 29000000,
+        "name": "Unranked"
+      },
+      "leagueTier": {
+        "id": 105000021,
+        "name": "Golem League 21"
+      },
+      "trophies": 0,
+      "builderBaseTrophies": 2456,
+      "clanRank": 3,
+      "previousClanRank": 2,
+      "donations": 1465,
+      "donationsReceived": 1229,
+      "playerHouse": {
+        "elements": [
+          {
+            "type": "ground",
+            "id": 82000002
+          },
+          {
+            "type": "walls",
+            "id": 82000052
+          },
+          {
+            "type": "roof",
+            "id": 82000032
+          },
+          {
+            "type": "decoration",
+            "id": 82000064
+          }
+        ]
+      },
+      "builderBaseLeague": {
+        "id": 44000022,
+        "name": "Brass League I"
       }
     },
     {
@@ -212,7 +212,7 @@
       "trophies": 0,
       "builderBaseTrophies": 2343,
       "clanRank": 5,
-      "previousClanRank": 7,
+      "previousClanRank": 5,
       "donations": 404,
       "donationsReceived": 0,
       "playerHouse": {
@@ -257,7 +257,7 @@
       "trophies": 0,
       "builderBaseTrophies": 2556,
       "clanRank": 6,
-      "previousClanRank": 5,
+      "previousClanRank": 6,
       "donations": 505,
       "donationsReceived": 952,
       "playerHouse": {
@@ -290,7 +290,7 @@
       "name": "imparable",
       "role": "leader",
       "townHallLevel": 14,
-      "expLevel": 148,
+      "expLevel": 149,
       "league": {
         "id": 29000011,
         "name": "Crystal League II"
@@ -302,7 +302,7 @@
       "trophies": 79,
       "builderBaseTrophies": 2473,
       "clanRank": 7,
-      "previousClanRank": 6,
+      "previousClanRank": 7,
       "donations": 99,
       "donationsReceived": 92,
       "playerHouse": {
@@ -479,7 +479,7 @@
         "id": 105000011,
         "name": "Wizard League 11"
       },
-      "trophies": 69,
+      "trophies": 96,
       "builderBaseTrophies": 1439,
       "clanRank": 11,
       "previousClanRank": 11,
@@ -590,7 +590,7 @@
       "name": "cozo 2000",
       "role": "admin",
       "townHallLevel": 12,
-      "expLevel": 100,
+      "expLevel": 101,
       "league": {
         "id": 29000000,
         "name": "Unranked"
@@ -600,7 +600,7 @@
         "name": "Wizard League 10"
       },
       "trophies": 0,
-      "builderBaseTrophies": 2211,
+      "builderBaseTrophies": 2207,
       "clanRank": 15,
       "previousClanRank": 15,
       "donations": 29,
@@ -930,7 +930,7 @@
       "name": "Lăn̈cəløt",
       "role": "member",
       "townHallLevel": 9,
-      "expLevel": 48,
+      "expLevel": 49,
       "league": {
         "id": 29000000,
         "name": "Unranked"
