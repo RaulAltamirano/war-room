@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T21:44:35Z",
+  "generatedAt": "2026-12-25T01:58:57Z",
   "clan": {
     "name": "clandestinos",
     "level": 8,
@@ -64,7 +64,7 @@
       "C",
       17,
       217,
-      1828,
+      1858,
       0,
       3073
     ],
@@ -74,7 +74,7 @@
       16,
       189,
       1444,
-      610,
+      640,
       3188
     ],
     [
@@ -18041,14 +18041,14 @@
         "name": "xlMURDOClx",
         "th": 15,
         "pos": 8,
-        "attacks": 1
+        "attacks": 2
       },
       {
         "tag": "#GYR2UVLVP",
         "name": "trueno⚡️",
         "th": 11,
         "pos": 22,
-        "attacks": 0
+        "attacks": 2
       },
       {
         "tag": "#2VL98GPGU",
@@ -18069,7 +18069,7 @@
         "name": "jhon cna",
         "th": 11,
         "pos": 24,
-        "attacks": 1
+        "attacks": 2
       },
       {
         "tag": "#GP2PGPUVJ",
@@ -18118,7 +18118,7 @@
         "name": "cozo 2000",
         "th": 12,
         "pos": 13,
-        "attacks": 0
+        "attacks": 1
       },
       {
         "tag": "#8VJYRRGQ",
@@ -18174,7 +18174,7 @@
         "name": "Abrasive7X",
         "th": 13,
         "pos": 11,
-        "attacks": 0
+        "attacks": 1
       },
       {
         "tag": "#2PJGU2YGJ",
@@ -18344,7 +18344,7 @@
         "name": "Gökù",
         "th": 12,
         "pos": 14,
-        "attacks": 0
+        "attacks": 1
       },
       {
         "tag": "#9YUQ800RV",
@@ -18382,7 +18382,7 @@
         "attacks": 0
       }
     ],
-    "at": "2026-12-24T21:44:35.098Z",
+    "at": "2026-12-25T01:58:57.505Z",
     "source": "currentwar"
   }
 }
