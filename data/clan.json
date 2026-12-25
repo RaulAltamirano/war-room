@@ -16,7 +16,7 @@
   },
   "clanLevel": 8,
   "clanPoints": 28300,
-  "clanBuilderBasePoints": 17215,
+  "clanBuilderBasePoints": 17216,
   "clanCapitalPoints": 1171,
   "capitalLeague": {
     "id": 85000005,
@@ -24,8 +24,8 @@
   },
   "requiredTrophies": 200,
   "warFrequency": "always",
-  "warWinStreak": 1,
-  "warWins": 24,
+  "warWinStreak": 2,
+  "warWins": 25,
   "warTies": 1,
   "warLosses": 29,
   "isWarLogPublic": true,
@@ -98,7 +98,7 @@
       "builderBaseTrophies": 3188,
       "clanRank": 2,
       "previousClanRank": 2,
-      "donations": 1444,
+      "donations": 1485,
       "donationsReceived": 640,
       "playerHouse": {
         "elements": [
@@ -140,10 +140,10 @@
         "name": "Golem League 21"
       },
       "trophies": 0,
-      "builderBaseTrophies": 2456,
+      "builderBaseTrophies": 2506,
       "clanRank": 3,
       "previousClanRank": 3,
-      "donations": 1542,
+      "donations": 1682,
       "donationsReceived": 1229,
       "playerHouse": {
         "elements": [
@@ -299,7 +299,7 @@
         "id": 105000016,
         "name": "Witch League 16"
       },
-      "trophies": 79,
+      "trophies": 119,
       "builderBaseTrophies": 2473,
       "clanRank": 7,
       "previousClanRank": 7,
@@ -394,7 +394,7 @@
       "clanRank": 9,
       "previousClanRank": 9,
       "donations": 636,
-      "donationsReceived": 172,
+      "donationsReceived": 250,
       "playerHouse": {
         "elements": [
           {
@@ -484,7 +484,7 @@
       "clanRank": 11,
       "previousClanRank": 11,
       "donations": 592,
-      "donationsReceived": 420,
+      "donationsReceived": 461,
       "builderBaseLeague": {
         "id": 44000014,
         "name": "Stone League I"
@@ -495,7 +495,7 @@
       "name": "ⓟⓐⓒⓜⓐⓝ",
       "role": "coLeader",
       "townHallLevel": 13,
-      "expLevel": 149,
+      "expLevel": 150,
       "league": {
         "id": 29000000,
         "name": "Unranked"
@@ -600,7 +600,7 @@
         "name": "Wizard League 10"
       },
       "trophies": 0,
-      "builderBaseTrophies": 2226,
+      "builderBaseTrophies": 2180,
       "clanRank": 15,
       "previousClanRank": 15,
       "donations": 29,
@@ -626,8 +626,8 @@
         ]
       },
       "builderBaseLeague": {
-        "id": 44000021,
-        "name": "Brass League II"
+        "id": 44000020,
+        "name": "Brass League III"
       }
     },
     {
@@ -940,11 +940,11 @@
         "name": "Skeleton League 3"
       },
       "trophies": 0,
-      "builderBaseTrophies": 94,
+      "builderBaseTrophies": 89,
       "clanRank": 23,
       "previousClanRank": 23,
       "donations": 201,
-      "donationsReceived": 988,
+      "donationsReceived": 1050,
       "playerHouse": {
         "elements": [
           {
