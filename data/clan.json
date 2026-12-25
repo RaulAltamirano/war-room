@@ -16,7 +16,7 @@
   },
   "clanLevel": 8,
   "clanPoints": 28300,
-  "clanBuilderBasePoints": 17090,
+  "clanBuilderBasePoints": 17205,
   "clanCapitalPoints": 1171,
   "capitalLeague": {
     "id": 85000005,
@@ -143,7 +143,7 @@
       "builderBaseTrophies": 2456,
       "clanRank": 3,
       "previousClanRank": 2,
-      "donations": 1465,
+      "donations": 1542,
       "donationsReceived": 1229,
       "playerHouse": {
         "elements": [
@@ -184,7 +184,7 @@
         "id": 105000017,
         "name": "Witch League 17"
       },
-      "trophies": 102,
+      "trophies": 156,
       "builderBaseTrophies": 1051,
       "clanRank": 4,
       "previousClanRank": 4,
@@ -198,7 +198,7 @@
     {
       "tag": "#Y0PPGVQL2",
       "name": "xlMURDOClx",
-      "role": "coLeader",
+      "role": "member",
       "townHallLevel": 15,
       "expLevel": 155,
       "league": {
@@ -210,10 +210,10 @@
         "name": "Witch League 17"
       },
       "trophies": 0,
-      "builderBaseTrophies": 2343,
+      "builderBaseTrophies": 2573,
       "clanRank": 5,
-      "previousClanRank": 5,
-      "donations": 404,
+      "previousClanRank": 0,
+      "donations": 0,
       "donationsReceived": 0,
       "playerHouse": {
         "elements": [
@@ -236,8 +236,8 @@
         ]
       },
       "builderBaseLeague": {
-        "id": 44000021,
-        "name": "Brass League II"
+        "id": 44000022,
+        "name": "Brass League I"
       }
     },
     {
@@ -508,8 +508,8 @@
       "builderBaseTrophies": 2390,
       "clanRank": 12,
       "previousClanRank": 12,
-      "donations": 848,
-      "donationsReceived": 731,
+      "donations": 1049,
+      "donationsReceived": 808,
       "builderBaseLeague": {
         "id": 44000021,
         "name": "Brass League II"
@@ -680,7 +680,7 @@
       "name": "demiur",
       "role": "member",
       "townHallLevel": 12,
-      "expLevel": 92,
+      "expLevel": 93,
       "league": {
         "id": 29000000,
         "name": "Unranked"
@@ -1104,7 +1104,7 @@
       "clanRank": 27,
       "previousClanRank": 27,
       "donations": 0,
-      "donationsReceived": 0,
+      "donationsReceived": 201,
       "builderBaseLeague": {
         "id": 44000017,
         "name": "Copper League III"

@@ -38,7 +38,7 @@
       "name": "Meliodas",
       "th": 16,
       "pos": 3,
-      "attacks": 0
+      "attacks": 2
     },
     {
       "tag": "#R820CCYQ0",
@@ -101,7 +101,7 @@
       "name": "..::MURDOC::..",
       "th": 17,
       "pos": 1,
-      "attacks": 0
+      "attacks": 2
     },
     {
       "tag": "#8VCYYPVLU",
@@ -115,7 +115,7 @@
       "name": "Lightwood",
       "th": 14,
       "pos": 6,
-      "attacks": 0
+      "attacks": 2
     },
     {
       "tag": "#R2ULCJ0J8",
@@ -136,7 +136,7 @@
       "name": "Brandon2.0 07",
       "th": 12,
       "pos": 12,
-      "attacks": 0
+      "attacks": 1
     },
     {
       "tag": "#GGUV8U2LQ",
@@ -150,7 +150,7 @@
       "name": "Abrasive7X",
       "th": 13,
       "pos": 11,
-      "attacks": 1
+      "attacks": 2
     },
     {
       "tag": "#2PJGU2YGJ",
@@ -187,7 +187,7 @@
       "name": "SIPUN_ALPHA",
       "th": 13,
       "pos": 11,
-      "attacks": 0
+      "attacks": 2
     },
     {
       "tag": "#L8RU2VJ9Q",
@@ -215,7 +215,7 @@
       "name": "Shadow",
       "th": 11,
       "pos": 21,
-      "attacks": 0
+      "attacks": 2
     },
     {
       "tag": "#GP9R9JR8R",
@@ -229,14 +229,14 @@
       "name": "Demonic",
       "th": 13,
       "pos": 17,
-      "attacks": 0
+      "attacks": 2
     },
     {
       "tag": "#R8PUJ9GCJ",
       "name": "Aura",
       "th": 13,
       "pos": 15,
-      "attacks": 0
+      "attacks": 2
     },
     {
       "tag": "#R899U82VR",
@@ -320,7 +320,7 @@
       "name": "Gökù",
       "th": 12,
       "pos": 14,
-      "attacks": 1
+      "attacks": 2
     },
     {
       "tag": "#9YUQ800RV",
@@ -334,7 +334,7 @@
       "name": "Bade sahab",
       "th": 16,
       "pos": 3,
-      "attacks": 0
+      "attacks": 2
     },
     {
       "tag": "#GVULJV0JV",
@@ -348,16 +348,16 @@
       "name": "mahesh",
       "th": 15,
       "pos": 5,
-      "attacks": 0
+      "attacks": 1
     },
     {
       "tag": "#8UV008G8",
       "name": "monish",
       "th": 13,
       "pos": 10,
-      "attacks": 0
+      "attacks": 2
     }
   ],
-  "at": "2026-12-25T01:58:57.505Z",
+  "at": "2026-12-25T08:39:14.154Z",
   "source": "currentwar"
 }
