@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T08:39:14Z",
+  "generatedAt": "2026-12-25T16:06:22Z",
   "clan": {
     "name": "clandestinos",
     "level": 8,
@@ -12,7 +12,7 @@
     "league": "Oro III",
     "capLeague": "Plata II",
     "trophies": 28300,
-    "builder": 17205,
+    "builder": 17215,
     "capital": 1171,
     "members": 27,
     "freq": "Siempre",
@@ -192,7 +192,7 @@
       101,
       29,
       339,
-      2207
+      2226
     ],
     [
       "trueno⚡️",
@@ -18076,7 +18076,7 @@
         "name": "Pete Zahut",
         "th": 15,
         "pos": 5,
-        "attacks": 1
+        "attacks": 2
       },
       {
         "tag": "#GPYCLGLGG",
@@ -18188,7 +18188,7 @@
         "name": "kssto",
         "th": 16,
         "pos": 2,
-        "attacks": 1
+        "attacks": 2
       },
       {
         "tag": "#G0CQCCQR9",
@@ -18316,7 +18316,7 @@
         "name": "⭐⭐Starlight⭐⭐",
         "th": 11,
         "pos": 22,
-        "attacks": 1
+        "attacks": 2
       },
       {
         "tag": "#R88U8RYVC",
@@ -18365,7 +18365,7 @@
         "name": "SiNHA",
         "th": 12,
         "pos": 16,
-        "attacks": 1
+        "attacks": 2
       },
       {
         "tag": "#8U9Q9PPL8",
@@ -18382,7 +18382,7 @@
         "attacks": 2
       }
     ],
-    "at": "2026-12-25T08:39:14.154Z",
+    "at": "2026-12-25T16:06:22.767Z",
     "source": "currentwar"
   }
 }

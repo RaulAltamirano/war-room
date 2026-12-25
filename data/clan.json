@@ -16,7 +16,7 @@
   },
   "clanLevel": 8,
   "clanPoints": 28300,
-  "clanBuilderBasePoints": 17205,
+  "clanBuilderBasePoints": 17215,
   "clanCapitalPoints": 1171,
   "capitalLeague": {
     "id": 85000005,
@@ -97,7 +97,7 @@
       "trophies": 29,
       "builderBaseTrophies": 3188,
       "clanRank": 2,
-      "previousClanRank": 3,
+      "previousClanRank": 2,
       "donations": 1444,
       "donationsReceived": 640,
       "playerHouse": {
@@ -142,7 +142,7 @@
       "trophies": 0,
       "builderBaseTrophies": 2456,
       "clanRank": 3,
-      "previousClanRank": 2,
+      "previousClanRank": 3,
       "donations": 1542,
       "donationsReceived": 1229,
       "playerHouse": {
@@ -600,7 +600,7 @@
         "name": "Wizard League 10"
       },
       "trophies": 0,
-      "builderBaseTrophies": 2207,
+      "builderBaseTrophies": 2226,
       "clanRank": 15,
       "previousClanRank": 15,
       "donations": 29,
