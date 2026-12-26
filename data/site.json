@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T21:24:43Z",
+  "generatedAt": "2026-12-26T01:26:40Z",
   "clan": {
     "name": "clandestinos",
     "level": 8,
@@ -12,7 +12,7 @@
     "league": "Oro III",
     "capLeague": "Plata II",
     "trophies": 28300,
-    "builder": 17216,
+    "builder": 17224,
     "capital": 1171,
     "members": 27,
     "freq": "Siempre",
@@ -82,9 +82,9 @@
       "M",
       16,
       218,
-      1682,
+      1837,
       1229,
-      2506
+      2522
     ],
     [
       "Abrasive7X",
@@ -137,14 +137,14 @@
       14,
       166,
       636,
-      250,
+      405,
       1860
     ],
     [
       "Casdo",
       "M",
       12,
-      84,
+      85,
       0,
       0,
       1858
@@ -18382,7 +18382,7 @@
         "attacks": 0
       }
     ],
-    "at": "2026-12-25T21:24:43.081Z",
+    "at": "2026-12-26T01:26:40.085Z",
     "source": "currentwar"
   }
 }

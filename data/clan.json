@@ -16,7 +16,7 @@
   },
   "clanLevel": 8,
   "clanPoints": 28300,
-  "clanBuilderBasePoints": 17216,
+  "clanBuilderBasePoints": 17224,
   "clanCapitalPoints": 1171,
   "capitalLeague": {
     "id": 85000005,
@@ -140,10 +140,10 @@
         "name": "Golem League 21"
       },
       "trophies": 0,
-      "builderBaseTrophies": 2506,
+      "builderBaseTrophies": 2522,
       "clanRank": 3,
       "previousClanRank": 3,
-      "donations": 1682,
+      "donations": 1837,
       "donationsReceived": 1229,
       "playerHouse": {
         "elements": [
@@ -394,7 +394,7 @@
       "clanRank": 9,
       "previousClanRank": 9,
       "donations": 636,
-      "donationsReceived": 250,
+      "donationsReceived": 405,
       "playerHouse": {
         "elements": [
           {
@@ -425,7 +425,7 @@
       "name": "Casdo",
       "role": "member",
       "townHallLevel": 12,
-      "expLevel": 84,
+      "expLevel": 85,
       "league": {
         "id": 29000000,
         "name": "Unranked"
