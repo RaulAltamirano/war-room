@@ -16,7 +16,7 @@
   },
   "clanLevel": 8,
   "clanPoints": 28300,
-  "clanBuilderBasePoints": 17224,
+  "clanBuilderBasePoints": 17250,
   "clanCapitalPoints": 1171,
   "capitalLeague": {
     "id": 85000005,
@@ -185,14 +185,14 @@
         "name": "Witch League 17"
       },
       "trophies": 156,
-      "builderBaseTrophies": 1051,
+      "builderBaseTrophies": 1206,
       "clanRank": 4,
       "previousClanRank": 4,
       "donations": 393,
       "donationsReceived": 1638,
       "builderBaseLeague": {
-        "id": 44000010,
-        "name": "Stone League V"
+        "id": 44000012,
+        "name": "Stone League III"
       }
     },
     {
@@ -212,7 +212,7 @@
       "trophies": 0,
       "builderBaseTrophies": 2573,
       "clanRank": 5,
-      "previousClanRank": 0,
+      "previousClanRank": 5,
       "donations": 0,
       "donationsReceived": 0,
       "playerHouse": {
