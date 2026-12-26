@@ -16,7 +16,7 @@
   },
   "clanLevel": 8,
   "clanPoints": 28300,
-  "clanBuilderBasePoints": 17250,
+  "clanBuilderBasePoints": 17259,
   "clanCapitalPoints": 1171,
   "capitalLeague": {
     "id": 85000005,
@@ -304,7 +304,7 @@
       "clanRank": 7,
       "previousClanRank": 7,
       "donations": 99,
-      "donationsReceived": 92,
+      "donationsReceived": 93,
       "playerHouse": {
         "elements": [
           {
@@ -600,7 +600,7 @@
         "name": "Wizard League 10"
       },
       "trophies": 0,
-      "builderBaseTrophies": 2180,
+      "builderBaseTrophies": 2199,
       "clanRank": 15,
       "previousClanRank": 15,
       "donations": 29,
@@ -693,7 +693,7 @@
       "builderBaseTrophies": 1686,
       "clanRank": 17,
       "previousClanRank": 17,
-      "donations": 73,
+      "donations": 74,
       "donationsReceived": 0,
       "playerHouse": {
         "elements": [
@@ -930,7 +930,7 @@
       "name": "Lăn̈cəløt",
       "role": "member",
       "townHallLevel": 9,
-      "expLevel": 49,
+      "expLevel": 50,
       "league": {
         "id": 29000000,
         "name": "Unranked"
