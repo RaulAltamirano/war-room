@@ -45,7 +45,7 @@
       "name": "jhon cna",
       "th": 11,
       "pos": 23,
-      "attacks": 0
+      "attacks": 2
     },
     {
       "tag": "#GP2PGPUVJ",
@@ -215,7 +215,7 @@
       "name": "viking",
       "th": 12,
       "pos": 17,
-      "attacks": 0
+      "attacks": 2
     },
     {
       "tag": "#GCY2LY0GG",
@@ -229,7 +229,7 @@
       "name": "mamali.topol",
       "th": 13,
       "pos": 13,
-      "attacks": 0
+      "attacks": 2
     },
     {
       "tag": "#90GPGJQRJ",
@@ -313,7 +313,7 @@
       "name": "CHALLENGER",
       "th": 13,
       "pos": 10,
-      "attacks": 0
+      "attacks": 2
     },
     {
       "tag": "#RYVCRVR88",
@@ -358,6 +358,6 @@
       "attacks": 0
     }
   ],
-  "at": "2026-12-26T19:12:47.633Z",
+  "at": "2026-12-26T22:54:47.638Z",
   "source": "currentwar"
 }

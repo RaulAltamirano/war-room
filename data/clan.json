@@ -16,7 +16,7 @@
   },
   "clanLevel": 8,
   "clanPoints": 28300,
-  "clanBuilderBasePoints": 17259,
+  "clanBuilderBasePoints": 17282,
   "clanCapitalPoints": 1171,
   "capitalLeague": {
     "id": 85000005,
@@ -49,7 +49,7 @@
         "id": 105000025,
         "name": "Titan League 25"
       },
-      "trophies": 587,
+      "trophies": 596,
       "builderBaseTrophies": 3073,
       "clanRank": 1,
       "previousClanRank": 1,
@@ -175,7 +175,7 @@
       "name": "Abrasive7X",
       "role": "coLeader",
       "townHallLevel": 13,
-      "expLevel": 111,
+      "expLevel": 112,
       "league": {
         "id": 29000000,
         "name": "Unranked"
@@ -184,8 +184,8 @@
         "id": 105000017,
         "name": "Witch League 17"
       },
-      "trophies": 156,
-      "builderBaseTrophies": 1206,
+      "trophies": 190,
+      "builderBaseTrophies": 1296,
       "clanRank": 4,
       "previousClanRank": 4,
       "donations": 393,
@@ -304,7 +304,7 @@
       "clanRank": 7,
       "previousClanRank": 7,
       "donations": 99,
-      "donationsReceived": 93,
+      "donationsReceived": 95,
       "playerHouse": {
         "elements": [
           {
@@ -508,7 +508,7 @@
       "builderBaseTrophies": 2390,
       "clanRank": 12,
       "previousClanRank": 12,
-      "donations": 1049,
+      "donations": 1051,
       "donationsReceived": 808,
       "builderBaseLeague": {
         "id": 44000021,
@@ -1090,7 +1090,7 @@
       "name": "..::RAMIRO::..",
       "role": "member",
       "townHallLevel": 11,
-      "expLevel": 122,
+      "expLevel": 123,
       "league": {
         "id": 29000000,
         "name": "Unranked"

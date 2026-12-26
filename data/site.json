@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T19:12:47Z",
+  "generatedAt": "2026-12-26T22:54:47Z",
   "clan": {
     "name": "clandestinos",
     "level": 8,
@@ -12,7 +12,7 @@
     "league": "Oro III",
     "capLeague": "Plata II",
     "trophies": 28300,
-    "builder": 17259,
+    "builder": 17282,
     "capital": 1171,
     "members": 27,
     "freq": "Siempre",
@@ -90,10 +90,10 @@
       "Abrasive7X",
       "C",
       13,
-      111,
+      112,
       393,
       1638,
-      1206
+      1296
     ],
     [
       "xlMURDOClx",
@@ -119,7 +119,7 @@
       14,
       149,
       99,
-      93,
+      95,
       2473
     ],
     [
@@ -163,7 +163,7 @@
       "C",
       13,
       150,
-      1049,
+      1051,
       808,
       2390
     ],
@@ -297,7 +297,7 @@
       "..::RAMIRO::..",
       "M",
       11,
-      122,
+      123,
       0,
       201,
       1791
@@ -18069,7 +18069,7 @@
         "name": "jhon cna",
         "th": 11,
         "pos": 23,
-        "attacks": 0
+        "attacks": 2
       },
       {
         "tag": "#GP2PGPUVJ",
@@ -18239,7 +18239,7 @@
         "name": "viking",
         "th": 12,
         "pos": 17,
-        "attacks": 0
+        "attacks": 2
       },
       {
         "tag": "#GCY2LY0GG",
@@ -18253,7 +18253,7 @@
         "name": "mamali.topol",
         "th": 13,
         "pos": 13,
-        "attacks": 0
+        "attacks": 2
       },
       {
         "tag": "#90GPGJQRJ",
@@ -18337,7 +18337,7 @@
         "name": "CHALLENGER",
         "th": 13,
         "pos": 10,
-        "attacks": 0
+        "attacks": 2
       },
       {
         "tag": "#RYVCRVR88",
@@ -18382,7 +18382,7 @@
         "attacks": 0
       }
     ],
-    "at": "2026-12-26T19:12:47.633Z",
+    "at": "2026-12-26T22:54:47.638Z",
     "source": "currentwar"
   }
 }
