@@ -17,14 +17,14 @@
       "name": "xlMURDOClx",
       "th": 15,
       "pos": 6,
-      "attacks": 0
+      "attacks": 2
     },
     {
       "tag": "#GYR2UVLVP",
       "name": "trueno⚡️",
       "th": 11,
       "pos": 21,
-      "attacks": 0
+      "attacks": 1
     },
     {
       "tag": "#2VL98GPGU",
@@ -73,7 +73,7 @@
       "name": "Lăn̈cəløt",
       "th": 9,
       "pos": 24,
-      "attacks": 0
+      "attacks": 2
     },
     {
       "tag": "#G09LQLJV0",
@@ -94,14 +94,14 @@
       "name": "cozo 2000",
       "th": 12,
       "pos": 14,
-      "attacks": 0
+      "attacks": 1
     },
     {
       "tag": "#8VJYRRGQ",
       "name": "..::MURDOC::..",
       "th": 17,
       "pos": 1,
-      "attacks": 0
+      "attacks": 2
     },
     {
       "tag": "#8VCYYPVLU",
@@ -115,21 +115,21 @@
       "name": "Lightwood",
       "th": 14,
       "pos": 7,
-      "attacks": 0
+      "attacks": 2
     },
     {
       "tag": "#R2ULCJ0J8",
       "name": "demiur",
       "th": 12,
       "pos": 15,
-      "attacks": 0
+      "attacks": 2
     },
     {
       "tag": "#QV20QPJGR",
       "name": "Casdo",
       "th": 12,
       "pos": 16,
-      "attacks": 0
+      "attacks": 2
     },
     {
       "tag": "#RP9GQGP9R",
@@ -171,7 +171,7 @@
       "name": "murdoc",
       "th": 13,
       "pos": 12,
-      "attacks": 0
+      "attacks": 2
     },
     {
       "tag": "#G92R92J98",
@@ -358,6 +358,6 @@
       "attacks": 0
     }
   ],
-  "at": "2026-12-26T22:54:47.638Z",
+  "at": "2026-12-27T02:07:26.881Z",
   "source": "currentwar"
 }
