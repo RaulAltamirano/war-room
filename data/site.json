@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T09:06:14Z",
+  "generatedAt": "2026-12-27T16:25:44Z",
   "clan": {
     "name": "clandestinos",
     "level": 8,
@@ -64,7 +64,7 @@
       "C",
       17,
       217,
-      1960,
+      2037,
       0,
       3073
     ],
@@ -91,8 +91,8 @@
       "C",
       13,
       112,
-      434,
-      1638,
+      475,
+      1839,
       1296
     ],
     [
@@ -145,8 +145,8 @@
       "E",
       12,
       131,
-      592,
-      502,
+      716,
+      543,
       1439
     ],
     [
@@ -180,7 +180,7 @@
       "KOLET",
       "M",
       11,
-      82,
+      83,
       0,
       0,
       1146
@@ -207,7 +207,7 @@
       "demiur",
       "M",
       12,
-      93,
+      94,
       74,
       0,
       1686
@@ -18083,7 +18083,7 @@
         "name": "KOLET",
         "th": 11,
         "pos": 19,
-        "attacks": 0
+        "attacks": 1
       },
       {
         "tag": "#QCCVGR9P0",
@@ -18218,7 +18218,7 @@
         "name": "Ghaem",
         "th": 11,
         "pos": 20,
-        "attacks": 0
+        "attacks": 1
       },
       {
         "tag": "#GLC9LL8G2",
@@ -18316,21 +18316,21 @@
         "name": "sami007",
         "th": 16,
         "pos": 4,
-        "attacks": 0
+        "attacks": 2
       },
       {
         "tag": "#QPRV0C89L",
         "name": "mahdi",
         "th": 17,
         "pos": 5,
-        "attacks": 0
+        "attacks": 2
       },
       {
         "tag": "#QUJ9V8UUC",
         "name": "punishir",
         "th": 11,
         "pos": 19,
-        "attacks": 0
+        "attacks": 2
       },
       {
         "tag": "#QVCLVQ299",
@@ -18344,21 +18344,21 @@
         "name": "Rasta",
         "th": 9,
         "pos": 22,
-        "attacks": 0
+        "attacks": 2
       },
       {
         "tag": "#YCYGGPJRQ",
         "name": "Erfan..",
         "th": 16,
         "pos": 2,
-        "attacks": 0
+        "attacks": 2
       },
       {
         "tag": "#YV282CUCU",
         "name": "Amirhossein",
         "th": 14,
         "pos": 8,
-        "attacks": 0
+        "attacks": 1
       },
       {
         "tag": "#QYGR0VUQR",
@@ -18372,17 +18372,17 @@
         "name": "abol",
         "th": 12,
         "pos": 14,
-        "attacks": 0
+        "attacks": 2
       },
       {
         "tag": "#R08CY028Y",
         "name": "Sed Abbas",
         "th": 13,
         "pos": 9,
-        "attacks": 1
+        "attacks": 2
       }
     ],
-    "at": "2026-12-27T09:06:14.639Z",
+    "at": "2026-12-27T16:25:44.423Z",
     "source": "currentwar"
   }
 }

@@ -53,7 +53,7 @@
       "builderBaseTrophies": 3073,
       "clanRank": 1,
       "previousClanRank": 1,
-      "donations": 1960,
+      "donations": 2037,
       "donationsReceived": 0,
       "playerHouse": {
         "elements": [
@@ -184,12 +184,12 @@
         "id": 105000017,
         "name": "Witch League 17"
       },
-      "trophies": 190,
+      "trophies": 260,
       "builderBaseTrophies": 1296,
       "clanRank": 4,
       "previousClanRank": 4,
-      "donations": 434,
-      "donationsReceived": 1638,
+      "donations": 475,
+      "donationsReceived": 1839,
       "builderBaseLeague": {
         "id": 44000012,
         "name": "Stone League III"
@@ -434,12 +434,12 @@
         "id": 105000011,
         "name": "Wizard League 11"
       },
-      "trophies": 246,
+      "trophies": 337,
       "builderBaseTrophies": 1439,
       "clanRank": 10,
       "previousClanRank": 10,
-      "donations": 592,
-      "donationsReceived": 502,
+      "donations": 716,
+      "donationsReceived": 543,
       "builderBaseLeague": {
         "id": 44000014,
         "name": "Stone League I"
@@ -459,7 +459,7 @@
         "id": 105000011,
         "name": "Wizard League 11"
       },
-      "trophies": 168,
+      "trophies": 178,
       "builderBaseTrophies": 1858,
       "clanRank": 11,
       "previousClanRank": 11,
@@ -545,7 +545,7 @@
       "name": "KOLET",
       "role": "member",
       "townHallLevel": 11,
-      "expLevel": 82,
+      "expLevel": 83,
       "league": {
         "id": 29000000,
         "name": "Unranked"
@@ -680,7 +680,7 @@
       "name": "demiur",
       "role": "member",
       "townHallLevel": 12,
-      "expLevel": 93,
+      "expLevel": 94,
       "league": {
         "id": 29000000,
         "name": "Unranked"
