@@ -16,7 +16,7 @@
   },
   "clanLevel": 8,
   "clanPoints": 28300,
-  "clanBuilderBasePoints": 17282,
+  "clanBuilderBasePoints": 17284,
   "clanCapitalPoints": 1171,
   "capitalLeague": {
     "id": 85000005,
@@ -53,7 +53,7 @@
       "builderBaseTrophies": 3073,
       "clanRank": 1,
       "previousClanRank": 1,
-      "donations": 1900,
+      "donations": 1960,
       "donationsReceived": 0,
       "playerHouse": {
         "elements": [
@@ -94,7 +94,7 @@
         "id": 105000021,
         "name": "Golem League 21"
       },
-      "trophies": 29,
+      "trophies": 45,
       "builderBaseTrophies": 3188,
       "clanRank": 2,
       "previousClanRank": 2,
@@ -140,11 +140,11 @@
         "name": "Golem League 21"
       },
       "trophies": 0,
-      "builderBaseTrophies": 2522,
+      "builderBaseTrophies": 2523,
       "clanRank": 3,
       "previousClanRank": 3,
       "donations": 1916,
-      "donationsReceived": 1229,
+      "donationsReceived": 1489,
       "playerHouse": {
         "elements": [
           {
@@ -188,7 +188,7 @@
       "builderBaseTrophies": 1296,
       "clanRank": 4,
       "previousClanRank": 4,
-      "donations": 393,
+      "donations": 434,
       "donationsReceived": 1638,
       "builderBaseLeague": {
         "id": 44000012,
@@ -393,7 +393,7 @@
       "builderBaseTrophies": 1860,
       "clanRank": 9,
       "previousClanRank": 9,
-      "donations": 636,
+      "donations": 786,
       "donationsReceived": 482,
       "playerHouse": {
         "elements": [
@@ -437,9 +437,9 @@
       "trophies": 246,
       "builderBaseTrophies": 1439,
       "clanRank": 10,
-      "previousClanRank": 11,
+      "previousClanRank": 10,
       "donations": 592,
-      "donationsReceived": 461,
+      "donationsReceived": 502,
       "builderBaseLeague": {
         "id": 44000014,
         "name": "Stone League I"
@@ -462,7 +462,7 @@
       "trophies": 168,
       "builderBaseTrophies": 1858,
       "clanRank": 11,
-      "previousClanRank": 10,
+      "previousClanRank": 11,
       "donations": 0,
       "donationsReceived": 0,
       "playerHouse": {
@@ -520,7 +520,7 @@
       "name": "murdoc",
       "role": "member",
       "townHallLevel": 13,
-      "expLevel": 76,
+      "expLevel": 77,
       "league": {
         "id": 29000000,
         "name": "Unranked"
@@ -530,10 +530,10 @@
         "name": "Wizard League 11"
       },
       "trophies": 0,
-      "builderBaseTrophies": 281,
+      "builderBaseTrophies": 295,
       "clanRank": 13,
       "previousClanRank": 13,
-      "donations": 45,
+      "donations": 95,
       "donationsReceived": 0,
       "builderBaseLeague": {
         "id": 44000002,

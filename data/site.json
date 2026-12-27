@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T02:07:26Z",
+  "generatedAt": "2026-12-27T09:06:14Z",
   "clan": {
     "name": "clandestinos",
     "level": 8,
@@ -12,7 +12,7 @@
     "league": "Oro III",
     "capLeague": "Plata II",
     "trophies": 28300,
-    "builder": 17282,
+    "builder": 17284,
     "capital": 1171,
     "members": 27,
     "freq": "Siempre",
@@ -64,7 +64,7 @@
       "C",
       17,
       217,
-      1900,
+      1960,
       0,
       3073
     ],
@@ -83,15 +83,15 @@
       16,
       218,
       1916,
-      1229,
-      2522
+      1489,
+      2523
     ],
     [
       "Abrasive7X",
       "C",
       13,
       112,
-      393,
+      434,
       1638,
       1296
     ],
@@ -136,7 +136,7 @@
       "M",
       14,
       166,
-      636,
+      786,
       482,
       1860
     ],
@@ -146,7 +146,7 @@
       12,
       131,
       592,
-      461,
+      502,
       1439
     ],
     [
@@ -171,10 +171,10 @@
       "murdoc",
       "M",
       13,
-      76,
-      45,
+      77,
+      95,
       0,
-      281
+      295
     ],
     [
       "KOLET",
@@ -18062,7 +18062,7 @@
         "name": "Meliodas",
         "th": 16,
         "pos": 3,
-        "attacks": 0
+        "attacks": 2
       },
       {
         "tag": "#R820CCYQ0",
@@ -18111,7 +18111,7 @@
         "name": "ZackyB",
         "th": 12,
         "pos": 18,
-        "attacks": 0
+        "attacks": 2
       },
       {
         "tag": "#LY9J99L9G",
@@ -18167,14 +18167,14 @@
         "name": "Brandon2.0 07",
         "th": 12,
         "pos": 13,
-        "attacks": 0
+        "attacks": 2
       },
       {
         "tag": "#Q02JR2JYV",
         "name": "Abrasive7X",
         "th": 13,
         "pos": 11,
-        "attacks": 0
+        "attacks": 2
       },
       {
         "tag": "#2PJGU2YGJ",
@@ -18379,10 +18379,10 @@
         "name": "Sed Abbas",
         "th": 13,
         "pos": 9,
-        "attacks": 0
+        "attacks": 1
       }
     ],
-    "at": "2026-12-27T02:07:26.881Z",
+    "at": "2026-12-27T09:06:14.639Z",
     "source": "currentwar"
   }
 }
