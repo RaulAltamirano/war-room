@@ -16,7 +16,7 @@
   },
   "clanLevel": 8,
   "clanPoints": 28300,
-  "clanBuilderBasePoints": 17284,
+  "clanBuilderBasePoints": 17310,
   "clanCapitalPoints": 1171,
   "capitalLeague": {
     "id": 85000005,
@@ -24,8 +24,8 @@
   },
   "requiredTrophies": 200,
   "warFrequency": "always",
-  "warWinStreak": 2,
-  "warWins": 25,
+  "warWinStreak": 3,
+  "warWins": 26,
   "warTies": 1,
   "warLosses": 29,
   "isWarLogPublic": true,
@@ -98,8 +98,8 @@
       "builderBaseTrophies": 3188,
       "clanRank": 2,
       "previousClanRank": 2,
-      "donations": 1485,
-      "donationsReceived": 640,
+      "donations": 1710,
+      "donationsReceived": 773,
       "playerHouse": {
         "elements": [
           {
@@ -245,7 +245,7 @@
       "name": "Pete Zahut",
       "role": "admin",
       "townHallLevel": 15,
-      "expLevel": 140,
+      "expLevel": 141,
       "league": {
         "id": 29000000,
         "name": "Unranked"
@@ -258,8 +258,8 @@
       "builderBaseTrophies": 2556,
       "clanRank": 6,
       "previousClanRank": 6,
-      "donations": 588,
-      "donationsReceived": 1108,
+      "donations": 721,
+      "donationsReceived": 1262,
       "playerHouse": {
         "elements": [
           {
@@ -439,7 +439,7 @@
       "clanRank": 10,
       "previousClanRank": 10,
       "donations": 716,
-      "donationsReceived": 543,
+      "donationsReceived": 614,
       "builderBaseLeague": {
         "id": 44000014,
         "name": "Stone League I"
@@ -600,7 +600,7 @@
         "name": "Wizard League 10"
       },
       "trophies": 0,
-      "builderBaseTrophies": 2199,
+      "builderBaseTrophies": 2251,
       "clanRank": 15,
       "previousClanRank": 15,
       "donations": 29,
@@ -626,8 +626,8 @@
         ]
       },
       "builderBaseLeague": {
-        "id": 44000020,
-        "name": "Brass League III"
+        "id": 44000021,
+        "name": "Brass League II"
       }
     },
     {
