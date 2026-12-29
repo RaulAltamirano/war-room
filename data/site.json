@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T01:33:04Z",
+  "generatedAt": "2026-12-29T08:56:27Z",
   "clan": {
     "name": "clandestinos",
     "level": 8,
@@ -12,7 +12,7 @@
     "league": "Oro III",
     "capLeague": "Plata II",
     "trophies": 28650,
-    "builder": 17301,
+    "builder": 17304,
     "capital": 1180,
     "members": 27,
     "freq": "Siempre",
@@ -64,7 +64,7 @@
       "C",
       17,
       217,
-      0,
+      42,
       0,
       3073
     ],
@@ -146,7 +146,7 @@
       12,
       131,
       0,
-      0,
+      42,
       1439
     ],
     [
@@ -183,7 +183,7 @@
       83,
       0,
       0,
-      1146
+      1168
     ],
     [
       "cozo 2000",
@@ -18810,7 +18810,7 @@
   ],
   "activeWar": {
     "state": "warEnded",
-    "at": "2026-12-29T01:33:04.399Z",
+    "at": "2026-12-29T08:56:27.186Z",
     "source": "none"
   }
 }

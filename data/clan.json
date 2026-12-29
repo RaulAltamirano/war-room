@@ -16,7 +16,7 @@
   },
   "clanLevel": 8,
   "clanPoints": 28650,
-  "clanBuilderBasePoints": 17301,
+  "clanBuilderBasePoints": 17304,
   "clanCapitalPoints": 1180,
   "capitalLeague": {
     "id": 85000005,
@@ -53,7 +53,7 @@
       "builderBaseTrophies": 3073,
       "clanRank": 1,
       "previousClanRank": 1,
-      "donations": 0,
+      "donations": 42,
       "donationsReceived": 0,
       "playerHouse": {
         "elements": [
@@ -97,7 +97,7 @@
       "trophies": 0,
       "builderBaseTrophies": 2523,
       "clanRank": 2,
-      "previousClanRank": 3,
+      "previousClanRank": 2,
       "donations": 139,
       "donationsReceived": 101,
       "playerHouse": {
@@ -142,7 +142,7 @@
       "trophies": 0,
       "builderBaseTrophies": 3188,
       "clanRank": 3,
-      "previousClanRank": 2,
+      "previousClanRank": 3,
       "donations": 0,
       "donationsReceived": 0,
       "playerHouse": {
@@ -439,7 +439,7 @@
       "clanRank": 10,
       "previousClanRank": 10,
       "donations": 0,
-      "donationsReceived": 0,
+      "donationsReceived": 42,
       "builderBaseLeague": {
         "id": 44000014,
         "name": "Stone League I"
@@ -462,7 +462,7 @@
       "trophies": 150,
       "builderBaseTrophies": 1858,
       "clanRank": 11,
-      "previousClanRank": 11,
+      "previousClanRank": 12,
       "donations": 0,
       "donationsReceived": 0,
       "playerHouse": {
@@ -507,7 +507,7 @@
       "trophies": 0,
       "builderBaseTrophies": 2390,
       "clanRank": 12,
-      "previousClanRank": 12,
+      "previousClanRank": 11,
       "donations": 0,
       "donationsReceived": 0,
       "builderBaseLeague": {
@@ -555,7 +555,7 @@
         "name": "Wizard League 10"
       },
       "trophies": 0,
-      "builderBaseTrophies": 1146,
+      "builderBaseTrophies": 1168,
       "clanRank": 14,
       "previousClanRank": 14,
       "donations": 0,
