@@ -16,7 +16,7 @@
   },
   "clanLevel": 8,
   "clanPoints": 28650,
-  "clanBuilderBasePoints": 17304,
+  "clanBuilderBasePoints": 17331,
   "clanCapitalPoints": 1180,
   "capitalLeague": {
     "id": 85000005,
@@ -40,7 +40,7 @@
       "name": "..::MURDOC::..",
       "role": "coLeader",
       "townHallLevel": 17,
-      "expLevel": 217,
+      "expLevel": 218,
       "league": {
         "id": 29000000,
         "name": "Unranked"
@@ -460,7 +460,7 @@
         "name": "Wizard League 11"
       },
       "trophies": 150,
-      "builderBaseTrophies": 1858,
+      "builderBaseTrophies": 1802,
       "clanRank": 11,
       "previousClanRank": 12,
       "donations": 0,
@@ -541,51 +541,6 @@
       }
     },
     {
-      "tag": "#GPYCLGLGG",
-      "name": "KOLET",
-      "role": "member",
-      "townHallLevel": 11,
-      "expLevel": 83,
-      "league": {
-        "id": 29000000,
-        "name": "Unranked"
-      },
-      "leagueTier": {
-        "id": 105000010,
-        "name": "Wizard League 10"
-      },
-      "trophies": 0,
-      "builderBaseTrophies": 1168,
-      "clanRank": 14,
-      "previousClanRank": 14,
-      "donations": 0,
-      "donationsReceived": 0,
-      "playerHouse": {
-        "elements": [
-          {
-            "type": "ground",
-            "id": 82000000
-          },
-          {
-            "type": "walls",
-            "id": 82000048
-          },
-          {
-            "type": "roof",
-            "id": 82000009
-          },
-          {
-            "type": "decoration",
-            "id": 82000058
-          }
-        ]
-      },
-      "builderBaseLeague": {
-        "id": 44000011,
-        "name": "Stone League IV"
-      }
-    },
-    {
       "tag": "#LY9J99L9G",
       "name": "cozo 2000",
       "role": "admin",
@@ -599,9 +554,9 @@
         "id": 105000010,
         "name": "Wizard League 10"
       },
-      "trophies": 0,
-      "builderBaseTrophies": 2281,
-      "clanRank": 15,
+      "trophies": 26,
+      "builderBaseTrophies": 2363,
+      "clanRank": 14,
       "previousClanRank": 15,
       "donations": 0,
       "donationsReceived": 0,
@@ -628,6 +583,51 @@
       "builderBaseLeague": {
         "id": 44000021,
         "name": "Brass League II"
+      }
+    },
+    {
+      "tag": "#GPYCLGLGG",
+      "name": "KOLET",
+      "role": "member",
+      "townHallLevel": 11,
+      "expLevel": 83,
+      "league": {
+        "id": 29000000,
+        "name": "Unranked"
+      },
+      "leagueTier": {
+        "id": 105000010,
+        "name": "Wizard League 10"
+      },
+      "trophies": 0,
+      "builderBaseTrophies": 1168,
+      "clanRank": 15,
+      "previousClanRank": 14,
+      "donations": 0,
+      "donationsReceived": 0,
+      "playerHouse": {
+        "elements": [
+          {
+            "type": "ground",
+            "id": 82000000
+          },
+          {
+            "type": "walls",
+            "id": 82000048
+          },
+          {
+            "type": "roof",
+            "id": 82000009
+          },
+          {
+            "type": "decoration",
+            "id": 82000058
+          }
+        ]
+      },
+      "builderBaseLeague": {
+        "id": 44000011,
+        "name": "Stone League IV"
       }
     },
     {
@@ -1020,7 +1020,7 @@
       "name": "Nicolás",
       "role": "admin",
       "townHallLevel": 15,
-      "expLevel": 155,
+      "expLevel": 156,
       "league": {
         "id": 29000000,
         "name": "Unranked"
