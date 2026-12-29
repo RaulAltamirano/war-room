@@ -196,51 +196,6 @@
       }
     },
     {
-      "tag": "#Y0PPGVQL2",
-      "name": "xlMURDOClx",
-      "role": "member",
-      "townHallLevel": 15,
-      "expLevel": 155,
-      "league": {
-        "id": 29000000,
-        "name": "Unranked"
-      },
-      "leagueTier": {
-        "id": 105000017,
-        "name": "Witch League 17"
-      },
-      "trophies": 0,
-      "builderBaseTrophies": 2573,
-      "clanRank": 5,
-      "previousClanRank": 5,
-      "donations": 0,
-      "donationsReceived": 0,
-      "playerHouse": {
-        "elements": [
-          {
-            "type": "ground",
-            "id": 82000001
-          },
-          {
-            "type": "walls",
-            "id": 82000053
-          },
-          {
-            "type": "roof",
-            "id": 82000017
-          },
-          {
-            "type": "decoration",
-            "id": 82000062
-          }
-        ]
-      },
-      "builderBaseLeague": {
-        "id": 44000022,
-        "name": "Brass League I"
-      }
-    },
-    {
       "tag": "#GP2PGPUVJ",
       "name": "Pete Zahut",
       "role": "admin",
@@ -254,9 +209,9 @@
         "id": 105000017,
         "name": "Witch League 17"
       },
-      "trophies": 0,
+      "trophies": 30,
       "builderBaseTrophies": 2556,
-      "clanRank": 6,
+      "clanRank": 5,
       "previousClanRank": 6,
       "donations": 0,
       "donationsReceived": 0,
@@ -277,6 +232,51 @@
           {
             "type": "decoration",
             "id": 82000064
+          }
+        ]
+      },
+      "builderBaseLeague": {
+        "id": 44000022,
+        "name": "Brass League I"
+      }
+    },
+    {
+      "tag": "#Y0PPGVQL2",
+      "name": "xlMURDOClx",
+      "role": "member",
+      "townHallLevel": 15,
+      "expLevel": 155,
+      "league": {
+        "id": 29000000,
+        "name": "Unranked"
+      },
+      "leagueTier": {
+        "id": 105000017,
+        "name": "Witch League 17"
+      },
+      "trophies": 0,
+      "builderBaseTrophies": 2573,
+      "clanRank": 6,
+      "previousClanRank": 5,
+      "donations": 0,
+      "donationsReceived": 0,
+      "playerHouse": {
+        "elements": [
+          {
+            "type": "ground",
+            "id": 82000001
+          },
+          {
+            "type": "walls",
+            "id": 82000053
+          },
+          {
+            "type": "roof",
+            "id": 82000017
+          },
+          {
+            "type": "decoration",
+            "id": 82000062
           }
         ]
       },
@@ -446,36 +446,11 @@
       }
     },
     {
-      "tag": "#2VL98GPGU",
-      "name": "ⓟⓐⓒⓜⓐⓝ",
-      "role": "coLeader",
-      "townHallLevel": 13,
-      "expLevel": 150,
-      "league": {
-        "id": 29000000,
-        "name": "Unranked"
-      },
-      "leagueTier": {
-        "id": 105000011,
-        "name": "Wizard League 11"
-      },
-      "trophies": 0,
-      "builderBaseTrophies": 2390,
-      "clanRank": 11,
-      "previousClanRank": 12,
-      "donations": 0,
-      "donationsReceived": 0,
-      "builderBaseLeague": {
-        "id": 44000021,
-        "name": "Brass League II"
-      }
-    },
-    {
       "tag": "#QV20QPJGR",
       "name": "Casdo",
       "role": "member",
       "townHallLevel": 12,
-      "expLevel": 85,
+      "expLevel": 87,
       "league": {
         "id": 29000000,
         "name": "Unranked"
@@ -484,9 +459,9 @@
         "id": 105000011,
         "name": "Wizard League 11"
       },
-      "trophies": 0,
+      "trophies": 150,
       "builderBaseTrophies": 1858,
-      "clanRank": 12,
+      "clanRank": 11,
       "previousClanRank": 11,
       "donations": 0,
       "donationsReceived": 0,
@@ -513,6 +488,31 @@
       "builderBaseLeague": {
         "id": 44000018,
         "name": "Copper League II"
+      }
+    },
+    {
+      "tag": "#2VL98GPGU",
+      "name": "ⓟⓐⓒⓜⓐⓝ",
+      "role": "coLeader",
+      "townHallLevel": 13,
+      "expLevel": 150,
+      "league": {
+        "id": 29000000,
+        "name": "Unranked"
+      },
+      "leagueTier": {
+        "id": 105000011,
+        "name": "Wizard League 11"
+      },
+      "trophies": 0,
+      "builderBaseTrophies": 2390,
+      "clanRank": 12,
+      "previousClanRank": 12,
+      "donations": 0,
+      "donationsReceived": 0,
+      "builderBaseLeague": {
+        "id": 44000021,
+        "name": "Brass League II"
       }
     },
     {
