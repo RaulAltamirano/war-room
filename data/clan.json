@@ -245,7 +245,7 @@
       "name": "xlMURDOClx",
       "role": "member",
       "townHallLevel": 15,
-      "expLevel": 155,
+      "expLevel": 156,
       "league": {
         "id": 29000000,
         "name": "Unranked"
@@ -450,7 +450,7 @@
       "name": "Casdo",
       "role": "member",
       "townHallLevel": 12,
-      "expLevel": 87,
+      "expLevel": 88,
       "league": {
         "id": 29000000,
         "name": "Unranked"
@@ -459,7 +459,7 @@
         "id": 105000011,
         "name": "Wizard League 11"
       },
-      "trophies": 166,
+      "trophies": 187,
       "builderBaseTrophies": 1745,
       "clanRank": 11,
       "previousClanRank": 11,
@@ -557,7 +557,7 @@
       "trophies": 55,
       "builderBaseTrophies": 2363,
       "clanRank": 14,
-      "previousClanRank": 15,
+      "previousClanRank": 14,
       "donations": 0,
       "donationsReceived": 0,
       "playerHouse": {
@@ -602,7 +602,7 @@
       "trophies": 0,
       "builderBaseTrophies": 1168,
       "clanRank": 15,
-      "previousClanRank": 14,
+      "previousClanRank": 15,
       "donations": 0,
       "donationsReceived": 0,
       "playerHouse": {
