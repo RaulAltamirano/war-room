@@ -1,7 +1,7 @@
 {
   "tag": "#2RGC02RYC",
   "name": "clandestinos",
-  "type": "inviteOnly",
+  "type": "open",
   "description": "Bienvenidos todos y todas 💞 es un placer invitarles a nuestro clan donde todos son bienvenidos y poder competir juntos 💞😻",
   "location": {
     "id": 32000006,
@@ -209,7 +209,7 @@
         "id": 105000017,
         "name": "Witch League 17"
       },
-      "trophies": 57,
+      "trophies": 78,
       "builderBaseTrophies": 2556,
       "clanRank": 5,
       "previousClanRank": 5,
@@ -258,7 +258,7 @@
       "builderBaseTrophies": 2573,
       "clanRank": 6,
       "previousClanRank": 6,
-      "donations": 0,
+      "donations": 40,
       "donationsReceived": 0,
       "playerHouse": {
         "elements": [
@@ -439,7 +439,7 @@
       "clanRank": 10,
       "previousClanRank": 10,
       "donations": 0,
-      "donationsReceived": 42,
+      "donationsReceived": 82,
       "builderBaseLeague": {
         "id": 44000014,
         "name": "Stone League I"
@@ -680,7 +680,7 @@
       "name": "demiur",
       "role": "member",
       "townHallLevel": 12,
-      "expLevel": 94,
+      "expLevel": 95,
       "league": {
         "id": 29000000,
         "name": "Unranked"
@@ -1121,12 +1121,12 @@
       "name": "Clan Games"
     },
     {
-      "id": 56000008,
-      "name": "Farming"
+      "id": 56000009,
+      "name": "Donations"
     }
   ],
   "requiredBuilderBaseTrophies": 0,
-  "requiredTownhallLevel": 9,
+  "requiredTownhallLevel": 11,
   "requiredLeagueTier": {
     "id": 105000004,
     "name": "Barbarian League 4"
