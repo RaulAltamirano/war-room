@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T18:19:39Z",
+  "generatedAt": "2026-12-30T23:51:34Z",
   "clan": {
     "name": "clandestinos",
     "level": 8,
@@ -12,7 +12,7 @@
     "league": "Oro III",
     "capLeague": "Plata II",
     "trophies": 28650,
-    "builder": 17317,
+    "builder": 17323,
     "capital": 1180,
     "members": 27,
     "freq": "Siempre",
@@ -183,7 +183,7 @@
       102,
       0,
       0,
-      2363
+      2375
     ],
     [
       "KOLET",
@@ -18810,7 +18810,7 @@
   ],
   "activeWar": {
     "state": "warEnded",
-    "at": "2026-12-30T18:19:39.907Z",
+    "at": "2026-12-30T23:51:34.714Z",
     "source": "none"
   }
 }

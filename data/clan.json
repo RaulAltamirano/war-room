@@ -16,7 +16,7 @@
   },
   "clanLevel": 8,
   "clanPoints": 28650,
-  "clanBuilderBasePoints": 17317,
+  "clanBuilderBasePoints": 17323,
   "clanCapitalPoints": 1180,
   "capitalLeague": {
     "id": 85000005,
@@ -49,7 +49,7 @@
         "id": 105000026,
         "name": "Titan League 26"
       },
-      "trophies": 28,
+      "trophies": 483,
       "builderBaseTrophies": 3073,
       "clanRank": 1,
       "previousClanRank": 1,
@@ -555,7 +555,7 @@
         "name": "Wizard League 10"
       },
       "trophies": 55,
-      "builderBaseTrophies": 2363,
+      "builderBaseTrophies": 2375,
       "clanRank": 14,
       "previousClanRank": 14,
       "donations": 0,
