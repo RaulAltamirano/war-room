@@ -16,7 +16,7 @@
   },
   "clanLevel": 8,
   "clanPoints": 28650,
-  "clanBuilderBasePoints": 17315,
+  "clanBuilderBasePoints": 17317,
   "clanCapitalPoints": 1180,
   "capitalLeague": {
     "id": 85000005,
@@ -434,7 +434,7 @@
         "id": 105000012,
         "name": "Wizard League 12"
       },
-      "trophies": 0,
+      "trophies": 18,
       "builderBaseTrophies": 1439,
       "clanRank": 10,
       "previousClanRank": 10,
@@ -460,7 +460,7 @@
         "name": "Wizard League 11"
       },
       "trophies": 166,
-      "builderBaseTrophies": 1736,
+      "builderBaseTrophies": 1745,
       "clanRank": 11,
       "previousClanRank": 11,
       "donations": 0,
