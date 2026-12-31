@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T23:51:34Z",
+  "generatedAt": "2026-12-31T04:20:54Z",
   "clan": {
     "name": "clandestinos",
     "level": 8,
@@ -18810,7 +18810,7 @@
   ],
   "activeWar": {
     "state": "warEnded",
-    "at": "2026-12-30T23:51:34.714Z",
+    "at": "2026-12-31T04:20:54.440Z",
     "source": "none"
   }
 }
