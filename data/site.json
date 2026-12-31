@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T12:34:20Z",
+  "generatedAt": "2026-12-31T20:19:24Z",
   "clan": {
     "name": "clandestinos",
     "level": 8,
@@ -12,7 +12,7 @@
     "league": "Oro III",
     "capLeague": "Plata II",
     "trophies": 28650,
-    "builder": 17358,
+    "builder": 17336,
     "capital": 1180,
     "members": 27,
     "freq": "Siempre",
@@ -90,7 +90,7 @@
       "Abrasive7X",
       "C",
       13,
-      112,
+      113,
       0,
       0,
       1342
@@ -119,7 +119,7 @@
       14,
       149,
       0,
-      0,
+      1,
       2473
     ],
     [
@@ -171,7 +171,7 @@
       "murdoc",
       "M",
       13,
-      77,
+      78,
       0,
       0,
       295
@@ -183,13 +183,13 @@
       103,
       0,
       0,
-      2375
+      2330
     ],
     [
       "KOLET",
       "M",
       11,
-      83,
+      84,
       0,
       0,
       1168
@@ -18809,8 +18809,296 @@
     }
   ],
   "activeWar": {
-    "state": "warEnded",
-    "at": "2026-12-31T12:34:20.689Z",
-    "source": "none"
+    "state": "preparation",
+    "teamSize": 20,
+    "attacksPerMember": 2,
+    "rival": "KBL",
+    "rivalTag": "#2JR0JUCPQ",
+    "us": [
+      {
+        "tag": "#QL2V8CYRU",
+        "name": "imparable",
+        "th": 14,
+        "pos": 8,
+        "attacks": 0
+      },
+      {
+        "tag": "#Y0PPGVQL2",
+        "name": "xlMURDOClx",
+        "th": 15,
+        "pos": 4,
+        "attacks": 0
+      },
+      {
+        "tag": "#2VL98GPGU",
+        "name": "ⓟⓐⓒⓜⓐⓝ",
+        "th": 13,
+        "pos": 9,
+        "attacks": 0
+      },
+      {
+        "tag": "#8ULYVJ09P",
+        "name": "Meliodas",
+        "th": 16,
+        "pos": 2,
+        "attacks": 0
+      },
+      {
+        "tag": "#R820CCYQ0",
+        "name": "jhon cna",
+        "th": 11,
+        "pos": 19,
+        "attacks": 0
+      },
+      {
+        "tag": "#GP2PGPUVJ",
+        "name": "Pete Zahut",
+        "th": 15,
+        "pos": 5,
+        "attacks": 0
+      },
+      {
+        "tag": "#GPYCLGLGG",
+        "name": "KOLET",
+        "th": 11,
+        "pos": 17,
+        "attacks": 0
+      },
+      {
+        "tag": "#QCCVGR9P0",
+        "name": "al 100%",
+        "th": 14,
+        "pos": 7,
+        "attacks": 0
+      },
+      {
+        "tag": "#R9RPQGVV9",
+        "name": "Lăn̈cəløt",
+        "th": 9,
+        "pos": 20,
+        "attacks": 0
+      },
+      {
+        "tag": "#QLJRGP2C9",
+        "name": "ZackyB",
+        "th": 12,
+        "pos": 16,
+        "attacks": 0
+      },
+      {
+        "tag": "#LY9J99L9G",
+        "name": "cozo 2000",
+        "th": 12,
+        "pos": 13,
+        "attacks": 0
+      },
+      {
+        "tag": "#8VJYRRGQ",
+        "name": "..::MURDOC::..",
+        "th": 17,
+        "pos": 1,
+        "attacks": 0
+      },
+      {
+        "tag": "#Y8RYV2000",
+        "name": "Lightwood",
+        "th": 14,
+        "pos": 6,
+        "attacks": 0
+      },
+      {
+        "tag": "#R2ULCJ0J8",
+        "name": "demiur",
+        "th": 12,
+        "pos": 14,
+        "attacks": 0
+      },
+      {
+        "tag": "#QV20QPJGR",
+        "name": "Casdo",
+        "th": 12,
+        "pos": 15,
+        "attacks": 0
+      },
+      {
+        "tag": "#YJ8VRVPY",
+        "name": "Brandon2.0 07",
+        "th": 12,
+        "pos": 12,
+        "attacks": 0
+      },
+      {
+        "tag": "#GGUV8U2LQ",
+        "name": "joshua",
+        "th": 11,
+        "pos": 18,
+        "attacks": 0
+      },
+      {
+        "tag": "#Q02JR2JYV",
+        "name": "Abrasive7X",
+        "th": 13,
+        "pos": 10,
+        "attacks": 0
+      },
+      {
+        "tag": "#Y9GU8QYYG",
+        "name": "kssto",
+        "th": 16,
+        "pos": 3,
+        "attacks": 0
+      },
+      {
+        "tag": "#G0CQCCQR9",
+        "name": "murdoc",
+        "th": 13,
+        "pos": 11,
+        "attacks": 0
+      }
+    ],
+    "them": [
+      {
+        "tag": "#LVY8U2CCP",
+        "name": "EMON``",
+        "th": 16,
+        "pos": 3,
+        "attacks": 0
+      },
+      {
+        "tag": "#G8LJCLPUC",
+        "name": "Clasher",
+        "th": 11,
+        "pos": 16,
+        "attacks": 0
+      },
+      {
+        "tag": "#GG0VG0VP0",
+        "name": "Atherna",
+        "th": 9,
+        "pos": 19,
+        "attacks": 0
+      },
+      {
+        "tag": "#R00LJPYGC",
+        "name": "Buyung 01",
+        "th": 14,
+        "pos": 7,
+        "attacks": 0
+      },
+      {
+        "tag": "#LCL9Y8UR8",
+        "name": "THE PUBLIC",
+        "th": 14,
+        "pos": 8,
+        "attacks": 0
+      },
+      {
+        "tag": "#YUPG8L82U",
+        "name": "`£MON•TMG•",
+        "th": 15,
+        "pos": 4,
+        "attacks": 0
+      },
+      {
+        "tag": "#LJ90CPCL8",
+        "name": "EMONN•",
+        "th": 16,
+        "pos": 2,
+        "attacks": 0
+      },
+      {
+        "tag": "#R8JJVY98Y",
+        "name": "Opn BO",
+        "th": 9,
+        "pos": 20,
+        "attacks": 0
+      },
+      {
+        "tag": "#QG9LUQJU0",
+        "name": "Garyy?.",
+        "th": 13,
+        "pos": 10,
+        "attacks": 0
+      },
+      {
+        "tag": "#GJ2Q9R02V",
+        "name": "sekumpul",
+        "th": 12,
+        "pos": 12,
+        "attacks": 0
+      },
+      {
+        "tag": "#LYC0UGJVL",
+        "name": "^•Emonn•^",
+        "th": 18,
+        "pos": 1,
+        "attacks": 0
+      },
+      {
+        "tag": "#GG0R88QLL",
+        "name": "Mbeledos",
+        "th": 10,
+        "pos": 17,
+        "attacks": 0
+      },
+      {
+        "tag": "#GGY2LR2G9",
+        "name": "Jerry",
+        "th": 9,
+        "pos": 18,
+        "attacks": 0
+      },
+      {
+        "tag": "#R29LLRY09",
+        "name": "kewer",
+        "th": 12,
+        "pos": 14,
+        "attacks": 0
+      },
+      {
+        "tag": "#PRGCGPVVL",
+        "name": "DARBOST",
+        "th": 14,
+        "pos": 6,
+        "attacks": 0
+      },
+      {
+        "tag": "#GRGC82P92",
+        "name": "DA_VINC",
+        "th": 11,
+        "pos": 15,
+        "attacks": 0
+      },
+      {
+        "tag": "#GYL9PCUPR",
+        "name": "Yang Tersakiti",
+        "th": 12,
+        "pos": 11,
+        "attacks": 0
+      },
+      {
+        "tag": "#GJCYRP9LJ",
+        "name": "Casper",
+        "th": 12,
+        "pos": 13,
+        "attacks": 0
+      },
+      {
+        "tag": "#GUP2PC09G",
+        "name": "BAMBS",
+        "th": 14,
+        "pos": 5,
+        "attacks": 0
+      },
+      {
+        "tag": "#GJJLQQ029",
+        "name": "Artemis",
+        "th": 15,
+        "pos": 9,
+        "attacks": 0
+      }
+    ],
+    "at": "2026-12-31T20:19:23.895Z",
+    "source": "currentwar"
   }
 }

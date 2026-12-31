@@ -16,7 +16,7 @@
   },
   "clanLevel": 8,
   "clanPoints": 28650,
-  "clanBuilderBasePoints": 17358,
+  "clanBuilderBasePoints": 17336,
   "clanCapitalPoints": 1180,
   "capitalLeague": {
     "id": 85000005,
@@ -175,7 +175,7 @@
       "name": "Abrasive7X",
       "role": "coLeader",
       "townHallLevel": 13,
-      "expLevel": 112,
+      "expLevel": 113,
       "league": {
         "id": 29000000,
         "name": "Unranked"
@@ -304,7 +304,7 @@
       "clanRank": 7,
       "previousClanRank": 7,
       "donations": 0,
-      "donationsReceived": 0,
+      "donationsReceived": 1,
       "playerHouse": {
         "elements": [
           {
@@ -434,7 +434,7 @@
         "id": 105000012,
         "name": "Wizard League 12"
       },
-      "trophies": 18,
+      "trophies": 35,
       "builderBaseTrophies": 1439,
       "clanRank": 10,
       "previousClanRank": 10,
@@ -520,7 +520,7 @@
       "name": "murdoc",
       "role": "member",
       "townHallLevel": 13,
-      "expLevel": 77,
+      "expLevel": 78,
       "league": {
         "id": 29000000,
         "name": "Unranked"
@@ -554,8 +554,8 @@
         "id": 105000010,
         "name": "Wizard League 10"
       },
-      "trophies": 55,
-      "builderBaseTrophies": 2375,
+      "trophies": 108,
+      "builderBaseTrophies": 2330,
       "clanRank": 14,
       "previousClanRank": 14,
       "donations": 0,
@@ -590,7 +590,7 @@
       "name": "KOLET",
       "role": "member",
       "townHallLevel": 11,
-      "expLevel": 83,
+      "expLevel": 84,
       "league": {
         "id": 29000000,
         "name": "Unranked"
