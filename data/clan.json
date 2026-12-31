@@ -16,7 +16,7 @@
   },
   "clanLevel": 8,
   "clanPoints": 28650,
-  "clanBuilderBasePoints": 17323,
+  "clanBuilderBasePoints": 17358,
   "clanCapitalPoints": 1180,
   "capitalLeague": {
     "id": 85000005,
@@ -98,7 +98,7 @@
       "builderBaseTrophies": 2523,
       "clanRank": 2,
       "previousClanRank": 2,
-      "donations": 217,
+      "donations": 248,
       "donationsReceived": 101,
       "playerHouse": {
         "elements": [
@@ -184,15 +184,15 @@
         "id": 105000018,
         "name": "Witch League 18"
       },
-      "trophies": 0,
-      "builderBaseTrophies": 1201,
+      "trophies": 8,
+      "builderBaseTrophies": 1342,
       "clanRank": 4,
       "previousClanRank": 4,
       "donations": 0,
       "donationsReceived": 0,
       "builderBaseLeague": {
-        "id": 44000012,
-        "name": "Stone League III"
+        "id": 44000013,
+        "name": "Stone League II"
       }
     },
     {
@@ -545,7 +545,7 @@
       "name": "cozo 2000",
       "role": "admin",
       "townHallLevel": 12,
-      "expLevel": 102,
+      "expLevel": 103,
       "league": {
         "id": 29000000,
         "name": "Unranked"
@@ -944,7 +944,7 @@
       "clanRank": 23,
       "previousClanRank": 23,
       "donations": 0,
-      "donationsReceived": 62,
+      "donationsReceived": 93,
       "playerHouse": {
         "elements": [
           {

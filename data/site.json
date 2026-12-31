@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T04:20:54Z",
+  "generatedAt": "2026-12-31T12:34:20Z",
   "clan": {
     "name": "clandestinos",
     "level": 8,
@@ -12,7 +12,7 @@
     "league": "Oro III",
     "capLeague": "Plata II",
     "trophies": 28650,
-    "builder": 17323,
+    "builder": 17358,
     "capital": 1180,
     "members": 27,
     "freq": "Siempre",
@@ -73,7 +73,7 @@
       "M",
       16,
       219,
-      217,
+      248,
       101,
       2523
     ],
@@ -93,7 +93,7 @@
       112,
       0,
       0,
-      1201
+      1342
     ],
     [
       "Pete Zahut",
@@ -180,7 +180,7 @@
       "cozo 2000",
       "E",
       12,
-      102,
+      103,
       0,
       0,
       2375
@@ -263,7 +263,7 @@
       9,
       52,
       0,
-      62,
+      93,
       89
     ],
     [
@@ -18810,7 +18810,7 @@
   ],
   "activeWar": {
     "state": "warEnded",
-    "at": "2026-12-31T04:20:54.440Z",
+    "at": "2026-12-31T12:34:20.689Z",
     "source": "none"
   }
 }
