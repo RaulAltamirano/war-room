@@ -1,5 +1,5 @@
 {
-  "state": "preparation",
+  "state": "inWar",
   "teamSize": 20,
   "attacksPerMember": 2,
   "rival": "KBL",
@@ -45,14 +45,14 @@
       "name": "Pete Zahut",
       "th": 15,
       "pos": 5,
-      "attacks": 0
+      "attacks": 2
     },
     {
       "tag": "#GPYCLGLGG",
       "name": "KOLET",
       "th": 11,
       "pos": 17,
-      "attacks": 0
+      "attacks": 1
     },
     {
       "tag": "#QCCVGR9P0",
@@ -115,7 +115,7 @@
       "name": "Brandon2.0 07",
       "th": 12,
       "pos": 12,
-      "attacks": 0
+      "attacks": 2
     },
     {
       "tag": "#GGUV8U2LQ",
@@ -136,7 +136,7 @@
       "name": "kssto",
       "th": 16,
       "pos": 3,
-      "attacks": 0
+      "attacks": 1
     },
     {
       "tag": "#G0CQCCQR9",
@@ -208,7 +208,7 @@
       "name": "Garyy?.",
       "th": 13,
       "pos": 10,
-      "attacks": 0
+      "attacks": 2
     },
     {
       "tag": "#GJ2Q9R02V",
@@ -222,7 +222,7 @@
       "name": "^•Emonn•^",
       "th": 18,
       "pos": 1,
-      "attacks": 0
+      "attacks": 2
     },
     {
       "tag": "#GG0R88QLL",
@@ -288,6 +288,6 @@
       "attacks": 0
     }
   ],
-  "at": "2027-01-01T16:59:41.495Z",
+  "at": "2027-01-01T22:36:14.803Z",
   "source": "currentwar"
 }

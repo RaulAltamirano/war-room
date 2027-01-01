@@ -98,7 +98,7 @@
       "builderBaseTrophies": 2523,
       "clanRank": 2,
       "previousClanRank": 2,
-      "donations": 248,
+      "donations": 325,
       "donationsReceived": 101,
       "playerHouse": {
         "elements": [
@@ -144,7 +144,7 @@
       "clanRank": 3,
       "previousClanRank": 3,
       "donations": 0,
-      "donationsReceived": 0,
+      "donationsReceived": 61,
       "playerHouse": {
         "elements": [
           {
@@ -188,8 +188,8 @@
       "builderBaseTrophies": 1342,
       "clanRank": 4,
       "previousClanRank": 4,
-      "donations": 0,
-      "donationsReceived": 0,
+      "donations": 41,
+      "donationsReceived": 77,
       "builderBaseLeague": {
         "id": 44000013,
         "name": "Stone League II"
@@ -209,11 +209,11 @@
         "id": 105000017,
         "name": "Witch League 17"
       },
-      "trophies": 78,
+      "trophies": 103,
       "builderBaseTrophies": 2556,
       "clanRank": 5,
       "previousClanRank": 5,
-      "donations": 0,
+      "donations": 61,
       "donationsReceived": 0,
       "playerHouse": {
         "elements": [
@@ -439,7 +439,7 @@
       "clanRank": 10,
       "previousClanRank": 10,
       "donations": 0,
-      "donationsReceived": 82,
+      "donationsReceived": 123,
       "builderBaseLeague": {
         "id": 44000014,
         "name": "Stone League I"
