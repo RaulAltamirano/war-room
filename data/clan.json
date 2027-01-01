@@ -15,8 +15,8 @@
     "medium": "https://api-assets.clashofclans.com/badges/200/o_bZQFqytS2ZOeUH0Z8kNwnFp9MC9a9w_eKoD4sF0xc.png"
   },
   "clanLevel": 8,
-  "clanPoints": 28650,
-  "clanBuilderBasePoints": 17367,
+  "clanPoints": 29250,
+  "clanBuilderBasePoints": 17440,
   "clanCapitalPoints": 1180,
   "capitalLeague": {
     "id": 85000005,
@@ -33,7 +33,7 @@
     "id": 48000007,
     "name": "Gold League III"
   },
-  "members": 27,
+  "members": 28,
   "memberList": [
     {
       "tag": "#8VJYRRGQ",
@@ -184,7 +184,7 @@
         "id": 105000018,
         "name": "Witch League 18"
       },
-      "trophies": 8,
+      "trophies": 20,
       "builderBaseTrophies": 1342,
       "clanRank": 4,
       "previousClanRank": 4,
@@ -554,11 +554,11 @@
         "id": 105000010,
         "name": "Wizard League 10"
       },
-      "trophies": 148,
-      "builderBaseTrophies": 2392,
+      "trophies": 176,
+      "builderBaseTrophies": 2332,
       "clanRank": 14,
       "previousClanRank": 14,
-      "donations": 0,
+      "donations": 31,
       "donationsReceived": 0,
       "playerHouse": {
         "elements": [
@@ -680,7 +680,7 @@
       "name": "demiur",
       "role": "member",
       "townHallLevel": 12,
-      "expLevel": 95,
+      "expLevel": 96,
       "league": {
         "id": 29000000,
         "name": "Unranked"
@@ -926,6 +926,51 @@
       }
     },
     {
+      "tag": "#GPLQGYQ9V",
+      "name": "mx",
+      "role": "member",
+      "townHallLevel": 11,
+      "expLevel": 53,
+      "league": {
+        "id": 29000000,
+        "name": "Unranked"
+      },
+      "leagueTier": {
+        "id": 105000006,
+        "name": "Barbarian League 6"
+      },
+      "trophies": 0,
+      "builderBaseTrophies": 865,
+      "clanRank": 23,
+      "previousClanRank": 0,
+      "donations": 0,
+      "donationsReceived": 31,
+      "playerHouse": {
+        "elements": [
+          {
+            "type": "ground",
+            "id": 82000000
+          },
+          {
+            "type": "walls",
+            "id": 82000048
+          },
+          {
+            "type": "roof",
+            "id": 82000029
+          },
+          {
+            "type": "decoration",
+            "id": 82000058
+          }
+        ]
+      },
+      "builderBaseLeague": {
+        "id": 44000008,
+        "name": "Clay League II"
+      }
+    },
+    {
       "tag": "#R9RPQGVV9",
       "name": "Lăn̈cəløt",
       "role": "member",
@@ -941,7 +986,7 @@
       },
       "trophies": 0,
       "builderBaseTrophies": 89,
-      "clanRank": 23,
+      "clanRank": 24,
       "previousClanRank": 23,
       "donations": 0,
       "donationsReceived": 93,
@@ -986,7 +1031,7 @@
       },
       "trophies": 0,
       "builderBaseTrophies": 455,
-      "clanRank": 24,
+      "clanRank": 25,
       "previousClanRank": 24,
       "donations": 0,
       "donationsReceived": 0,
@@ -1031,7 +1076,7 @@
       },
       "trophies": 0,
       "builderBaseTrophies": 2131,
-      "clanRank": 25,
+      "clanRank": 26,
       "previousClanRank": 25,
       "donations": 0,
       "donationsReceived": 0,
@@ -1076,7 +1121,7 @@
       },
       "trophies": 0,
       "builderBaseTrophies": 0,
-      "clanRank": 26,
+      "clanRank": 27,
       "previousClanRank": 26,
       "donations": 0,
       "donationsReceived": 0,
@@ -1101,7 +1146,7 @@
       },
       "trophies": 0,
       "builderBaseTrophies": 1791,
-      "clanRank": 27,
+      "clanRank": 28,
       "previousClanRank": 27,
       "donations": 0,
       "donationsReceived": 0,

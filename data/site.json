@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T08:46:34Z",
+  "generatedAt": "2027-01-01T16:59:41Z",
   "clan": {
     "name": "clandestinos",
     "level": 8,
@@ -11,10 +11,10 @@
     "streak": 3,
     "league": "Oro III",
     "capLeague": "Plata II",
-    "trophies": 28650,
-    "builder": 17367,
+    "trophies": 29250,
+    "builder": 17440,
     "capital": 1180,
-    "members": 27,
+    "members": 28,
     "freq": "Siempre",
     "location": "Internacional",
     "join": "Abierto a todos",
@@ -181,9 +181,9 @@
       "E",
       12,
       103,
+      31,
       0,
-      0,
-      2392
+      2332
     ],
     [
       "KOLET",
@@ -207,7 +207,7 @@
       "demiur",
       "M",
       12,
-      95,
+      96,
       0,
       0,
       1686
@@ -256,6 +256,15 @@
       0,
       0,
       1618
+    ],
+    [
+      "mx",
+      "M",
+      11,
+      53,
+      0,
+      31,
+      865
     ],
     [
       "Lăn̈cəløt",
@@ -19098,7 +19107,7 @@
         "attacks": 0
       }
     ],
-    "at": "2027-01-01T08:46:34.291Z",
+    "at": "2027-01-01T16:59:41.495Z",
     "source": "currentwar"
   }
 }
