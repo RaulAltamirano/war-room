@@ -16,7 +16,7 @@
   },
   "clanLevel": 8,
   "clanPoints": 28650,
-  "clanBuilderBasePoints": 17336,
+  "clanBuilderBasePoints": 17367,
   "clanCapitalPoints": 1180,
   "capitalLeague": {
     "id": 85000005,
@@ -380,7 +380,7 @@
       "name": "Lightwood",
       "role": "member",
       "townHallLevel": 14,
-      "expLevel": 166,
+      "expLevel": 167,
       "league": {
         "id": 29000000,
         "name": "Unranked"
@@ -555,7 +555,7 @@
         "name": "Wizard League 10"
       },
       "trophies": 108,
-      "builderBaseTrophies": 2330,
+      "builderBaseTrophies": 2392,
       "clanRank": 14,
       "previousClanRank": 14,
       "donations": 0,

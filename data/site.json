@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T20:19:24Z",
+  "generatedAt": "2027-01-01T01:29:06Z",
   "clan": {
     "name": "clandestinos",
     "level": 8,
@@ -12,7 +12,7 @@
     "league": "Oro III",
     "capLeague": "Plata II",
     "trophies": 28650,
-    "builder": 17336,
+    "builder": 17367,
     "capital": 1180,
     "members": 27,
     "freq": "Siempre",
@@ -135,7 +135,7 @@
       "Lightwood",
       "M",
       14,
-      166,
+      167,
       101,
       155,
       1860
@@ -183,7 +183,7 @@
       103,
       0,
       0,
-      2330
+      2392
     ],
     [
       "KOLET",
@@ -19098,7 +19098,7 @@
         "attacks": 0
       }
     ],
-    "at": "2026-12-31T20:19:23.895Z",
+    "at": "2027-01-01T01:29:06.058Z",
     "source": "currentwar"
   }
 }
