@@ -17,7 +17,7 @@
       "name": "xlMURDOClx",
       "th": 15,
       "pos": 4,
-      "attacks": 0
+      "attacks": 2
     },
     {
       "tag": "#2VL98GPGU",
@@ -143,7 +143,7 @@
       "name": "murdoc",
       "th": 13,
       "pos": 11,
-      "attacks": 0
+      "attacks": 2
     }
   ],
   "them": [
@@ -288,6 +288,6 @@
       "attacks": 0
     }
   ],
-  "at": "2027-01-01T22:36:14.803Z",
+  "at": "2027-01-02T02:59:30.123Z",
   "source": "currentwar"
 }
