@@ -15,8 +15,8 @@
     "medium": "https://api-assets.clashofclans.com/badges/200/o_bZQFqytS2ZOeUH0Z8kNwnFp9MC9a9w_eKoD4sF0xc.png"
   },
   "clanLevel": 8,
-  "clanPoints": 29250,
-  "clanBuilderBasePoints": 17440,
+  "clanPoints": 28650,
+  "clanBuilderBasePoints": 17337,
   "clanCapitalPoints": 1180,
   "capitalLeague": {
     "id": 85000005,
@@ -33,7 +33,7 @@
     "id": 48000007,
     "name": "Gold League III"
   },
-  "members": 28,
+  "members": 27,
   "memberList": [
     {
       "tag": "#8VJYRRGQ",
@@ -49,7 +49,7 @@
         "id": 105000026,
         "name": "Titan League 26"
       },
-      "trophies": 483,
+      "trophies": 511,
       "builderBaseTrophies": 3073,
       "clanRank": 1,
       "previousClanRank": 1,
@@ -98,7 +98,7 @@
       "builderBaseTrophies": 2523,
       "clanRank": 2,
       "previousClanRank": 2,
-      "donations": 325,
+      "donations": 449,
       "donationsReceived": 101,
       "playerHouse": {
         "elements": [
@@ -144,7 +144,7 @@
       "clanRank": 3,
       "previousClanRank": 3,
       "donations": 0,
-      "donationsReceived": 61,
+      "donationsReceived": 122,
       "playerHouse": {
         "elements": [
           {
@@ -189,7 +189,7 @@
       "clanRank": 4,
       "previousClanRank": 4,
       "donations": 41,
-      "donationsReceived": 77,
+      "donationsReceived": 124,
       "builderBaseLeague": {
         "id": 44000013,
         "name": "Stone League II"
@@ -213,7 +213,7 @@
       "builderBaseTrophies": 2556,
       "clanRank": 5,
       "previousClanRank": 5,
-      "donations": 61,
+      "donations": 122,
       "donationsReceived": 0,
       "playerHouse": {
         "elements": [
@@ -394,7 +394,7 @@
       "clanRank": 9,
       "previousClanRank": 9,
       "donations": 101,
-      "donationsReceived": 155,
+      "donationsReceived": 232,
       "playerHouse": {
         "elements": [
           {
@@ -434,7 +434,7 @@
         "id": 105000012,
         "name": "Wizard League 12"
       },
-      "trophies": 35,
+      "trophies": 54,
       "builderBaseTrophies": 1439,
       "clanRank": 10,
       "previousClanRank": 10,
@@ -926,56 +926,11 @@
       }
     },
     {
-      "tag": "#GPLQGYQ9V",
-      "name": "mx",
-      "role": "member",
-      "townHallLevel": 11,
-      "expLevel": 53,
-      "league": {
-        "id": 29000000,
-        "name": "Unranked"
-      },
-      "leagueTier": {
-        "id": 105000006,
-        "name": "Barbarian League 6"
-      },
-      "trophies": 0,
-      "builderBaseTrophies": 865,
-      "clanRank": 23,
-      "previousClanRank": 0,
-      "donations": 0,
-      "donationsReceived": 31,
-      "playerHouse": {
-        "elements": [
-          {
-            "type": "ground",
-            "id": 82000000
-          },
-          {
-            "type": "walls",
-            "id": 82000048
-          },
-          {
-            "type": "roof",
-            "id": 82000029
-          },
-          {
-            "type": "decoration",
-            "id": 82000058
-          }
-        ]
-      },
-      "builderBaseLeague": {
-        "id": 44000008,
-        "name": "Clay League II"
-      }
-    },
-    {
       "tag": "#R9RPQGVV9",
       "name": "Lăn̈cəløt",
       "role": "member",
       "townHallLevel": 9,
-      "expLevel": 52,
+      "expLevel": 53,
       "league": {
         "id": 29000000,
         "name": "Unranked"
@@ -986,8 +941,8 @@
       },
       "trophies": 0,
       "builderBaseTrophies": 89,
-      "clanRank": 24,
-      "previousClanRank": 23,
+      "clanRank": 23,
+      "previousClanRank": 24,
       "donations": 0,
       "donationsReceived": 93,
       "playerHouse": {
@@ -1031,8 +986,8 @@
       },
       "trophies": 0,
       "builderBaseTrophies": 455,
-      "clanRank": 25,
-      "previousClanRank": 24,
+      "clanRank": 24,
+      "previousClanRank": 25,
       "donations": 0,
       "donationsReceived": 0,
       "playerHouse": {
@@ -1076,8 +1031,8 @@
       },
       "trophies": 0,
       "builderBaseTrophies": 2131,
-      "clanRank": 26,
-      "previousClanRank": 25,
+      "clanRank": 25,
+      "previousClanRank": 26,
       "donations": 0,
       "donationsReceived": 0,
       "playerHouse": {
@@ -1121,8 +1076,8 @@
       },
       "trophies": 0,
       "builderBaseTrophies": 0,
-      "clanRank": 27,
-      "previousClanRank": 26,
+      "clanRank": 26,
+      "previousClanRank": 27,
       "donations": 0,
       "donationsReceived": 0,
       "builderBaseLeague": {
@@ -1146,8 +1101,8 @@
       },
       "trophies": 0,
       "builderBaseTrophies": 1791,
-      "clanRank": 28,
-      "previousClanRank": 27,
+      "clanRank": 27,
+      "previousClanRank": 28,
       "donations": 0,
       "donationsReceived": 0,
       "builderBaseLeague": {

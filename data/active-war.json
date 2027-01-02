@@ -31,7 +31,7 @@
       "name": "Meliodas",
       "th": 16,
       "pos": 2,
-      "attacks": 0
+      "attacks": 2
     },
     {
       "tag": "#R820CCYQ0",
@@ -66,14 +66,14 @@
       "name": "Lăn̈cəløt",
       "th": 9,
       "pos": 20,
-      "attacks": 0
+      "attacks": 2
     },
     {
       "tag": "#QLJRGP2C9",
       "name": "ZackyB",
       "th": 12,
       "pos": 16,
-      "attacks": 0
+      "attacks": 2
     },
     {
       "tag": "#LY9J99L9G",
@@ -87,14 +87,14 @@
       "name": "..::MURDOC::..",
       "th": 17,
       "pos": 1,
-      "attacks": 0
+      "attacks": 1
     },
     {
       "tag": "#Y8RYV2000",
       "name": "Lightwood",
       "th": 14,
       "pos": 6,
-      "attacks": 0
+      "attacks": 2
     },
     {
       "tag": "#R2ULCJ0J8",
@@ -129,14 +129,14 @@
       "name": "Abrasive7X",
       "th": 13,
       "pos": 10,
-      "attacks": 0
+      "attacks": 2
     },
     {
       "tag": "#Y9GU8QYYG",
       "name": "kssto",
       "th": 16,
       "pos": 3,
-      "attacks": 1
+      "attacks": 2
     },
     {
       "tag": "#G0CQCCQR9",
@@ -152,7 +152,7 @@
       "name": "EMON``",
       "th": 16,
       "pos": 3,
-      "attacks": 0
+      "attacks": 2
     },
     {
       "tag": "#G8LJCLPUC",
@@ -180,28 +180,28 @@
       "name": "THE PUBLIC",
       "th": 14,
       "pos": 8,
-      "attacks": 0
+      "attacks": 2
     },
     {
       "tag": "#YUPG8L82U",
       "name": "`£MON•TMG•",
       "th": 15,
       "pos": 4,
-      "attacks": 0
+      "attacks": 2
     },
     {
       "tag": "#LJ90CPCL8",
       "name": "EMONN•",
       "th": 16,
       "pos": 2,
-      "attacks": 0
+      "attacks": 2
     },
     {
       "tag": "#R8JJVY98Y",
       "name": "Opn BO",
       "th": 9,
       "pos": 20,
-      "attacks": 0
+      "attacks": 1
     },
     {
       "tag": "#QG9LUQJU0",
@@ -215,7 +215,7 @@
       "name": "sekumpul",
       "th": 12,
       "pos": 12,
-      "attacks": 0
+      "attacks": 2
     },
     {
       "tag": "#LYC0UGJVL",
@@ -250,7 +250,7 @@
       "name": "DARBOST",
       "th": 14,
       "pos": 6,
-      "attacks": 0
+      "attacks": 1
     },
     {
       "tag": "#GRGC82P92",
@@ -271,23 +271,23 @@
       "name": "Casper",
       "th": 12,
       "pos": 13,
-      "attacks": 0
+      "attacks": 1
     },
     {
       "tag": "#GUP2PC09G",
       "name": "BAMBS",
       "th": 14,
       "pos": 5,
-      "attacks": 0
+      "attacks": 2
     },
     {
       "tag": "#GJJLQQ029",
       "name": "Artemis",
       "th": 15,
       "pos": 9,
-      "attacks": 0
+      "attacks": 2
     }
   ],
-  "at": "2027-01-02T02:59:30.123Z",
+  "at": "2027-01-02T09:58:43.520Z",
   "source": "currentwar"
 }
